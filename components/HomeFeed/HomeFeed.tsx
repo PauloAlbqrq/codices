@@ -11,24 +11,24 @@ export default function HomeFeed() {
     <div className="flex flex-col justify-center items-center flex-grow">
       <Header />
       <div className="flex justify-center items-center">
-        <Button size="icon-lg" className="cursor-pointer" >&lt;</Button>
+        <Button size="icon-lg"  >&lt;</Button>
         <div className="bg-red-500 h-120 max-w-200 p-4 m-4">
           <p className="text-white text-justify text-xl">
             vvhbfbvhfuhvufihuvh ifvfduhvufdhv hvfuhdfuvhuf fvfvbefbfvubfevi
             fvdifvbuifhvuhe dfbvhhb
           </p>
         </div>
-        <Button size="icon-lg" className="cursor-pointer">&gt;</Button>
+        <Button size="icon-lg" >&gt;</Button>
       </div>
       <div className="flex justify-around items-center w-120 mx-auto mt-4">
-        <Button size="icon" className="cursor-pointer" />
-        <Button size="icon" className="cursor-pointer" />
-        <Button size="icon" className="cursor-pointer" />
-        <Button size="icon" className="cursor-pointer" />
-        <Button size="icon" className="cursor-pointer" />
-        <Button size="icon" className="cursor-pointer" />
-        <Button size="icon" className="cursor-pointer" />
-        <Button size="lg" className="cursor-pointer">Comentários</Button>
+        <Button size="icon" />
+        <Button size="icon" />
+        <Button size="icon" />
+        <Button size="icon" />
+        <Button size="icon" />
+        <Button size="icon" />
+        <Button size="icon" />
+        <Button size="lg" >Comentários</Button>
       </div>
     </div>
   );
