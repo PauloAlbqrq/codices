@@ -20,6 +20,7 @@ import {
     CardTitle,
 } from "@/components/ui/card"
 import { cn } from "cn";
+import IconWrapper from "../IconWrapper/IconWrapper";
 
 function AttributionCard({ name, author, link, modified }: { name: string, author: string, link: string, modified?: boolean }) {
     return <Card>
@@ -48,7 +49,7 @@ export default function Header() {
         <Drawer
             swipeDirection={"right"}
         >
-            <DrawerTrigger render={<Button size="icon-lg" />}>bb</DrawerTrigger>
+            <DrawerTrigger render={<Button size="icon-lg" />}><IconWrapper icon="info" /></DrawerTrigger>
             <DrawerContent>
                 <DrawerHeader className="pb-8" >
                     <DrawerTitle>Créditos de terceiros</DrawerTitle>

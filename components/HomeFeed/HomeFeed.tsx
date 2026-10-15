@@ -2,19 +2,20 @@ import { useState } from "react";
 import Header from "../Header/Header";
 import { Button } from "../ui/button";
 import GradientPicker from "../ui/gradient-picker";
+import IconWrapper from "../IconWrapper/IconWrapper";
 
 export default function HomeFeed() {
   return (
     <div className="flex flex-col justify-center items-center flex-grow">
       <Header />
       <div className="flex justify-center items-center">
-        <Button size="icon-lg"  >&lt;</Button>
+        <Button size="icon-lg"  ><IconWrapper icon={"left_arrow"} /></Button>
         <div className="max-w-200 m-4">
           <div className="flex items-center mb-4">
             <div className="h-14 w-14 bg-green-500 rounded-full" />
             <div className="items-center ml-2">
               <b>tdydtyst</b>
-              <p>@fgdfgdf</p>
+              <p>@fgdfgdf - 20/11/2026 23:59</p>
             </div>
           </div>
           <div className="bg-red-500 h-120 max-w-200 p-4">
@@ -24,7 +25,7 @@ export default function HomeFeed() {
             </p>
           </div>
         </div>
-        <Button size="icon-lg" >&gt;</Button>
+        <Button size="icon-lg" ><IconWrapper icon={"right_arrow"} /></Button>
       </div>
       <div className="flex justify-around items-center w-120 mx-auto mt-4">
         <Button size="icon" title="Amor" >❤️</Button>
@@ -34,7 +35,7 @@ export default function HomeFeed() {
         <Button size="icon" title="Analítico" >🧐</Button>
         <Button size="icon" title="Desaprovação" >👎</Button>
         <Button size="icon" title="Triste" >😢</Button>
-        <Button size="lg" >Comentários</Button>
+        <Button size="lg" ><IconWrapper icon="comment" />Comentários</Button>
       </div>
     </div>
   );

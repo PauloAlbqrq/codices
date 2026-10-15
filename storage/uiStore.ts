@@ -1,17 +1,18 @@
 import { create } from "zustand";
+import IconType from "@/types/IconType";
 
 type UiStoreAttributes = {
-  iconTheme: string;
+  iconTheme: IconType;
 };
 
 type UiStoreActions = {
-  setIconTheme: (iconTheme: string) => void;
+  setIconTheme: (iconTheme: IconType) => void;
 };
 
 type UiStoreType = UiStoreAttributes & UiStoreActions;
 
 const useUiStore = create<UiStoreType>((set) => ({
-  iconTheme: "none",
+  iconTheme: "haiku",
   setIconTheme: (iconTheme) =>
     set((state) => ({ ...state, iconTheme: iconTheme })),
 }));
