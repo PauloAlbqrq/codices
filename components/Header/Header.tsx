@@ -21,6 +21,26 @@ import {
 } from "@/components/ui/card"
 import { cn } from "cn";
 
+function AttributionCard({ name, author, link, modified }: { name: string, author: string, link: string, modified?: boolean }) {
+    return <Card>
+        <CardHeader>
+            <CardTitle>{name}</CardTitle>
+            <CardDescription>
+                <p>{modified && "(modificado)"}</p>
+                <p>Autor original: {author}</p>
+            </CardDescription>
+            <CardAction>
+                <a
+                    href={link}
+                    className={cn(buttonVariants({ variant: 'link' }))}
+                >
+                    Visitar
+                </a>
+            </CardAction>
+        </CardHeader>
+    </Card>
+}
+
 export default function Header() {
     return (<div className="p-2 flex w-full h-12 absolute top-0 bg-cyan-500 items-center justify-end">
         <Button size="icon-lg" >aa</Button>
@@ -35,22 +55,12 @@ export default function Header() {
                     <DrawerDescription>Créditos a projetos de terceiros utilizados neste projeto</DrawerDescription>
                 </DrawerHeader>
 
-                <Card>
-                    <CardHeader>
-                        <CardTitle>Shadcn Gradient Picker</CardTitle>
-                        <CardDescription>
-                            por: enes sönmez
-                        </CardDescription>
-                        <CardAction>
-                            <a
-                                href="https://github.com/eness/shadcn-gradient-picker"
-                                className={cn(buttonVariants({ variant: 'link' }))}
-                            >
-                                Visitar
-                            </a>
-                        </CardAction>
-                    </CardHeader>
-                </Card>
+                <AttributionCard name="Shadcn Gradient Picker" author="enes sönmez" link="https://github.com/eness/shadcn-gradient-picker" modified />
+                <AttributionCard name="Haiku OS Icon Theme" author="lxmx" link="https://github.com/lxmx/haiku-icons" modified />
+                <AttributionCard name="Simple Icons" author="Simple Icon" link="https://github.com/simple-icons/simple-icons" modified />
+                <AttributionCard name="pixora-icons" author="tsora" link="https://github.com/tsora1603/pixora-icons" modified />
+                <AttributionCard name="pixelitos-icon-theme" author="Zariep" link="https://github.com/ItsZariep/pixelitos-icon-theme" modified />
+
 
             </DrawerContent>
         </Drawer>
