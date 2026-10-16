@@ -14,6 +14,11 @@ type IconWrapperProps = {
 export default function IconWrapper({ icon, className, width = "1rem", height = "1rem" }: IconWrapperProps) {
     const iconTheme = useUiStore((state) => state.iconTheme);
     const iconPath = `/icons${iconIndex[icon][iconTheme]}`;
+    let sizeMultiplier = 1
+
+    if (iconTheme === "haiku") {
+        sizeMultiplier = 1.5
+    }
 
     if (iconPath.endsWith(".svg")) {
 
@@ -21,5 +26,5 @@ export default function IconWrapper({ icon, className, width = "1rem", height = 
 
     }
 
-    return <Image className={className} style={{ imageRendering: 'pixelated', width: width, height: height }} width={32} height={32} src={iconPath} alt="" />
+    return <Image className={className} style={{ imageRendering: 'pixelated', width: `calc(${width}*${sizeMultiplier})`, height: `calc(${height}*${sizeMultiplier})` }} width={32} height={32} src={iconPath} alt="" />
 }

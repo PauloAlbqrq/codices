@@ -1,3 +1,3 @@
-type IconType = "haiku" | "pixora" | "pixelitos" | "simple";
+type IconType = "haiku" | "pixelitos" | "simple";
 
 export default IconType;

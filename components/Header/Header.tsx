@@ -58,8 +58,7 @@ export default function Header() {
 
                 <AttributionCard name="Shadcn Gradient Picker" author="enes sönmez" link="https://github.com/eness/shadcn-gradient-picker" modified />
                 <AttributionCard name="Haiku OS Icon Theme" author="lxmx" link="https://github.com/lxmx/haiku-icons" modified />
-                <AttributionCard name="Simple Icons" author="Simple Icon" link="https://github.com/simple-icons/simple-icons" modified />
-                <AttributionCard name="pixora-icons" author="tsora" link="https://github.com/tsora1603/pixora-icons" modified />
+                <AttributionCard name="Tabler Icons" author="Tabler" link="https://github.com/tabler/tabler-icons" modified />
                 <AttributionCard name="pixelitos-icon-theme" author="Zariep" link="https://github.com/ItsZariep/pixelitos-icon-theme" modified />
 
 
