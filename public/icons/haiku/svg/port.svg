@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<svg version="1.1" width="64" height="64" color-interpolation="linearRGB"
+<svg viewBox="0 0 64 64" version="1.1" width="64" height="64" color-interpolation="linearRGB"
      xmlns:svg="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg">
  <g>
   <path style="fill:#000000; fill-opacity:0.4156"
@@ -10,11 +10,11 @@
   <path style="fill:none; stroke:#8c0303; stroke-width:5.5375; stroke-linejoin:round"
         d="M32.49 6.75C23.26 6.75 15.78 14.12 15.78 23.26C15.78 32.37 32.49 56.28 32.49 56.28C32.49 56.28 49.21 32.37 49.21 23.26C49.21 14.12 41.7 6.75 32.49 6.75z"
   />
-  <linearGradient id="gradient0" gradientUnits="userSpaceOnUse" x1="90.46" y1="0.31" x2="97.68" y2="42.97">
+  <linearGradient id="port-gradient0" gradientUnits="userSpaceOnUse" x1="90.46" y1="0.31" x2="97.68" y2="42.97">
    <stop offset="0" stop-color="#ff9e9e"/>
    <stop offset="1" stop-color="#ff0606"/>
   </linearGradient>
-  <path style="fill:url(#gradient0)"
+  <path style="fill:url(#port-gradient0)"
         d="M32.49 6.75C23.26 6.75 15.78 14.12 15.78 23.26C15.78 32.37 32.49 56.28 32.49 56.28C32.49 56.28 49.21 32.37 49.21 23.26C49.21 14.12 41.7 6.75 32.49 6.75z"
   />
   <path style="fill:#ffffff; fill-opacity:0.6784"

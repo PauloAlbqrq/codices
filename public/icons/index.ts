@@ -2,22 +2,22 @@ const index = {
   right_arrow: {
     haiku: "/haiku/svg/gtk-go-back-rtl.svg",
     pixelitos: "/pixelitos/16/actions/go-next.png",
-    simple: "/simple-icons/",
+    tabler: "/tabler/filled/arrow-big-right.svg",
   },
   left_arrow: {
     haiku: "/haiku/svg/gtk-go-back-ltr.svg",
     pixelitos: "/pixelitos/16/actions/go-previous.png",
-    simple: "/simple-icons/",
+    tabler: "/tabler/filled/arrow-big-left.svg",
   },
   info: {
     haiku: "/haiku/svg/dialog-information.svg",
     pixelitos: "/pixelitos/16/emblems/emblem-information.png",
-    simple: "/simple-icons/",
+    tabler: "/tabler/filled/info-circle.svg",
   },
   comment: {
     haiku: "/haiku/svg/dialog-messages.svg",
     pixelitos: "/pixelitos/16/apps/applications-chat.png",
-    simple: "/simple-icons/",
+    tabler: "/tabler/filled/message.svg",
   },
 };
 

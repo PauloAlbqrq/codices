@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<svg version="1.1" width="64" height="64" color-interpolation="linearRGB"
+<svg viewBox="0 0 64 64" version="1.1" width="64" height="64" color-interpolation="linearRGB"
      xmlns:svg="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg">
  <g>
   <path style="fill:none; stroke:#000000; stroke-width:4"
         d="M36 10C21.64 10 10 21.64 10 36C10 50.35 21.64 62 36 62C50.35 62 62 50.35 62 36C62 21.64 50.35 10 36 10z"
   />
-  <radialGradient id="gradient0" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="64" gradientTransform="matrix(0.403,0,0,0.403,35.7207,35.7363)">
+  <radialGradient id="celestia-gradient0" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="64" gradientTransform="matrix(0.403,0,0,0.403,35.7207,35.7363)">
    <stop offset="0" stop-color="#ffcb00"/>
    <stop offset="0.8" stop-color="#ffcb00"/>
    <stop offset="1" stop-color="#e68600"/>
   </radialGradient>
-  <path style="fill:url(#gradient0)"
+  <path style="fill:url(#celestia-gradient0)"
         d="M36 10C21.64 10 10 21.64 10 36C10 50.35 21.64 62 36 62C50.35 62 62 50.35 62 36C62 21.64 50.35 10 36 10z"
   />
   <path style="fill:#ffff00"
@@ -38,22 +38,22 @@
         d="M15 6C10.02 6 6 10.02 6 15C6 19.97 10.02 24 15 24C19.97 24 24 19.97 24 15C24 10.02 19.97 6 15 6z
            M46 18C43.79 18 42 19.79 42 22C42 24.2 43.79 26 46 26C48.2 26 50 24.2 50 22C50 19.79 48.2 18 46 18z"
   />
-  <radialGradient id="gradient1" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="64" gradientTransform="matrix(0.1995,0,0,-0.1995,11.7749,11.9303)">
+  <radialGradient id="celestia-gradient1" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="64" gradientTransform="matrix(0.1995,0,0,-0.1995,11.7749,11.9303)">
    <stop offset="0" stop-color="#000050"/>
    <stop offset="0.4" stop-color="#000050"/>
    <stop offset="0.698" stop-color="#0000ff"/>
    <stop offset="1" stop-color="#ccccff"/>
   </radialGradient>
-  <path style="fill:url(#gradient1)"
+  <path style="fill:url(#celestia-gradient1)"
         d="M15 6C10.02 6 6 10.02 6 15C6 19.97 10.02 24 15 24C19.97 24 24 19.97 24 15C24 10.02 19.97 6 15 6z"
   />
-  <radialGradient id="gradient2" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="64" gradientTransform="matrix(0.096,0,0,-0.096,47.2736,20.0921)">
+  <radialGradient id="celestia-gradient2" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="64" gradientTransform="matrix(0.096,0,0,-0.096,47.2736,20.0921)">
    <stop offset="0" stop-color="#800000"/>
    <stop offset="0.4" stop-color="#800000"/>
    <stop offset="0.647" stop-color="#ff0000"/>
    <stop offset="1" stop-color="#ffffff"/>
   </radialGradient>
-  <path style="fill:url(#gradient2)"
+  <path style="fill:url(#celestia-gradient2)"
         d="M46 18C43.79 18 42 19.79 42 22C42 24.2 43.79 26 46 26C48.2 26 50 24.2 50 22C50 19.79 48.2 18 46 18z"
   />
  </g>

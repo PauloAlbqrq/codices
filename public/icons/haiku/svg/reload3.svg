@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <!-- Created with Inkscape (http://www.inkscape.org/) -->
-<svg
+<svg viewBox="0 0 64 64"
    xmlns:dc="http://purl.org/dc/elements/1.1/"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
@@ -14,7 +14,7 @@
    inkscape:export-filename="c:\Tango\git\view-refresh.png"
    width="48"
    height="48"
-   id="svg11300"
+   id="reload3-svg11300"
    sodipodi:version="0.32"
    inkscape:version="0.46"
    sodipodi:docbase="/home/dobey/Projects/gnome-icon-theme/scalable/actions"
@@ -24,110 +24,110 @@
    inkscape:r_cy="true"
    inkscape:output_extension="org.inkscape.output.svg.inkscape">
   <defs
-     id="defs3">
+     id="reload3-defs3">
     <inkscape:perspective
        sodipodi:type="inkscape:persp3d"
        inkscape:vp_x="0 : 24 : 1"
        inkscape:vp_y="0 : 1000 : 0"
        inkscape:vp_z="48 : 24 : 1"
        inkscape:persp3d-origin="24 : 16 : 1"
-       id="perspective56" />
+       id="reload3-perspective56" />
     <linearGradient
        inkscape:collect="always"
-       id="linearGradient5335">
+       id="reload3-linearGradient5335">
       <stop
          style="stop-color:#ffffff;stop-opacity:1;"
          offset="0"
-         id="stop5337" />
+         id="reload3-stop5337" />
       <stop
          style="stop-color:#ffffff;stop-opacity:0;"
          offset="1"
-         id="stop5339" />
+         id="reload3-stop5339" />
     </linearGradient>
     <linearGradient
-       id="linearGradient5313">
+       id="reload3-linearGradient5313">
       <stop
-         id="stop5315"
+         id="reload3-stop5315"
          offset="0"
          style="stop-color:#99b8df;stop-opacity:1" />
       <stop
          style="stop-color:#3969a8;stop-opacity:1;"
          offset="0.23705086"
-         id="stop5333" />
+         id="reload3-stop5333" />
       <stop
          style="stop-color:#4f7eba;stop-opacity:1;"
          offset="0.54706067"
-         id="stop5317" />
+         id="reload3-stop5317" />
       <stop
-         id="stop5321"
+         id="reload3-stop5321"
          offset="0.74557692"
          style="stop-color:#96b6d7;stop-opacity:1" />
       <stop
          style="stop-color:#a0bddc;stop-opacity:1"
          offset="0.87321436"
-         id="stop5331" />
+         id="reload3-stop5331" />
       <stop
-         id="stop5319"
+         id="reload3-stop5319"
          offset="1"
          style="stop-color:#729fcf;stop-opacity:1;" />
     </linearGradient>
     <linearGradient
-       id="linearGradient8152">
+       id="reload3-linearGradient8152">
       <stop
          style="stop-color:#3465a4;stop-opacity:1;"
          offset="0"
-         id="stop8154" />
+         id="reload3-stop8154" />
       <stop
-         id="stop3174"
+         id="reload3-stop3174"
          offset="0.5"
          style="stop-color:#4f7eba;stop-opacity:1;" />
       <stop
          style="stop-color:#729fcf;stop-opacity:1;"
          offset="1"
-         id="stop8156" />
+         id="reload3-stop8156" />
     </linearGradient>
     <linearGradient
-       id="linearGradient3207">
+       id="reload3-linearGradient3207">
       <stop
          style="stop-color:#eeeeec;stop-opacity:0.47058824;"
          offset="0"
-         id="stop3209" />
+         id="reload3-stop3209" />
       <stop
          style="stop-color:#eeeeec;stop-opacity:0;"
          offset="1"
-         id="stop3211" />
+         id="reload3-stop3211" />
     </linearGradient>
     <linearGradient
-       id="linearGradient2831">
+       id="reload3-linearGradient2831">
       <stop
          style="stop-color:#3465a4;stop-opacity:1;"
          offset="0"
-         id="stop2833" />
+         id="reload3-stop2833" />
       <stop
-         id="stop2855"
+         id="reload3-stop2855"
          offset="0.33333334"
          style="stop-color:#5b86be;stop-opacity:1;" />
       <stop
          style="stop-color:#83a8d8;stop-opacity:0;"
          offset="1"
-         id="stop2835" />
+         id="reload3-stop2835" />
     </linearGradient>
     <linearGradient
        inkscape:collect="always"
-       id="linearGradient8662">
+       id="reload3-linearGradient8662">
       <stop
          style="stop-color:#000000;stop-opacity:1;"
          offset="0"
-         id="stop8664" />
+         id="reload3-stop8664" />
       <stop
          style="stop-color:#000000;stop-opacity:0;"
          offset="1"
-         id="stop8666" />
+         id="reload3-stop8666" />
     </linearGradient>
     <radialGradient
        inkscape:collect="always"
        xlink:href="#linearGradient8662"
-       id="radialGradient1503"
+       id="reload3-radialGradient1503"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(1,0,0,0.536723,0,16.87306)"
        cx="24.837126"
@@ -138,7 +138,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient8152"
-       id="linearGradient8158"
+       id="reload3-linearGradient8158"
        x1="49.412277"
        y1="37.904068"
        x2="11.881318"
@@ -147,7 +147,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient8152"
-       id="linearGradient8174"
+       id="reload3-linearGradient8174"
        gradientUnits="userSpaceOnUse"
        x1="49.412277"
        y1="37.904068"
@@ -156,7 +156,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient3207"
-       id="linearGradient8178"
+       id="reload3-linearGradient8178"
        gradientUnits="userSpaceOnUse"
        x1="5.8925977"
        y1="20.540676"
@@ -165,7 +165,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient5313"
-       id="linearGradient8180"
+       id="reload3-linearGradient8180"
        gradientUnits="userSpaceOnUse"
        x1="61.572533"
        y1="28.049652"
@@ -174,7 +174,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient5335"
-       id="linearGradient5341"
+       id="reload3-linearGradient5341"
        x1="8.6878577"
        y1="25.265626"
        x2="52.122673"
@@ -183,7 +183,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient8152"
-       id="linearGradient3211"
+       id="reload3-linearGradient3211"
        gradientUnits="userSpaceOnUse"
        x1="49.412277"
        y1="37.904068"
@@ -192,7 +192,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient8152"
-       id="linearGradient3217"
+       id="reload3-linearGradient3217"
        gradientUnits="userSpaceOnUse"
        x1="49.412277"
        y1="37.904068"
@@ -201,7 +201,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient3207"
-       id="linearGradient3223"
+       id="reload3-linearGradient3223"
        gradientUnits="userSpaceOnUse"
        x1="5.8925977"
        y1="20.540676"
@@ -214,11 +214,11 @@
        x2="51.021461"
        y1="9.6630907"
        x1="51.021461"
-       id="linearGradient3186"
+       id="reload3-linearGradient3186"
        xlink:href="#gradient0"
        inkscape:collect="always" />
     <inkscape:perspective
-       id="perspective35"
+       id="reload3-perspective35"
        inkscape:persp3d-origin="32 : 21.333333 : 1"
        inkscape:vp_z="64 : 32 : 1"
        inkscape:vp_y="0 : 1000 : 0"
@@ -227,7 +227,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#gradient0"
-       id="linearGradient3239"
+       id="reload3-linearGradient3239"
        x1="8.6876345"
        y1="25.265625"
        x2="52.122894"
@@ -236,7 +236,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#gradient0"
-       id="linearGradient3247"
+       id="reload3-linearGradient3247"
        x1="8.6876345"
        y1="25.265625"
        x2="52.122894"
@@ -246,7 +246,7 @@
   <sodipodi:namedview
      stroke="#3465a4"
      fill="#729fcf"
-     id="base"
+     id="reload3-base"
      pagecolor="#ffffff"
      bordercolor="#e8e8e8"
      borderopacity="0.86666667"
@@ -268,7 +268,7 @@
      height="48px"
      borderlayer="true" />
   <metadata
-     id="metadata4">
+     id="reload3-metadata4">
     <rdf:RDF>
       <cc:Work
          rdf:about="">
@@ -315,33 +315,33 @@
     </rdf:RDF>
   </metadata>
   <g
-     id="layer1"
+     id="reload3-layer1"
      inkscape:label="Layer 1"
      inkscape:groupmode="layer"
      inkscape:r_cx="true"
      inkscape:r_cy="true">
     <g
-       id="g2424"
+       id="reload3-g2424"
        transform="matrix(0.190868,0.16126,0.16126,-0.190868,-0.719083,15.30613)"
        inkscape:r_cx="true"
        inkscape:r_cy="true"
        style="opacity:0.5;fill:none;fill-opacity:1;stroke:#ffffff;stroke-opacity:1" />
     <g
-       style="fill:url(#linearGradient8174);fill-opacity:1;stroke:#204a87;stroke-width:1.24932528;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       style="fill:url(#reload3-linearGradient8174);fill-opacity:1;stroke:#204a87;stroke-width:1.24932528;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
        inkscape:r_cy="true"
        inkscape:r_cx="true"
        transform="matrix(0.6101332,0.5154999,0.5154881,-0.6101471,-10.618024,32.088556)"
-       id="g8162">
+       id="reload3-g8162">
       <path
          inkscape:r_cy="true"
          inkscape:r_cx="true"
          style="opacity:1;color:#000000;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#200000;stroke-width:1.25256375999999991;stroke-linecap:butt;stroke-linejoin:miter;marker:none;marker-start:none;marker-mid:none;marker-end:none;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;visibility:visible;display:block;overflow:visible;enable-background:accumulate"
          d="M 45.862102,50.273522 C 62.924432,34.96305 47.150241,15.929711 22.760624,12.513943 L 22.113577,3.1522141 L 7.6135337,20.510135 L 22.703188,33.23244 C 22.703188,33.23244 22.454828,23.347105 22.454828,23.347105 C 41.289895,24.339584 54.775794,35.675041 45.862102,50.273522 z "
-         id="path8164"
+         id="reload3-path8164"
          sodipodi:nodetypes="ccccccc" />
     </g>
     <g
-       id="g8166"
+       id="reload3-g8166"
        transform="matrix(0.6128107,0.5154406,0.5177504,-0.6100769,-10.856505,32.088635)"
        inkscape:r_cx="true"
        inkscape:r_cy="true"
@@ -349,21 +349,21 @@
       <path
          transform="matrix(0.9972307,-2.4605589e-3,-2.4605593e-3,0.9980642,0.2457029,0.2077351)"
          d="M 21.0625,6.3125 L 9.3125,20.34375 L 21.46875,30.59375 C 21.39688,27.754893 21.28125,23.375 21.28125,23.375 C 21.27502,23.044409 21.405774,22.725958 21.642519,22.495132 C 21.879264,22.264306 22.200923,22.141654 22.53125,22.15625 C 32.170255,22.667629 40.441027,25.773015 45.28125,30.875 C 48.676469,34.453835 50.102049,39.131532 49.125,44.21875 C 50.368339,42.205641 51.107893,40.194594 51.375,38.21875 C 51.870422,34.55401 50.856988,30.946652 48.5625,27.59375 C 43.973525,20.887947 34.236978,15.361613 22.3125,13.6875 C 21.732114,13.606381 21.295727,13.117098 21.28125,12.53125 L 21.0625,6.3125 z "
-         id="path8168"
-         style="opacity:1;color:#000000;fill:url(#linearGradient3247);fill-opacity:1.0;fill-rule:nonzero;stroke:url(#linearGradient8178);stroke-width:1.24973190999999995;stroke-linecap:butt;stroke-linejoin:miter;marker:none;marker-start:none;marker-mid:none;marker-end:none;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:0.70588234999999999;visibility:visible;display:block;overflow:visible"
+         id="reload3-path8168"
+         style="opacity:1;color:#000000;fill:url(#reload3-linearGradient3247);fill-opacity:1.0;fill-rule:nonzero;stroke:url(#reload3-linearGradient8178);stroke-width:1.24973190999999995;stroke-linecap:butt;stroke-linejoin:miter;marker:none;marker-start:none;marker-mid:none;marker-end:none;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:0.70588234999999999;visibility:visible;display:block;overflow:visible"
          inkscape:original="M 22.125 3.15625 L 7.625 20.5 L 22.71875 33.21875 C 22.718749 33.21875 22.46875 23.34375 22.46875 23.34375 C 41.298509 24.342727 54.468144 35.661007 45.5625 50.25 C 62.614067 34.952315 46.852277 15.923275 22.46875 12.5 L 22.125 3.15625 z "
          inkscape:radius="-1.197237"
          sodipodi:type="inkscape:offset" />
     </g>
     <g
-       id="g3213"
+       id="reload3-g3213"
        transform="matrix(-0.6101332,-0.5154999,-0.5154881,0.6101471,58.618025,13.154731)"
        inkscape:r_cx="true"
        inkscape:r_cy="true"
-       style="fill:url(#linearGradient3217);fill-opacity:1;stroke:#204a87;stroke-width:1.24932528;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1">
+       style="fill:url(#reload3-linearGradient3217);fill-opacity:1;stroke:#204a87;stroke-width:1.24932528;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1">
       <path
          sodipodi:nodetypes="ccccccc"
-         id="path3215"
+         id="reload3-path3215"
          d="M 45.862102,50.273522 C 62.924432,34.96305 47.150241,15.929711 22.760624,12.513943 L 22.113577,3.1522141 L 7.6135337,20.510135 L 22.703188,33.23244 C 22.703188,33.23244 22.454828,23.347105 22.454828,23.347105 C 41.289895,24.339584 54.775794,35.675041 45.862102,50.273522 z"
          style="opacity:1;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#200000;stroke-width:1.25256371;stroke-linecap:butt;stroke-linejoin:miter;marker:none;marker-start:none;marker-mid:none;marker-end:none;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;visibility:visible;display:block;overflow:visible;enable-background:accumulate"
          inkscape:r_cx="true"
@@ -374,35 +374,35 @@
        inkscape:r_cy="true"
        inkscape:r_cx="true"
        transform="matrix(-0.6128107,-0.5154406,-0.5177504,0.6100769,58.498602,12.959669)"
-       id="g3219">
+       id="reload3-g3219">
       <path
          sodipodi:type="inkscape:offset"
          inkscape:radius="-1.197237"
          inkscape:original="M 22.125 3.15625 L 7.625 20.5 L 22.71875 33.21875 C 22.718749 33.21875 22.46875 23.34375 22.46875 23.34375 C 41.298509 24.342727 54.468144 35.661007 45.5625 50.25 C 62.614067 34.952315 46.852277 15.923275 22.46875 12.5 L 22.125 3.15625 z "
-         style="opacity:1;fill:url(#linearGradient3239);fill-opacity:1.0;fill-rule:nonzero;stroke:url(#linearGradient3223);stroke-width:1.24973190000000001;stroke-linecap:butt;stroke-linejoin:miter;marker:none;marker-start:none;marker-mid:none;marker-end:none;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:0.70588234999999999;visibility:visible;display:block;overflow:visible"
-         id="path3221"
+         style="opacity:1;fill:url(#reload3-linearGradient3239);fill-opacity:1.0;fill-rule:nonzero;stroke:url(#reload3-linearGradient3223);stroke-width:1.24973190000000001;stroke-linecap:butt;stroke-linejoin:miter;marker:none;marker-start:none;marker-mid:none;marker-end:none;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:0.70588234999999999;visibility:visible;display:block;overflow:visible"
+         id="reload3-path3221"
          d="M 21.0625,6.3125 L 9.3125,20.34375 L 21.46875,30.59375 C 21.39688,27.754893 21.28125,23.375 21.28125,23.375 C 21.27502,23.044409 21.405774,22.725958 21.642519,22.495132 C 21.879264,22.264306 22.200923,22.141654 22.53125,22.15625 C 32.170255,22.667629 40.441027,25.773015 45.28125,30.875 C 48.676469,34.453835 50.102049,39.131532 49.125,44.21875 C 50.368339,42.205641 51.107893,40.194594 51.375,38.21875 C 51.870422,34.55401 50.856988,30.946652 48.5625,27.59375 C 43.973525,20.887947 34.236978,15.361613 22.3125,13.6875 C 21.732114,13.606381 21.295727,13.117098 21.28125,12.53125 L 21.0625,6.3125 z"
          transform="matrix(0.9972307,-2.4605589e-3,-2.4605593e-3,0.9980642,0.2457029,0.2077351)" />
     </g>
     <g
-       id="g2446"
+       id="reload3-g2446"
        transform="translate(4.9035046,6.0195485)">
       <g
          transform="matrix(-1,0,0,1,61.787555,0)"
-         id="g4">
+         id="reload3-g4">
         <linearGradient
            y2="5.25"
            x2="77.269997"
            y1="-10.35"
            x1="66.449997"
            gradientUnits="userSpaceOnUse"
-           id="gradient0">
+           id="reload3-gradient0">
           <stop
-             id="stop17"
+             id="reload3-stop17"
              stop-color="#acff0d"
              offset="0" />
           <stop
-             id="stop19"
+             id="reload3-stop19"
              stop-color="#04a804"
              offset="1" />
         </linearGradient>
@@ -412,13 +412,13 @@
            y1="-20.74"
            x1="57.509998"
            gradientUnits="userSpaceOnUse"
-           id="gradient1">
+           id="reload3-gradient1">
           <stop
-             id="stop24"
+             id="reload3-stop24"
              stop-color="#68fb06"
              offset="0" />
           <stop
-             id="stop26"
+             id="reload3-stop26"
              stop-color="#05d705"
              offset="1" />
         </linearGradient>

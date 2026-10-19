@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <!-- Created with Inkscape (http://www.inkscape.org/) -->
-<svg
+<svg viewBox="0 0 64 64"
    xmlns:dc="http://purl.org/dc/elements/1.1/"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
@@ -14,14 +14,14 @@
    y="0.0000000"
    width="48.000000"
    height="48.000000"
-   id="svg11300"
+   id="gtk-fullscreen-svg11300"
    sodipodi:version="0.32"
    inkscape:version="0.46"
    sodipodi:docname="view-fullscreen.svg"
    sodipodi:docbase="/home/dobey/Projects/gnome-icon-theme/scalable/actions"
    inkscape:output_extension="org.inkscape.output.svg.inkscape">
   <metadata
-     id="metadata66">
+     id="gtk-fullscreen-metadata66">
     <rdf:RDF>
       <cc:Work
          rdf:about="">
@@ -76,7 +76,7 @@
      borderopacity="0.31764706"
      bordercolor="#666"
      pagecolor="#ffffff"
-     id="base"
+     id="gtk-fullscreen-base"
      inkscape:zoom="8"
      inkscape:cx="28.306834"
      inkscape:cy="19.389137"
@@ -86,18 +86,18 @@
      showgrid="false"
      inkscape:showpageshadow="false" />
   <defs
-     id="defs3">
+     id="gtk-fullscreen-defs3">
     <inkscape:perspective
        sodipodi:type="inkscape:persp3d"
        inkscape:vp_x="0 : 24 : 1"
        inkscape:vp_y="0 : 1000 : 0"
        inkscape:vp_z="48 : 24 : 1"
        inkscape:persp3d-origin="24 : 16 : 1"
-       id="perspective35" />
+       id="gtk-fullscreen-perspective35" />
     <radialGradient
        inkscape:collect="always"
        xlink:href="#linearGradient5060"
-       id="radialGradient5031"
+       id="gtk-fullscreen-radialGradient5031"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(-2.774389,0,0,1.969706,112.7623,-872.8854)"
        cx="605.71429"
@@ -107,20 +107,20 @@
        r="117.14286" />
     <linearGradient
        inkscape:collect="always"
-       id="linearGradient5060">
+       id="gtk-fullscreen-linearGradient5060">
       <stop
          style="stop-color:black;stop-opacity:1;"
          offset="0"
-         id="stop5062" />
+         id="gtk-fullscreen-stop5062" />
       <stop
          style="stop-color:black;stop-opacity:0;"
          offset="1"
-         id="stop5064" />
+         id="gtk-fullscreen-stop5064" />
     </linearGradient>
     <radialGradient
        inkscape:collect="always"
        xlink:href="#linearGradient5060"
-       id="radialGradient5029"
+       id="gtk-fullscreen-radialGradient5029"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(2.774389,0,0,1.969706,-1891.633,-872.8854)"
        cx="605.71429"
@@ -129,24 +129,24 @@
        fy="486.64789"
        r="117.14286" />
     <linearGradient
-       id="linearGradient5048">
+       id="gtk-fullscreen-linearGradient5048">
       <stop
          style="stop-color:black;stop-opacity:0;"
          offset="0"
-         id="stop5050" />
+         id="gtk-fullscreen-stop5050" />
       <stop
-         id="stop5056"
+         id="gtk-fullscreen-stop5056"
          offset="0.5"
          style="stop-color:black;stop-opacity:1;" />
       <stop
          style="stop-color:black;stop-opacity:0;"
          offset="1"
-         id="stop5052" />
+         id="gtk-fullscreen-stop5052" />
     </linearGradient>
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient5048"
-       id="linearGradient5027"
+       id="gtk-fullscreen-linearGradient5027"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(2.774389,0,0,1.969706,-1892.179,-872.8854)"
        x1="302.85715"
@@ -154,31 +154,31 @@
        x2="302.85715"
        y2="609.50507" />
     <linearGradient
-       id="linearGradient4816">
+       id="gtk-fullscreen-linearGradient4816">
       <stop
          style="stop-color:#204a87;stop-opacity:1.0000000"
          offset="0.0000000"
-         id="stop4818" />
+         id="gtk-fullscreen-stop4818" />
       <stop
          style="stop-color:#204a87;stop-opacity:0.0000000"
          offset="1.0000000"
-         id="stop4820" />
+         id="gtk-fullscreen-stop4820" />
     </linearGradient>
     <linearGradient
-       id="linearGradient3832">
+       id="gtk-fullscreen-linearGradient3832">
       <stop
          style="stop-color:#ffffff;stop-opacity:1.0000000"
          offset="0.0000000"
-         id="stop3834" />
+         id="gtk-fullscreen-stop3834" />
       <stop
          style="stop-color:#e0e0e0;stop-opacity:1.0000000"
          offset="1.0000000"
-         id="stop3836" />
+         id="gtk-fullscreen-stop3836" />
     </linearGradient>
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient4816"
-       id="linearGradient2264"
+       id="gtk-fullscreen-linearGradient2264"
        gradientUnits="userSpaceOnUse"
        x1="13.050564"
        y1="11.353518"
@@ -188,7 +188,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient3832"
-       id="linearGradient2267"
+       id="gtk-fullscreen-linearGradient2267"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(1.367592,0,0,1.259127,5.978246,4.437132)"
        x1="17.880680"
@@ -201,9 +201,9 @@
        inkscape:vp_y="0 : 1000 : 0"
        inkscape:vp_z="64 : 32 : 1"
        inkscape:persp3d-origin="32 : 21.333333 : 1"
-       id="perspective2441" />
+       id="gtk-fullscreen-perspective2441" />
     <inkscape:perspective
-       id="perspective43"
+       id="gtk-fullscreen-perspective43"
        inkscape:persp3d-origin="32 : 21.333333 : 1"
        inkscape:vp_z="64 : 32 : 1"
        inkscape:vp_y="0 : 1000 : 0"
@@ -212,7 +212,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#gradient3"
-       id="linearGradient3247"
+       id="gtk-fullscreen-linearGradient3247"
        x1="20.222218"
        y1="7.7187505"
        x2="28.777779"
@@ -221,7 +221,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#gradient3"
-       id="linearGradient3255"
+       id="gtk-fullscreen-linearGradient3255"
        x1="38.999996"
        y1="25.00001"
        x2="45.562492"
@@ -230,7 +230,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#gradient3"
-       id="linearGradient3263"
+       id="gtk-fullscreen-linearGradient3263"
        x1="20.222218"
        y1="41.28125"
        x2="28.777779"
@@ -239,7 +239,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#gradient3"
-       id="linearGradient3271"
+       id="gtk-fullscreen-linearGradient3271"
        x1="3.4375007"
        y1="25.00001"
        x2="10"
@@ -248,36 +248,36 @@
   </defs>
   <g
      style="display:inline;opacity:0.58730159"
-     id="g5022"
+     id="gtk-fullscreen-g5022"
      transform="matrix(1.50523e-2,0,0,1.307315e-2,37.96,33.20429)" />
   <path
-     style="opacity:1;color:black;fill:url(#linearGradient3255);fill-opacity:1.0;fill-rule:evenodd;stroke:#000000;stroke-width:1.00000011999999994;stroke-linecap:butt;stroke-linejoin:miter;marker:none;marker-start:none;marker-mid:none;marker-end:none;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;visibility:visible;display:inline;overflow:visible"
+     style="opacity:1;color:black;fill:url(#gtk-fullscreen-linearGradient3255);fill-opacity:1.0;fill-rule:evenodd;stroke:#000000;stroke-width:1.00000011999999994;stroke-linecap:butt;stroke-linejoin:miter;marker:none;marker-start:none;marker-mid:none;marker-end:none;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;visibility:visible;display:inline;overflow:visible"
      d="M 39.499995,21.222229 L 39.499995,28.77779 L 45.062494,25.00001 L 39.499995,21.222229 z "
-     id="path2886"
+     id="gtk-fullscreen-path2886"
      sodipodi:nodetypes="cccc" />
   <path
-     id="path2888"
+     id="gtk-fullscreen-path2888"
      d="M 9.4999999,21.222229 L 9.4999999,28.77779 L 3.9375009,25.00001 L 9.4999999,21.222229 z "
-     style="opacity:1;color:black;fill:url(#linearGradient3271);fill-opacity:1.0;fill-rule:evenodd;stroke:#000000;stroke-width:1.00000011999999994;stroke-linecap:butt;stroke-linejoin:miter;marker:none;marker-start:none;marker-mid:none;marker-end:none;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;visibility:visible;display:inline;overflow:visible"
+     style="opacity:1;color:black;fill:url(#gtk-fullscreen-linearGradient3271);fill-opacity:1.0;fill-rule:evenodd;stroke:#000000;stroke-width:1.00000011999999994;stroke-linecap:butt;stroke-linejoin:miter;marker:none;marker-start:none;marker-mid:none;marker-end:none;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;visibility:visible;display:inline;overflow:visible"
      sodipodi:nodetypes="cccc" />
   <path
-     id="path2890"
+     id="gtk-fullscreen-path2890"
      d="M 28.277779,38.5 L 20.722218,38.5 L 24.499998,44.062499 L 25.48159,42.617178 L 28.277779,38.5 z"
-     style="opacity:1;color:black;fill:url(#linearGradient3263);fill-opacity:1.0;fill-rule:evenodd;stroke:#000000;stroke-width:1.00000011999999994;stroke-linecap:butt;stroke-linejoin:miter;marker:none;marker-start:none;marker-mid:none;marker-end:none;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;visibility:visible;display:inline;overflow:visible"
+     style="opacity:1;color:black;fill:url(#gtk-fullscreen-linearGradient3263);fill-opacity:1.0;fill-rule:evenodd;stroke:#000000;stroke-width:1.00000011999999994;stroke-linecap:butt;stroke-linejoin:miter;marker:none;marker-start:none;marker-mid:none;marker-end:none;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;visibility:visible;display:inline;overflow:visible"
      sodipodi:nodetypes="ccccc" />
   <path
-     style="opacity:1;color:black;fill:url(#linearGradient3247);fill-opacity:1.0;fill-rule:evenodd;stroke:#000000;stroke-width:1.00000011999999994;stroke-linecap:butt;stroke-linejoin:miter;marker:none;marker-start:none;marker-mid:none;marker-end:none;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;visibility:visible;display:inline;overflow:visible"
+     style="opacity:1;color:black;fill:url(#gtk-fullscreen-linearGradient3247);fill-opacity:1.0;fill-rule:evenodd;stroke:#000000;stroke-width:1.00000011999999994;stroke-linecap:butt;stroke-linejoin:miter;marker:none;marker-start:none;marker-mid:none;marker-end:none;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;visibility:visible;display:inline;overflow:visible"
      d="M 28.277779,10.5 L 20.722218,10.5 L 24.499998,4.9375014 L 28.277779,10.5 z "
-     id="path2892"
+     id="gtk-fullscreen-path2892"
      sodipodi:nodetypes="cccc" />
   <g
-     id="g2443"
+     id="gtk-fullscreen-g2443"
      transform="matrix(0.455783,0,0,0.455783,11.648562,8.999428)">
     <g
        transform="matrix(1.2186214,0,0,1.2186214,-21.265131,1.2921082)"
-       id="g4">
+       id="gtk-fullscreen-g4">
       <path
-         id="path6"
+         id="gtk-fullscreen-path6"
          d="M 22,34 L 54,48 L 54,17 L 38,13 L 38,7 L 22,3 L 22,34 z"
          style="fill:none;stroke:#000000;stroke-width:4" />
       <linearGradient
@@ -286,22 +286,22 @@
          y1="-8.8800001"
          x1="56.060001"
          gradientUnits="userSpaceOnUse"
-         id="gradient0">
+         id="gtk-fullscreen-gradient0">
         <stop
-           id="stop9"
+           id="gtk-fullscreen-stop9"
            stop-color="#ededed"
            offset="0" />
         <stop
-           id="stop11"
+           id="gtk-fullscreen-stop11"
            stop-color="#a5a5a5"
            offset="1" />
       </linearGradient>
       <path
-         id="path13"
+         id="gtk-fullscreen-path13"
          d="M 22,8 L 22,34 L 54,48 L 54,17 L 22,8 z"
-         style="fill:url(#gradient0)" />
+         style="fill:url(#gtk-fullscreen-gradient0)" />
       <path
-         id="path15"
+         id="gtk-fullscreen-path15"
          d="M 50,42 L 26,32 L 24,33 L 52,45 L 52,19 L 50,21 L 50,42 z"
          style="fill:#ffffff" />
       <linearGradient
@@ -310,66 +310,66 @@
          y1="6.3000002"
          x1="88.010002"
          gradientUnits="userSpaceOnUse"
-         id="gradient1">
+         id="gtk-fullscreen-gradient1">
         <stop
-           id="stop18"
+           id="gtk-fullscreen-stop18"
            stop-color="#919191"
            offset="0" />
         <stop
-           id="stop20"
+           id="gtk-fullscreen-stop20"
            stop-color="#b5b5b5"
            offset="1" />
       </linearGradient>
       <path
-         id="path22"
+         id="gtk-fullscreen-path22"
          d="M 24,11 L 24,33 L 26,32 L 26,14 L 50,21 L 52,19 L 24,11 z"
-         style="fill:url(#gradient1)" />
+         style="fill:url(#gtk-fullscreen-gradient1)" />
       <linearGradient
          y2="13.42"
          x2="141.58"
          y1="-37.889999"
          x1="119.17"
          gradientUnits="userSpaceOnUse"
-         id="gradient2">
+         id="gtk-fullscreen-gradient2">
         <stop
-           id="stop25"
+           id="gtk-fullscreen-stop25"
            stop-color="#ffffff"
            offset="0" />
         <stop
-           id="stop27"
+           id="gtk-fullscreen-stop27"
            stop-color="#e9e9e9"
            offset="1" />
       </linearGradient>
       <path
-         id="path29"
+         id="gtk-fullscreen-path29"
          d="M 26,14 L 26,32 L 52,43 L 52,22 L 26,14 z"
-         style="fill:url(#gradient2)" />
+         style="fill:url(#gtk-fullscreen-gradient2)" />
       <linearGradient
          y2="16.450001"
          x2="54.150002"
          y1="-2.04"
          x1="51.700001"
          gradientUnits="userSpaceOnUse"
-         id="gradient3">
+         id="gtk-fullscreen-gradient3">
         <stop
-           id="stop32"
+           id="gtk-fullscreen-stop32"
            stop-color="#ffea00"
            offset="0" />
         <stop
-           id="stop34"
+           id="gtk-fullscreen-stop34"
            stop-color="#ffb830"
            offset="1" />
       </linearGradient>
       <path
-         id="path36"
+         id="gtk-fullscreen-path36"
          d="M 22,3 L 22,9 L 38,13.75 L 38,7 L 22,3 z"
-         style="fill:url(#gradient3)" />
+         style="fill:url(#gtk-fullscreen-gradient3)" />
     </g>
     <g
-       id="g2431"
+       id="gtk-fullscreen-g2431"
        transform="matrix(0.9964419,0.5023863,-0.5023863,0.9964419,18.182234,-15.531717)">
       <linearGradient
-         id="linearGradient2433"
+         id="gtk-fullscreen-linearGradient2433"
          gradientUnits="userSpaceOnUse"
          x1="83.050003"
          y1="-5.5500002"
@@ -378,14 +378,14 @@
         <stop
            offset="0"
            stop-color="#faf9d2"
-           id="stop2435" />
+           id="gtk-fullscreen-stop2435" />
         <stop
            offset="1"
            stop-color="#dddb8f"
-           id="stop13" />
+           id="gtk-fullscreen-stop13" />
       </linearGradient>
       <linearGradient
-         id="linearGradient2438"
+         id="gtk-fullscreen-linearGradient2438"
          gradientUnits="userSpaceOnUse"
          x1="34.740002"
          y1="6.0599999"
@@ -394,11 +394,11 @@
         <stop
            offset="0"
            stop-color="#010101"
-           id="stop2440" />
+           id="gtk-fullscreen-stop2440" />
         <stop
            offset="1"
            stop-color="#807e5d"
-           id="stop22" />
+           id="gtk-fullscreen-stop22" />
       </linearGradient>
     </g>
   </g>

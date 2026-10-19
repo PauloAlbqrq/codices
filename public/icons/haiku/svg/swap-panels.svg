@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<svg version="1.1" width="64" height="64" color-interpolation="linearRGB"
+<svg viewBox="0 0 64 64" version="1.1" width="64" height="64" color-interpolation="linearRGB"
      xmlns:svg="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg">
  <g>
   <path style="fill:none; stroke:#545454; stroke-width:4.8057; stroke-linecap:round; stroke-linejoin:round"
@@ -26,11 +26,11 @@
         d="M56.27 35.18C49.11 42.61 41.95 50.02 34.79 57.45C33.24 55.97 31.68 54.47 30.12 53C30.12 53 43.2 40.41 43.2 40.52C43.2 40.65 5.82 40.81 5.82 40.52C5.82 40.18 5.82 34.29 5.82 34.29C22.64 34.59 39.47 34.88 56.27 35.18V35.18V35.18V35.18V35.18z"
         transform="matrix(0.5155,0,0,0.4769,15.729,20.3604)"
   />
-  <linearGradient id="gradient0" gradientUnits="userSpaceOnUse" x1="152.57" y1="61.52" x2="152.57" y2="19.96">
+  <linearGradient id="swap-panels-gradient0" gradientUnits="userSpaceOnUse" x1="152.57" y1="61.52" x2="152.57" y2="19.96">
    <stop offset="0" stop-color="#ffabab"/>
    <stop offset="1" stop-color="#d90000"/>
   </linearGradient>
-  <path style="fill:url(#gradient0)"
+  <path style="fill:url(#swap-panels-gradient0)"
         d="M56.27 35.18C49.11 42.61 41.95 50.02 34.79 57.45C33.24 55.97 31.68 54.47 30.12 53C30.12 53 43.2 40.41 43.2 40.52C43.2 40.65 5.82 40.81 5.82 40.52C5.82 40.18 5.82 34.29 5.82 34.29C22.64 34.59 39.47 34.88 56.27 35.18V35.18V35.18V35.18V35.18z"
         transform="matrix(0.5155,0,0,0.4769,15.729,20.3604)"
   />
@@ -42,11 +42,11 @@
         d="M5.9 28.65C12.76 21.34 19.62 14.02 26.47 6.69C28.04 8.17 29.6 9.63 31.15 11.09C29.29 12.85 18.87 23.38 19 23.38C19.93 23.38 56.41 23.38 56.41 23.38C56.41 25.44 56.41 27.48 56.41 29.54C39.58 29.23 22.73 28.95 5.9 28.65V28.65V28.65V28.65V28.65z"
         transform="matrix(0.5155,0,0,0.4769,15.729,17.3604)"
   />
-  <linearGradient id="gradient1" gradientUnits="userSpaceOnUse" x1="128.86" y1="2.68" x2="128.86" y2="43.63">
+  <linearGradient id="swap-panels-gradient1" gradientUnits="userSpaceOnUse" x1="128.86" y1="2.68" x2="128.86" y2="43.63">
    <stop offset="0" stop-color="#80ff80"/>
    <stop offset="1" stop-color="#00b200"/>
   </linearGradient>
-  <path style="fill:url(#gradient1)"
+  <path style="fill:url(#swap-panels-gradient1)"
         d="M5.9 28.65C12.76 21.34 19.62 14.02 26.47 6.69C28.04 8.17 29.6 9.63 31.15 11.09C29.29 12.85 18.87 23.38 19 23.38C19.93 23.38 56.41 23.38 56.41 23.38C56.41 25.44 56.41 27.48 56.41 29.54C39.58 29.23 22.73 28.95 5.9 28.65V28.65V28.65V28.65V28.65z"
         transform="matrix(0.5155,0,0,0.4769,15.729,17.3604)"
   />

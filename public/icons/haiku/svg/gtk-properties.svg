@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<svg
+<svg viewBox="0 0 64 64"
    xmlns:dc="http://purl.org/dc/elements/1.1/"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
@@ -12,13 +12,13 @@
    width="64"
    height="64"
    color-interpolation="linearRGB"
-   id="svg2"
+   id="gtk-properties-svg2"
    sodipodi:version="0.32"
    inkscape:version="0.46"
    sodipodi:docname="file-generic"
    inkscape:output_extension="org.inkscape.output.svg.inkscape">
   <metadata
-     id="metadata31">
+     id="gtk-properties-metadata31">
     <rdf:RDF>
       <cc:Work
          rdf:about="">
@@ -29,16 +29,16 @@
     </rdf:RDF>
   </metadata>
   <defs
-     id="defs29">
+     id="gtk-properties-defs29">
     <inkscape:perspective
        sodipodi:type="inkscape:persp3d"
        inkscape:vp_x="0 : 32 : 1"
        inkscape:vp_y="0 : 1000 : 0"
        inkscape:vp_z="64 : 32 : 1"
        inkscape:persp3d-origin="32 : 21.333333 : 1"
-       id="perspective33" />
+       id="gtk-properties-perspective33" />
     <inkscape:perspective
-       id="perspective2424"
+       id="gtk-properties-perspective2424"
        inkscape:persp3d-origin="32 : 21.333333 : 1"
        inkscape:vp_z="64 : 32 : 1"
        inkscape:vp_y="0 : 1000 : 0"
@@ -47,7 +47,7 @@
     <radialGradient
        inkscape:collect="always"
        xlink:href="#linearGradient2429"
-       id="radialGradient2434"
+       id="gtk-properties-radialGradient2434"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(0.5714,0,0,0.3333,26,35)"
        cx="0"
@@ -65,7 +65,7 @@
      borderopacity="1.0"
      bordercolor="#666666"
      pagecolor="#ffffff"
-     id="base"
+     id="gtk-properties-base"
      showgrid="false"
      inkscape:zoom="7.28125"
      inkscape:cx="55.759657"
@@ -74,17 +74,17 @@
      inkscape:window-y="34"
      inkscape:current-layer="svg2" />
   <g
-     id="g4">
+     id="gtk-properties-g4">
     <path
        style="fill:#010101; fill-opacity:0.5725"
        d="M27 57L29 59L32.13 55.83L37 59L45.39 47.54L64 38L59 35L61 37L36 49L27 57z            M58 34L62 31L58 29L55 32L58 34z"
-       id="path6" />
+       id="gtk-properties-path6" />
     <path
        style="fill:none; stroke:#010101; stroke-width:4"
        d="M6.25 30C6.25 30 11.87 36 16.87 42.5C21.87 49 26.25 55.75 26.25 55.75L59.12 36.87L32 15L6.25 30z"
-       id="path8" />
+       id="gtk-properties-path8" />
     <radialGradient
-       id="gradient0"
+       id="gtk-properties-gradient0"
        gradientUnits="userSpaceOnUse"
        cx="0"
        cy="0"
@@ -93,22 +93,22 @@
       <stop
          offset="1"
          stop-color="#c0d5ff"
-         id="stop11" />
+         id="gtk-properties-stop11" />
       <stop
          offset="0.4886"
          stop-color="#896eff"
-         id="stop13" />
+         id="gtk-properties-stop13" />
     </radialGradient>
     <path
-       style="fill:url(#gradient0)"
+       style="fill:url(#gtk-properties-gradient0)"
        d="M6.25 30C6.25 30 11.87 36 16.87 42.5C21.87 49 26.25 55.75 26.25 55.75L59.12 36.87L32 15L6.25 30z"
-       id="path15" />
+       id="gtk-properties-path15" />
     <path
        style="fill:none; stroke:#010101; stroke-width:4"
        d="M2.62 30.87C2.62 30.87 10.95 36.26 19 41.87C27.44 47.75 35.75 52.75 35.75 52.75L58.12 26.37C58.12 26.37 45.44 20.7 35.37 15.37C30.18 12.62 26 9.37 26 9.37L2.62 30.87z"
-       id="path17" />
+       id="gtk-properties-path17" />
     <linearGradient
-       id="gradient1"
+       id="gtk-properties-gradient1"
        gradientUnits="userSpaceOnUse"
        x1="105.45"
        y1="-23.42"
@@ -117,26 +117,26 @@
       <stop
          offset="0"
          stop-color="#a5b1ff"
-         id="stop20" />
+         id="gtk-properties-stop20" />
       <stop
          offset="0.7386"
          stop-color="#eaf1ff"
-         id="stop22" />
+         id="gtk-properties-stop22" />
       <stop
          offset="1"
          stop-color="#b3b8ff"
-         id="stop24" />
+         id="gtk-properties-stop24" />
     </linearGradient>
     <path
-       style="fill:url(#gradient1)"
+       style="fill:url(#gtk-properties-gradient1)"
        d="M2.62 30.87C2.62 30.87 10.95 36.26 19 41.87C27.44 47.75 35.75 52.75 35.75 52.75L58.12 26.37C58.12 26.37 45.44 20.7 35.37 15.37C30.18 12.62 26 9.37 26 9.37L2.62 30.87z"
-       id="path26" />
+       id="gtk-properties-path26" />
   </g>
   <g
-     id="g2408"
+     id="gtk-properties-g2408"
      transform="matrix(0.715058,-0.6990651,0.6990651,0.715058,4.0997006,23.320096)">
     <path
-       id="path2410"
+       id="gtk-properties-path2410"
        d="M 12,34 L 12,40 L 16,42 L 20,40 L 20,34 L 24,38 L 24,44 L 20,47 L 20,60 C 20,60 20,62 16,62 C 12,62 12,60 12,60 L 12,47 L 8,44 L 8,38 L 12,34 z"
        style="fill:none;stroke:#010000;stroke-width:4;stroke-linejoin:round" />
     <linearGradient
@@ -145,19 +145,19 @@
        y1="-37.990002"
        x1="64.849998"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient2429">
+       id="gtk-properties-linearGradient2429">
       <stop
-         id="stop2413"
+         id="gtk-properties-stop2413"
          stop-color="#ebebeb"
          offset="0" />
       <stop
-         id="stop2415"
+         id="gtk-properties-stop2415"
          stop-color="#adadad"
          offset="1" />
     </linearGradient>
     <path
-       id="path2417"
+       id="gtk-properties-path2417"
        d="M 12,34 L 12,40 L 16,42 L 20,40 L 20,34 L 24,38 L 24,44 L 20,47 L 20,60 C 20,60 20,62 16,62 C 12,62 12,60 12,60 L 12,47 L 8,44 L 8,38 L 12,34 z"
-       style="fill:url(#radialGradient2434);fill-opacity:1" />
+       style="fill:url(#gtk-properties-radialGradient2434);fill-opacity:1" />
   </g>
 </svg>

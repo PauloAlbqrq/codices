@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <!-- Created with Inkscape (http://www.inkscape.org/) -->
-<svg
+<svg viewBox="0 0 64 64"
    xmlns:dc="http://purl.org/dc/elements/1.1/"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
@@ -14,7 +14,7 @@
    inkscape:export-filename="/home/jimmac/Desktop/wi-fi.png"
    width="48"
    height="48"
-   id="svg11300"
+   id="stock-close-svg11300"
    sodipodi:version="0.32"
    inkscape:version="0.46"
    sodipodi:docbase="/home/dobey/Projects/gnome-icon-theme/scalable/emblems"
@@ -22,57 +22,57 @@
    inkscape:output_extension="org.inkscape.output.svg.inkscape"
    version="1.0">
   <defs
-     id="defs3">
+     id="stock-close-defs3">
     <inkscape:perspective
        sodipodi:type="inkscape:persp3d"
        inkscape:vp_x="0 : 24 : 1"
        inkscape:vp_y="0 : 1000 : 0"
        inkscape:vp_z="48 : 24 : 1"
        inkscape:persp3d-origin="24 : 16 : 1"
-       id="perspective30" />
+       id="stock-close-perspective30" />
     <linearGradient
        inkscape:collect="always"
-       id="linearGradient7000">
+       id="stock-close-linearGradient7000">
       <stop
          style="stop-color:#ffffff;stop-opacity:1;"
          offset="0"
-         id="stop7002" />
+         id="stock-close-stop7002" />
       <stop
          style="stop-color:#ffffff;stop-opacity:0;"
          offset="1"
-         id="stop7004" />
+         id="stock-close-stop7004" />
     </linearGradient>
     <linearGradient
        inkscape:collect="always"
-       id="linearGradient6964">
+       id="stock-close-linearGradient6964">
       <stop
          style="stop-color:#000000;stop-opacity:1;"
          offset="0"
-         id="stop6966" />
+         id="stock-close-stop6966" />
       <stop
          style="stop-color:#000000;stop-opacity:0;"
          offset="1"
-         id="stop6968" />
+         id="stock-close-stop6968" />
     </linearGradient>
     <linearGradient
-       id="linearGradient2790">
+       id="stock-close-linearGradient2790">
       <stop
          style="stop-color:white;stop-opacity:1;"
          offset="0"
-         id="stop2792" />
+         id="stock-close-stop2792" />
       <stop
-         id="stop2798"
+         id="stock-close-stop2798"
          offset="0.8108108"
          style="stop-color:#d3d7cf;stop-opacity:1;" />
       <stop
          style="stop-color:#959e8b;stop-opacity:1;"
          offset="1"
-         id="stop2794" />
+         id="stock-close-stop2794" />
     </linearGradient>
     <linearGradient
        inkscape:collect="always"
        xlink:href="#gradient3"
-       id="linearGradient6945"
+       id="stock-close-linearGradient6945"
        x1="4.3764215"
        y1="0.068979882"
        x2="19.255854"
@@ -82,7 +82,7 @@
     <radialGradient
        inkscape:collect="always"
        xlink:href="#linearGradient6964"
-       id="radialGradient6970"
+       id="stock-close-radialGradient6970"
        cx="-2"
        cy="19.5"
        fx="-2"
@@ -93,7 +93,7 @@
     <radialGradient
        inkscape:collect="always"
        xlink:href="#linearGradient6964"
-       id="radialGradient6972"
+       id="stock-close-radialGradient6972"
        cx="-2"
        cy="19.5"
        fx="-2"
@@ -104,7 +104,7 @@
     <radialGradient
        inkscape:collect="always"
        xlink:href="#linearGradient6964"
-       id="radialGradient6976"
+       id="stock-close-radialGradient6976"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(1,0,0,0.5,0,9.75)"
        cx="-2"
@@ -115,7 +115,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient7000"
-       id="linearGradient7006"
+       id="stock-close-linearGradient7006"
        x1="17.838388"
        y1="19.939341"
        x2="39.418972"
@@ -124,7 +124,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient7000"
-       id="linearGradient7010"
+       id="stock-close-linearGradient7010"
        gradientUnits="userSpaceOnUse"
        x1="17.838388"
        y1="19.939341"
@@ -136,7 +136,7 @@
        y1="5.29778"
        x1="10.364615"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient3254"
+       id="stock-close-linearGradient3254"
        xlink:href="#gradient3"
        inkscape:collect="always" />
     <inkscape:perspective
@@ -145,7 +145,7 @@
        inkscape:vp_y="0 : 1000 : 0"
        inkscape:vp_z="64 : 32 : 1"
        inkscape:persp3d-origin="32 : 21.333333 : 1"
-       id="perspective49" />
+       id="stock-close-perspective49" />
     <radialGradient
        r="8.5625"
        fy="17.625"
@@ -154,7 +154,7 @@
        cx="10.5625"
        gradientTransform="matrix(1,0,0,0.350365,0,11.44982)"
        gradientUnits="userSpaceOnUse"
-       id="radialGradient2192"
+       id="stock-close-radialGradient2192"
        xlink:href="#linearGradient5186"
        inkscape:collect="always" />
     <radialGradient
@@ -165,7 +165,7 @@
        cx="10.5625"
        gradientTransform="matrix(0.9642909,0,0,0.3378538,0.3771775,11.67033)"
        gradientUnits="userSpaceOnUse"
-       id="radialGradient2189"
+       id="stock-close-radialGradient2189"
        xlink:href="#linearGradient5186"
        inkscape:collect="always" />
     <radialGradient
@@ -176,7 +176,7 @@
        cx="10.5625"
        gradientTransform="matrix(0.9522895,0,0,0.3336489,0.5039423,11.744441)"
        gradientUnits="userSpaceOnUse"
-       id="radialGradient2185"
+       id="stock-close-radialGradient2185"
        xlink:href="#linearGradient5186"
        inkscape:collect="always" />
     <radialGradient
@@ -187,7 +187,7 @@
        cx="16.502085"
        gradientTransform="matrix(1.1574281,0,0,0.5826333,-2.5978912,8.124026)"
        gradientUnits="userSpaceOnUse"
-       id="radialGradient3888"
+       id="stock-close-radialGradient3888"
        xlink:href="#linearGradient3799"
        inkscape:collect="always" />
     <linearGradient
@@ -196,7 +196,7 @@
        y1="5.29778"
        x1="10.364615"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient3886"
+       id="stock-close-linearGradient3886"
        xlink:href="#linearGradient5154"
        inkscape:collect="always" />
     <radialGradient
@@ -207,57 +207,57 @@
        cx="11.004161"
        gradientTransform="matrix(1.5405641,0,0,1.5392619,-4.0668303,-13.331411)"
        gradientUnits="userSpaceOnUse"
-       id="radialGradient3884"
+       id="stock-close-radialGradient3884"
        xlink:href="#gradient3"
        inkscape:collect="always" />
     <linearGradient
-       id="linearGradient5186">
+       id="stock-close-linearGradient5186">
       <stop
-         id="stop5188"
+         id="stock-close-stop5188"
          offset="0"
          style="stop-color:black;stop-opacity:1;" />
       <stop
-         id="stop5190"
+         id="stock-close-stop5190"
          offset="1"
          style="stop-color:black;stop-opacity:0;" />
     </linearGradient>
     <linearGradient
-       id="linearGradient5162">
+       id="stock-close-linearGradient5162">
       <stop
          style="stop-color:#9c9e99;stop-opacity:1;"
          offset="0"
-         id="stop5166" />
+         id="stock-close-stop5166" />
       <stop
          style="stop-color:#868883;stop-opacity:1;"
          offset="1"
-         id="stop5164" />
+         id="stock-close-stop5164" />
     </linearGradient>
     <linearGradient
-       id="linearGradient5154"
+       id="stock-close-linearGradient5154"
        inkscape:collect="always">
       <stop
-         id="stop5156"
+         id="stock-close-stop5156"
          offset="0"
          style="stop-color:#ffffff;stop-opacity:1;" />
       <stop
-         id="stop5158"
+         id="stock-close-stop5158"
          offset="1"
          style="stop-color:#ffffff;stop-opacity:0;" />
     </linearGradient>
     <linearGradient
-       id="linearGradient3799"
+       id="stock-close-linearGradient3799"
        inkscape:collect="always">
       <stop
-         id="stop3801"
+         id="stock-close-stop3801"
          offset="0"
          style="stop-color:#555753;stop-opacity:1" />
       <stop
-         id="stop3803"
+         id="stock-close-stop3803"
          offset="1"
          style="stop-color:#555753;stop-opacity:0" />
     </linearGradient>
     <inkscape:perspective
-       id="perspective33"
+       id="stock-close-perspective33"
        inkscape:persp3d-origin="24 : 16 : 1"
        inkscape:vp_z="48 : 24 : 1"
        inkscape:vp_y="0 : 1000 : 0"
@@ -266,7 +266,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#gradient3"
-       id="linearGradient3270"
+       id="stock-close-linearGradient3270"
        x1="10.5125"
        y1="23.5"
        x2="38.487499"
@@ -275,7 +275,7 @@
     <radialGradient
        inkscape:collect="always"
        xlink:href="#linearGradient5186"
-       id="radialGradient3272"
+       id="stock-close-radialGradient3272"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(1,0,0,0.350365,0,11.44982)"
        cx="10.5625"
@@ -286,7 +286,7 @@
     <radialGradient
        inkscape:collect="always"
        xlink:href="#linearGradient5186"
-       id="radialGradient3274"
+       id="stock-close-radialGradient3274"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(0.9522895,0,0,0.3336489,0.5039423,11.744441)"
        cx="10.5625"
@@ -297,7 +297,7 @@
     <radialGradient
        inkscape:collect="always"
        xlink:href="#linearGradient5186"
-       id="radialGradient3276"
+       id="stock-close-radialGradient3276"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(0.9642909,0,0,0.3378538,0.3771775,11.67033)"
        cx="10.5625"
@@ -308,7 +308,7 @@
     <radialGradient
        inkscape:collect="always"
        xlink:href="#gradient3"
-       id="radialGradient3278"
+       id="stock-close-radialGradient3278"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(1.5405641,0,0,1.5392619,-4.0668303,-13.331411)"
        cx="11.004161"
@@ -319,7 +319,7 @@
     <radialGradient
        inkscape:collect="always"
        xlink:href="#linearGradient3799"
-       id="radialGradient3280"
+       id="stock-close-radialGradient3280"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(1.1574281,0,0,0.5826333,-2.5978912,8.124026)"
        cx="16.502085"
@@ -331,7 +331,7 @@
   <sodipodi:namedview
      stroke="#ef2929"
      fill="#888a85"
-     id="base"
+     id="stock-close-base"
      pagecolor="#ffffff"
      bordercolor="#666666"
      borderopacity="0.25490196"
@@ -356,7 +356,7 @@
      inkscape:grid-points="false"
      inkscape:guide-bbox="true" />
   <metadata
-     id="metadata4">
+     id="stock-close-metadata4">
     <rdf:RDF>
       <cc:Work
          rdf:about="">
@@ -400,33 +400,33 @@
     </rdf:RDF>
   </metadata>
   <g
-     id="layer1"
+     id="stock-close-layer1"
      inkscape:label="Layer 1"
      inkscape:groupmode="layer">
     <g
-       id="g6978"
+       id="stock-close-g6978"
        style="opacity:0.7238806"
        transform="matrix(1.8719362,0,0,1.5205944,5.0000002,10.484903)" />
     <path
-       style="fill:url(#linearGradient6945);fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       style="fill:url(#stock-close-linearGradient6945);fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
        d="M 14.82647,9.5500008 L 9.55,14.826471 L 19.22353,24.5 L 9.55,34.17353 L 14.82647,39.45 L 24.500002,29.776471 L 34.17352,39.45 L 39.45,34.17353 L 29.77647,24.5 L 39.45,14.826471 L 34.17352,9.5500008 L 24.500002,19.22353 L 14.82647,9.5500008 z "
-       id="path6930" />
+       id="stock-close-path6930" />
     <g
        inkscape:label="Layer 1"
-       id="g2471"
+       id="stock-close-g2471"
        transform="translate(44.624999,5.560335)">
       <g
-         id="g3821"
+         id="stock-close-g3821"
          transform="matrix(1.2307692,0,0,1.2307692,3.222518,7.3727903)">
         <g
            transform="translate(4.5267189,9.405604)"
-           id="g3823" />
+           id="stock-close-g3823" />
       </g>
       <g
          transform="translate(43.563339,-36.052038)"
-         id="g4">
+         id="stock-close-g4">
         <linearGradient
-           id="gradient0"
+           id="stock-close-gradient0"
            gradientUnits="userSpaceOnUse"
            x1="55.689999"
            y1="-10.23"
@@ -435,14 +435,14 @@
           <stop
              offset="0"
              stop-color="#5c5c5c"
-             id="stop15" />
+             id="stock-close-stop15" />
           <stop
              offset="1"
              stop-color="#838383"
-             id="stop17" />
+             id="stock-close-stop17" />
         </linearGradient>
         <radialGradient
-           id="gradient1"
+           id="stock-close-gradient1"
            gradientUnits="userSpaceOnUse"
            cx="0"
            cy="0"
@@ -451,14 +451,14 @@
           <stop
              offset="0"
              stop-color="#29b6ff"
-             id="stop22" />
+             id="stock-close-stop22" />
           <stop
              offset="1"
              stop-color="#035492"
-             id="stop24" />
+             id="stock-close-stop24" />
         </radialGradient>
         <radialGradient
-           id="gradient2"
+           id="stock-close-gradient2"
            gradientUnits="userSpaceOnUse"
            cx="0"
            cy="0"
@@ -467,14 +467,14 @@
           <stop
              offset="0"
              stop-color="#9ff699"
-             id="stop29" />
+             id="stock-close-stop29" />
           <stop
              offset="1"
              stop-color="#049a43"
-             id="stop31" />
+             id="stock-close-stop31" />
         </radialGradient>
         <linearGradient
-           id="gradient3"
+           id="stock-close-gradient3"
            gradientUnits="userSpaceOnUse"
            x1="20.219999"
            y1="30.450001"
@@ -483,11 +483,11 @@
           <stop
              offset="0"
              stop-color="#ff8875"
-             id="stop38" />
+             id="stock-close-stop38" />
           <stop
              offset="1"
              stop-color="#ff0505"
-             id="stop40" />
+             id="stock-close-stop40" />
         </linearGradient>
       </g>
     </g>

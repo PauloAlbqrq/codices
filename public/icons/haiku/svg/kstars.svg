@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<svg version="1.1" width="64" height="64" color-interpolation="linearRGB"
+<svg viewBox="0 0 64 64" version="1.1" width="64" height="64" color-interpolation="linearRGB"
      xmlns:svg="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg">
  <g>
   <path style="fill:#4b4b4b"
@@ -58,20 +58,20 @@
         d="M31.98 59.96L22.5 69.31C21.48 69.57 20.84 69 21.11 68.4L29.79 57.96L31.98 59.96z"
         transform="matrix(0.8745,0,0,0.7693,4.0246,0.9162)"
   />
-  <linearGradient id="gradient0" gradientUnits="userSpaceOnUse" x1="-33.05" y1="37.42" x2="-1.17" y2="-10.39">
+  <linearGradient id="kstars-gradient0" gradientUnits="userSpaceOnUse" x1="-33.05" y1="37.42" x2="-1.17" y2="-10.39">
    <stop offset="0" stop-color="#000001"/>
    <stop offset="1" stop-color="#f6bb49"/>
   </linearGradient>
-  <path style="fill:url(#gradient0)"
+  <path style="fill:url(#kstars-gradient0)"
         d="M26.93 5.5C29.25 5.17 31.79 6.58 31.44 9.3C32.16 20.74 25.38 32 15.98 38.16C13.24 39.66 7.82 42.04 6.61 37.76C4.74 31.03 7.5 24.09 10.83 18.31C14.61 12.6 19.67 6.37 26.93 5.5
            M25.65 6.31C20.22 7.08 17.5 11.97 13.72 15.02C9.66 21.55 5.25 29.2 7.23 37.15C8.14 40.02 11.38 39.78 13.57 38.61C18.86 36.48 22.92 32.15 25.8 27.35C29.38 21.6 32.03 14.69 30.58 7.84C30.13 5.72 27.19 6.11 25.65 6.31z"
         transform="matrix(0.8745,0,0,0.7693,4.0246,0.9162)"
   />
-  <linearGradient id="gradient1" gradientUnits="userSpaceOnUse" x1="-33.05" y1="37.42" x2="-1.17" y2="-10.39">
+  <linearGradient id="kstars-gradient1" gradientUnits="userSpaceOnUse" x1="-33.05" y1="37.42" x2="-1.17" y2="-10.39">
    <stop offset="0" stop-color="#000001"/>
    <stop offset="1" stop-color="#f6bb49"/>
   </linearGradient>
-  <path style="fill:url(#gradient1)"
+  <path style="fill:url(#kstars-gradient1)"
         d="M29.03 39.12C34.22 33.02 38.96 25.96 39.65 17.76C43.05 23.56 46.23 29.51 49.57 35.35C49.96 35 50.29 34.61 50.65 34.23C51.56 36.95 53.87 38.34 55.8 40.15C53.85 41.35 52.67 42.84 54.88 44.65C57.76 49.73 51.92 57.7 46.2 55.44C44.83 54.91 43.45 54.45 42.09 53.89L41.58 53.66C41.05 48.62 34.47 46.31 30.73 49.61C26.86 48.34 23.03 46.87 19.25 45.33C23.02 44.19 26.46 42.11 29.03 39.12"
         transform="matrix(0.8745,0,0,0.7693,4.0246,0.9162)"
   />
@@ -79,28 +79,28 @@
         d="M29.03 39.12C34.22 33.02 38.96 25.96 39.65 17.76C43.05 23.56 46.23 29.51 49.57 35.35C49.96 35 50.29 34.61 50.65 34.23C51.56 36.95 53.87 38.34 55.8 40.15C53.85 41.35 52.67 42.84 54.88 44.65C57.76 49.73 51.92 57.7 46.2 55.44C44.83 54.91 43.45 54.45 42.09 53.89L41.58 53.66C41.05 48.62 34.47 46.31 30.73 49.61C26.86 48.34 23.03 46.87 19.25 45.33C23.02 44.19 26.46 42.11 29.03 39.12"
         transform="matrix(0.8745,0,0,0.7693,4.0246,0.9162)"
   />
-  <linearGradient id="gradient2" gradientUnits="userSpaceOnUse" x1="-33.05" y1="37.42" x2="-1.17" y2="-10.39">
+  <linearGradient id="kstars-gradient2" gradientUnits="userSpaceOnUse" x1="-33.05" y1="37.42" x2="-1.17" y2="-10.39">
    <stop offset="0" stop-color="#000001"/>
    <stop offset="1" stop-color="#f6bb49"/>
   </linearGradient>
-  <path style="fill:url(#gradient2)"
+  <path style="fill:url(#kstars-gradient2)"
         d="M55.51 29.71C58.45 29.55 61.1 32.39 60.72 35.16C58.04 36.51 55.19 32.68 55.51 30.2
            M56.48 30.76C56.11 32.74 58.14 34.74 60.08 34.5C60.13 32.42 58.6 30.72 56.48 30.76z"
         transform="matrix(0.8745,0,0,0.7693,4.0246,0.9162)"
   />
-  <radialGradient id="gradient3" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="64" gradientTransform="matrix(0.3989,0.3337,-0.3692,0.4414,16.0502,9.6934)">
+  <radialGradient id="kstars-gradient3" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="64" gradientTransform="matrix(0.3989,0.3337,-0.3692,0.4414,16.0502,9.6934)">
    <stop offset="0" stop-color="#ffffff" stop-opacity="0.996"/>
    <stop offset="1" stop-color="#05d3f9" stop-opacity="0.6196"/>
   </radialGradient>
-  <path style="fill:url(#gradient3)"
+  <path style="fill:url(#kstars-gradient3)"
         d="M25.65 6.31C27.19 6.11 30.13 5.72 30.58 7.84C32.03 14.69 29.38 21.6 25.8 27.35C22.92 32.15 18.86 36.48 13.57 38.61C11.38 39.78 8.14 40.02 7.23 37.15C5.25 29.2 9.66 21.55 13.72 15.02C17.5 11.97 20.22 7.08 25.65 6.31"
         transform="matrix(0.8745,0,0,0.7693,4.0246,0.9162)"
   />
-  <radialGradient id="gradient4" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="64" gradientTransform="matrix(0.3989,0.3337,-0.3692,0.4414,16.0502,9.6934)">
+  <radialGradient id="kstars-gradient4" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="64" gradientTransform="matrix(0.3989,0.3337,-0.3692,0.4414,16.0502,9.6934)">
    <stop offset="0" stop-color="#ffffff" stop-opacity="0.996"/>
    <stop offset="1" stop-color="#05d3f9" stop-opacity="0.6196"/>
   </radialGradient>
-  <path style="fill:url(#gradient4)"
+  <path style="fill:url(#kstars-gradient4)"
         d="M56.42 30.57C58.54 30.54 60.13 32.42 60.08 34.5C58.21 35.47 55.69 32.26 56.42 30.57z"
         transform="matrix(0.8745,0,0,0.7693,4.0246,0.9162)"
   />
@@ -108,19 +108,19 @@
         d="M35.25 48.17C38.62 48.17 41.27 50.86 41.27 54.28C41.27 57.7 38.62 60.39 35.25 60.39C31.88 60.39 29.23 57.7 29.23 54.28C29.23 50.86 31.88 48.17 35.25 48.17z"
         transform="matrix(0.8745,0,0,0.7693,4.0246,0.9162)"
   />
-  <linearGradient id="gradient5" gradientUnits="userSpaceOnUse" x1="-33.05" y1="37.42" x2="-1.17" y2="-10.39">
+  <linearGradient id="kstars-gradient5" gradientUnits="userSpaceOnUse" x1="-33.05" y1="37.42" x2="-1.17" y2="-10.39">
    <stop offset="0" stop-color="#000001"/>
    <stop offset="1" stop-color="#f6bb49"/>
   </linearGradient>
-  <path style="fill:url(#gradient5)"
+  <path style="fill:url(#kstars-gradient5)"
         d="M35.25 48.17C38.62 48.17 41.27 50.86 41.27 54.28C41.27 57.7 38.62 60.39 35.25 60.39C31.88 60.39 29.23 57.7 29.23 54.28C29.23 50.86 31.88 48.17 35.25 48.17z"
         transform="matrix(0.8745,0,0,0.7693,4.0246,0.9162)"
   />
-  <radialGradient id="gradient6" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="64" gradientTransform="matrix(0.3989,0.3337,-0.3692,0.4414,16.0502,9.6934)">
+  <radialGradient id="kstars-gradient6" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="64" gradientTransform="matrix(0.3989,0.3337,-0.3692,0.4414,16.0502,9.6934)">
    <stop offset="0" stop-color="#ffffff" stop-opacity="0.996"/>
    <stop offset="1" stop-color="#05d3f9" stop-opacity="0.6196"/>
   </radialGradient>
-  <path style="fill:url(#gradient6)"
+  <path style="fill:url(#kstars-gradient6)"
         d="M37.3 34.67C41.32 38.24 47.59 41.86 49.36 47.51C44.01 45.19 39.85 41.51 35.76 37.6C34.91 36.22 35.73 34.82 37.3 34.67z"
         transform="matrix(0.8745,0,0,0.7693,4.0246,0.9162)"
   />

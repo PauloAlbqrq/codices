@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<svg version="1.1" width="64" height="64" color-interpolation="linearRGB"
+<svg viewBox="0 0 64 64" version="1.1" width="64" height="64" color-interpolation="linearRGB"
      xmlns:svg="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg">
  <g>
   <path style="fill:none; stroke:#000000; stroke-opacity:0.4; stroke-width:9.8186; stroke-linecap:round; stroke-linejoin:round"
@@ -10,22 +10,22 @@
         d="M51.63 51.63C48.77 48.77 45.9 45.9 43.04 43.04
            M44.25 27.07C44.25 17.57 36.56 9.89 27.07 9.89C17.57 9.89 9.89 17.57 9.89 27.07C9.89 36.56 17.57 44.25 27.07 44.25C36.56 44.25 44.25 36.56 44.25 27.07V27.07V27.07V27.07V27.07z"
   />
-  <linearGradient id="gradient0" gradientUnits="userSpaceOnUse" x1="162.1" y1="4.98" x2="162.1" y2="54.08">
+  <linearGradient id="y-zoom-in-gradient0" gradientUnits="userSpaceOnUse" x1="162.1" y1="4.98" x2="162.1" y2="54.08">
    <stop offset="0" stop-color="#ffffff"/>
    <stop offset="1" stop-color="#e5e5e5"/>
   </linearGradient>
-  <path style="fill:none; stroke:url(#gradient0); stroke-width:4.9092; stroke-linecap:round"
+  <path style="fill:none; stroke:url(#y-zoom-in-gradient0); stroke-width:4.9092; stroke-linecap:round"
         d="M51.63 51.63C48.77 48.77 45.9 45.9 43.04 43.04
            M44.25 27.07C44.25 17.57 36.56 9.89 27.07 9.89C17.57 9.89 9.89 17.57 9.89 27.07C9.89 36.56 17.57 44.25 27.07 44.25C36.56 44.25 44.25 36.56 44.25 27.07V27.07V27.07V27.07V27.07z"
   />
   <path style="fill:none; stroke:#2059ce; stroke-width:4.9092"
         d="M27.07 14.81C20.29 14.81 14.81 20.29 14.81 27.07C14.81 33.86 20.29 39.36 27.07 39.36C33.86 39.36 39.36 33.86 39.36 27.07C39.36 20.29 33.86 14.81 27.07 14.81V14.81V14.81V14.81V14.81z"
   />
-  <radialGradient id="gradient1" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="64" gradientTransform="matrix(-0.1915,0,0,-0.1915,23.4102,23.4102)">
+  <radialGradient id="y-zoom-in-gradient1" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="64" gradientTransform="matrix(-0.1915,0,0,-0.1915,23.4102,23.4102)">
    <stop offset="0" stop-color="#ffffff"/>
    <stop offset="1" stop-color="#bdeafa"/>
   </radialGradient>
-  <path style="fill:url(#gradient1)"
+  <path style="fill:url(#y-zoom-in-gradient1)"
         d="M27.07 14.81C20.29 14.81 14.81 20.29 14.81 27.07C14.81 33.86 20.29 39.36 27.07 39.36C33.86 39.36 39.36 33.86 39.36 27.07C39.36 20.29 33.86 14.81 27.07 14.81V14.81V14.81V14.81V14.81z"
   />
   <path style="fill:none; stroke:#2059ce; stroke-width:3.2; stroke-linejoin:round"

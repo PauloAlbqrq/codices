@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<svg version="1.1" width="64" height="64" color-interpolation="linearRGB"
+<svg viewBox="0 0 64 64" version="1.1" width="64" height="64" color-interpolation="linearRGB"
      xmlns:svg="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg">
  <g>
   <path style="fill:#000000; fill-opacity:0.4078"
@@ -10,30 +10,30 @@
         d="M14.24 38.74V10.5L28.11 3.61L57.87 12.24V39.61L44.37 52.87L14.24 38.74z"
         transform="matrix(0.9403,0,0,1.035,-5.8008,4.7087)"
   />
-  <linearGradient id="gradient0" gradientUnits="userSpaceOnUse" x1="-64" y1="-64" x2="64" y2="-64">
+  <linearGradient id="radio-gradient0" gradientUnits="userSpaceOnUse" x1="-64" y1="-64" x2="64" y2="-64">
    <stop offset="0.4824" stop-color="#d4d4d4"/>
    <stop offset="1" stop-color="#909090"/>
   </linearGradient>
-  <path style="fill:url(#gradient0)"
+  <path style="fill:url(#radio-gradient0)"
         d="M9.74 41.61V7.74L42.37 19.5L41.74 58.5L9.74 41.61z"
         transform="matrix(0.8671,0,0,0.8434,-0.4007,9.19)"
   />
-  <linearGradient id="gradient1" gradientUnits="userSpaceOnUse" x1="-64" y1="-64" x2="64" y2="-64">
+  <linearGradient id="radio-gradient1" gradientUnits="userSpaceOnUse" x1="-64" y1="-64" x2="64" y2="-64">
    <stop offset="0" stop-color="#ffffff"/>
    <stop offset="1" stop-color="#d3d3d3"/>
   </linearGradient>
-  <path style="fill:url(#gradient1)"
+  <path style="fill:url(#radio-gradient1)"
         d="M11.87 8.5L25.5 1.11L54.37 11.11L42 22L11.87 8.5z"
         transform="matrix(0.9293,0,0,0.8572,-2.7367,8.3328)"
   />
   <path style="fill:none; stroke:#000000; stroke-opacity:0.4196; stroke-width:1"
         d="M41.12 19H46"
   />
-  <linearGradient id="gradient2" gradientUnits="userSpaceOnUse" x1="-64" y1="-64" x2="64" y2="-64">
+  <linearGradient id="radio-gradient2" gradientUnits="userSpaceOnUse" x1="-64" y1="-64" x2="64" y2="-64">
    <stop offset="0.6705" stop-color="#474747"/>
    <stop offset="1" stop-color="#a0a0a0"/>
   </linearGradient>
-  <path style="fill:url(#gradient2)"
+  <path style="fill:url(#radio-gradient2)"
         d="M41.11 21.74L54.87 10.5V43.11L41 58.37L41.11 21.74z"
         transform="matrix(0.8699,0,0,0.8625,0.2696,8.028)"
   />

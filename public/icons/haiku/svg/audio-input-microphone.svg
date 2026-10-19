@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<svg version="1.1" width="64" height="64" color-interpolation="linearRGB"
+<svg viewBox="0 0 64 64" version="1.1" width="64" height="64" color-interpolation="linearRGB"
      xmlns:svg="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg">
  <g>
-  <linearGradient id="gradient0" gradientUnits="userSpaceOnUse" x1="65.05" y1="43.9" x2="71.69" y2="52.06">
+  <linearGradient id="audio-input-microphone-gradient0" gradientUnits="userSpaceOnUse" x1="65.05" y1="43.9" x2="71.69" y2="52.06">
    <stop offset="0" stop-color="#000000"/>
    <stop offset="1" stop-color="#000000" stop-opacity="0"/>
   </linearGradient>
-  <path style="fill:none; stroke:url(#gradient0); stroke-width:4"
+  <path style="fill:none; stroke:url(#audio-input-microphone-gradient0); stroke-width:4"
         d="M32 50C36 50 34 60 40 60C46 60 48 50 52 54L60 62"
         transform="matrix(0.8556,0,0,0.8945,3.8632,3.9624)"
   />
@@ -22,31 +22,31 @@
         d="M30 44L24 50C20 54 16 52 16 52C16 52 12 50 14 46L18 38L30 44z"
         transform="matrix(0.8556,0,0,0.8945,3.8632,3.9624)"
   />
-  <linearGradient id="gradient1" gradientUnits="userSpaceOnUse" x1="48.27" y1="48.13" x2="48.22" y2="64.05">
+  <linearGradient id="audio-input-microphone-gradient1" gradientUnits="userSpaceOnUse" x1="48.27" y1="48.13" x2="48.22" y2="64.05">
    <stop offset="0" stop-color="#000000"/>
    <stop offset="0.6665" stop-color="#000000"/>
    <stop offset="1" stop-color="#000000" stop-opacity="0"/>
   </linearGradient>
-  <path style="fill:none; stroke:url(#gradient1); stroke-width:4"
+  <path style="fill:none; stroke:url(#audio-input-microphone-gradient1); stroke-width:4"
         d="M26 47C26 47 22 41 18 43C14 45 14 49 14 49V64H26V47z"
         transform="matrix(0.8556,0,0,0.8945,3.8632,3.9624)"
   />
-  <linearGradient id="gradient2" gradientUnits="userSpaceOnUse" x1="71.73" y1="34.4" x2="71.75" y2="63.86">
+  <linearGradient id="audio-input-microphone-gradient2" gradientUnits="userSpaceOnUse" x1="71.73" y1="34.4" x2="71.75" y2="63.86">
    <stop offset="0.2612" stop-color="#7f909c"/>
    <stop offset="0.4772" stop-color="#ffffff"/>
    <stop offset="0.8219" stop-color="#c5ccd1"/>
    <stop offset="1" stop-color="#c5ccd1" stop-opacity="0"/>
   </linearGradient>
-  <path style="fill:url(#gradient2)"
+  <path style="fill:url(#audio-input-microphone-gradient2)"
         d="M26 47C26 47 22 41 18 43C14 45 14 49 14 49V64H26V47z"
         transform="matrix(0.8556,0,0,0.8945,3.8632,3.9624)"
   />
-  <linearGradient id="gradient3" gradientUnits="userSpaceOnUse" x1="58.27" y1="48.24" x2="58.22" y2="63.97">
+  <linearGradient id="audio-input-microphone-gradient3" gradientUnits="userSpaceOnUse" x1="58.27" y1="48.24" x2="58.22" y2="63.97">
    <stop offset="0" stop-color="#174861"/>
    <stop offset="0.6665" stop-color="#7a909c"/>
    <stop offset="1" stop-color="#7a909c" stop-opacity="0"/>
   </linearGradient>
-  <path style="fill:url(#gradient3)"
+  <path style="fill:url(#audio-input-microphone-gradient3)"
         d="M18 51V64H26V47C26 47 26 43 22 45C18 47 18 51 18 51z"
         transform="matrix(0.8556,0,0,0.8945,3.8632,3.9624)"
   />
@@ -55,20 +55,20 @@
            M34 46L30 54C28 58 24 56 24 56C24 56 20 54 22 50L26 42L34 46z"
         transform="matrix(0.8556,0,0,0.8945,3.8632,3.9624)"
   />
-  <linearGradient id="gradient4" gradientUnits="userSpaceOnUse" x1="33.63" y1="27.87" x2="41.29" y2="39.61">
+  <linearGradient id="audio-input-microphone-gradient4" gradientUnits="userSpaceOnUse" x1="33.63" y1="27.87" x2="41.29" y2="39.61">
    <stop offset="0" stop-color="#c1cbd2"/>
    <stop offset="0.462" stop-color="#ffffff"/>
    <stop offset="1" stop-color="#9dabb6"/>
   </linearGradient>
-  <path style="fill:url(#gradient4)"
+  <path style="fill:url(#audio-input-microphone-gradient4)"
         d="M16 37L30 44L24 56L22 55C22 55 18 53 20 49L22 45L16 42"
         transform="matrix(0.8556,0,0,0.8945,3.8632,3.9624)"
   />
-  <radialGradient id="gradient5" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="64" gradientTransform="matrix(0.09,-0.0712,0.142,0.1792,22.8428,51.1199)">
+  <radialGradient id="audio-input-microphone-gradient5" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="64" gradientTransform="matrix(0.09,-0.0712,0.142,0.1792,22.8428,51.1199)">
    <stop offset="0.4544" stop-color="#738b98"/>
    <stop offset="0.9962" stop-color="#204965"/>
   </radialGradient>
-  <path style="fill:url(#gradient5)"
+  <path style="fill:url(#audio-input-microphone-gradient5)"
         d="M34 46L30 54C28 58 24 56 24 56C24 56 20 54 22 50L26 42L34 46z"
         transform="matrix(0.8556,0,0,0.8945,3.8632,3.9624)"
   />
@@ -82,27 +82,27 @@
            M48 9C46 7 42.09 5.01 37 4L20 39L30 44L48 9z"
         transform="matrix(0.8556,0,0,0.8945,3.8632,3.9624)"
   />
-  <linearGradient id="gradient6" gradientUnits="userSpaceOnUse" x1="42.2" y1="7.09" x2="26.05" y2="39.77">
+  <linearGradient id="audio-input-microphone-gradient6" gradientUnits="userSpaceOnUse" x1="42.2" y1="7.09" x2="26.05" y2="39.77">
    <stop offset="0" stop-color="#d2d2d2"/>
    <stop offset="1" stop-color="#84959d"/>
   </linearGradient>
-  <path style="fill:url(#gradient6)"
+  <path style="fill:url(#audio-input-microphone-gradient6)"
         d="M48 9C46 7 42.09 5.01 37 4L20 39L30 44L48 9z"
         transform="matrix(0.8556,0,0,0.8945,3.8632,3.9624)"
   />
-  <radialGradient id="gradient7" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="64" gradientTransform="matrix(0.2294,0.0362,-0.0835,0.5285,46.8944,20.2975)">
+  <radialGradient id="audio-input-microphone-gradient7" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="64" gradientTransform="matrix(0.2294,0.0362,-0.0835,0.5285,46.8944,20.2975)">
    <stop offset="0" stop-color="#8a9eaa"/>
    <stop offset="1" stop-color="#3b607a"/>
   </radialGradient>
-  <path style="fill:url(#gradient7)"
+  <path style="fill:url(#audio-input-microphone-gradient7)"
         d="M48 9C46 7 43 8 42 10L28 38C27 40 28 43 30 44L38 48C40 49 43 48 44 46L56 22C57 20 57 17 55 15L48 9z"
         transform="matrix(0.8556,0,0,0.8945,3.8632,3.9624)"
   />
-  <radialGradient id="gradient8" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="64" gradientTransform="matrix(0.2931,0.0465,-0.075,0.4724,25.7693,8.1993)">
+  <radialGradient id="audio-input-microphone-gradient8" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="64" gradientTransform="matrix(0.2931,0.0465,-0.075,0.4724,25.7693,8.1993)">
    <stop offset="0" stop-color="#ffffff"/>
    <stop offset="1" stop-color="#b0b9c0"/>
   </radialGradient>
-  <path style="fill:url(#gradient8)"
+  <path style="fill:url(#audio-input-microphone-gradient8)"
         d="M28 2C24 1 21 2 19 6L9 26C7 30 8 33 12 35L20 39C24 41 27 40 29 36L41 12C43 8 41 5 37 4L28 2z"
         transform="matrix(0.8556,0,0,0.8945,3.8632,3.9624)"
   />

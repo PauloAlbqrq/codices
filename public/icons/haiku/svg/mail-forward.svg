@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<svg version="1.1" width="64" height="64" color-interpolation="linearRGB"
+<svg viewBox="0 0 64 64" version="1.1" width="64" height="64" color-interpolation="linearRGB"
      xmlns:svg="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg">
  <g>
   <path style="fill:none; stroke:#000000; stroke-opacity:0.4; stroke-width:5.7183; stroke-linecap:round; stroke-linejoin:round"
@@ -10,11 +10,11 @@
         d="M3.81 8.89H57.36V49.49H3.81V8.89z"
         transform="matrix(0.8711,0,0,0.8618,4.1235,4.8344)"
   />
-  <linearGradient id="gradient0" gradientUnits="userSpaceOnUse" x1="181.35" y1="8.89" x2="181.35" y2="49.49">
+  <linearGradient id="mail-forward-gradient0" gradientUnits="userSpaceOnUse" x1="181.35" y1="8.89" x2="181.35" y2="49.49">
    <stop offset="0" stop-color="#ffff80"/>
    <stop offset="1" stop-color="#ffd400"/>
   </linearGradient>
-  <path style="fill:url(#gradient0)"
+  <path style="fill:url(#mail-forward-gradient0)"
         d="M3.81 8.89H57.36V49.49H3.81V8.89z"
         transform="matrix(0.8711,0,0,0.8618,4.1235,4.8344)"
   />
@@ -32,11 +32,11 @@
         d="M34.81 49.49C34.81 54.29 29.74 58.19 23.54 58.19C17.3 58.19 12.27 54.29 12.27 49.49V29.16H3.81L17.9 14.67L31.99 29.16H23.54V49.49H34.81z"
         transform="matrix(0.8711,0,0,0.8618,4.1235,4.8344)"
   />
-  <linearGradient id="gradient1" gradientUnits="userSpaceOnUse" x1="181.35" y1="14.69" x2="181.35" y2="58.19">
+  <linearGradient id="mail-forward-gradient1" gradientUnits="userSpaceOnUse" x1="181.35" y1="14.69" x2="181.35" y2="58.19">
    <stop offset="0" stop-color="#80ff80"/>
    <stop offset="1" stop-color="#00b200"/>
   </linearGradient>
-  <path style="fill:url(#gradient1)"
+  <path style="fill:url(#mail-forward-gradient1)"
         d="M34.81 49.49C34.81 54.29 29.74 58.19 23.54 58.19C17.3 58.19 12.27 54.29 12.27 49.49V29.16H3.81L17.9 14.67L31.99 29.16H23.54V49.49H34.81z"
         transform="matrix(0.8711,0,0,0.8618,4.1235,4.8344)"
   />

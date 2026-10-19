@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<svg version="1.1" width="64" height="64" color-interpolation="linearRGB"
+<svg viewBox="0 0 64 64" version="1.1" width="64" height="64" color-interpolation="linearRGB"
      xmlns:svg="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg">
  <g>
   <path style="fill:#000000; fill-opacity:0.4509"
@@ -9,11 +9,11 @@
   <path style="fill:#100000"
         d="M5.24 32.28C5.24 47.15 17.34 59.25 32.21 59.25C47.08 59.25 59.18 47.15 59.18 32.28C59.18 17.41 47.08 5.31 32.21 5.31C17.34 5.31 5.24 17.41 5.24 32.28z"
   />
-  <linearGradient id="gradient0" gradientUnits="userSpaceOnUse" x1="32.21" y1="56.69" x2="32.21" y2="7.86">
+  <linearGradient id="map-globe-gradient0" gradientUnits="userSpaceOnUse" x1="32.21" y1="56.69" x2="32.21" y2="7.86">
    <stop offset="0" stop-color="#10a3ec"/>
    <stop offset="1" stop-color="#0c7ab1"/>
   </linearGradient>
-  <path style="fill:url(#gradient0)"
+  <path style="fill:url(#map-globe-gradient0)"
         d="M32.21 7.86C18.73 7.86 7.8 18.8 7.8 32.28C7.8 45.77 18.73 56.69 32.21 56.69C45.7 56.69 56.62 45.77 56.62 32.28C56.62 18.8 45.7 7.86 32.21 7.86z"
   />
   <path style="fill:#a7e0fd"
@@ -31,11 +31,11 @@
            M43.28 16.37C42.89 16.44 42.95 15.77 42.82 15.77C41.8 15.02 40.51 17.1 40.24 15.62C40.3 15.59 40.59 14.37 40.66 14.34C41.67 14.8 42.81 13.84 43.28 14.84C43.3 15.13 44.21 15.67 44.26 15.94C44.18 16.02 43.66 16.33 43.28 16.37z
            M29.77 11.69C29.5 11.73 29.53 12.15 29.53 12.15L29.78 12.59C29.78 12.59 29.8 12.81 30.12 12.7C30.42 12.62 30.23 12.09 30.23 12.09C30.23 12.09 30.06 11.67 29.77 11.69z"
   />
-  <linearGradient id="gradient1" gradientUnits="userSpaceOnUse" x1="14.26" y1="15.7" x2="31.39" y2="32.83">
+  <linearGradient id="map-globe-gradient1" gradientUnits="userSpaceOnUse" x1="14.26" y1="15.7" x2="31.39" y2="32.83">
    <stop offset="0" stop-color="#ffffff"/>
    <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
   </linearGradient>
-  <path style="fill:url(#gradient1)"
+  <path style="fill:url(#map-globe-gradient1)"
         d="M31.7 8.11C18.57 8.11 7.91 18.78 7.91 31.92C7.91 68.19 60.46 8.11 31.7 8.11z"
   />
  </g>

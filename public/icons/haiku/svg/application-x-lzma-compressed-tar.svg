@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <!-- Created with Inkscape (http://www.inkscape.org/) -->
 
-<svg
+<svg viewBox="0 0 64 64"
    xmlns:dc="http://purl.org/dc/elements/1.1/"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
@@ -12,7 +12,7 @@
    width="22"
    version="1.1"
    height="22"
-   id="svg2"
+   id="application-x-lzma-compressed-tar-svg2"
    inkscape:version="0.91 r13725"
    sodipodi:docname="application-x-lzma-compressed-tar.svg">
   <sodipodi:namedview
@@ -26,7 +26,7 @@
      inkscape:pageshadow="2"
      inkscape:window-width="709"
      inkscape:window-height="480"
-     id="namedview15"
+     id="application-x-lzma-compressed-tar-namedview15"
      showgrid="false"
      inkscape:zoom="10.727273"
      inkscape:cx="0.6059322"
@@ -36,9 +36,9 @@
      inkscape:window-maximized="0"
      inkscape:current-layer="layer1" />
   <defs
-     id="defs3871" />
+     id="application-x-lzma-compressed-tar-defs3871" />
   <metadata
-     id="metadata3874">
+     id="application-x-lzma-compressed-tar-metadata3874">
     <rdf:RDF>
       <cc:Work
          rdf:about="">
@@ -51,12 +51,12 @@
   <g
      inkscape:label="Capa 1"
      inkscape:groupmode="layer"
-     id="layer1"
+     id="application-x-lzma-compressed-tar-layer1"
      transform="matrix(1 0 0 1 -326 -534.3622)">
     <path
        inkscape:connector-curvature="0"
        style="fill:#f4a93c;fill-opacity:1;stroke-width:2"
-       id="rect5669"
+       id="application-x-lzma-compressed-tar-rect5669"
        d="m 329,537.3622 0,16 16,0 0,-16 -16,0 z m 1,1 6,0 0,1 1,0 0,-1 7,0 0,14 -14,0 0,-14 z m 7,1 0,1 1,0 0,-1 -1,0 z m 0,1 -1,0 0,1 1,0 0,-1 z m 0,1 0,1 1,0 0,-1 -1,0 z m 0,1 -1,0 0,1 1,0 0,-1 z m 0,1 0,1 1,0 0,-1 -1,0 z m 0,1 -1,0 0,1 1,0 0,-1 z m 0,1 0,1 1,0 0,-1 -1,0 z m 0,1 -1,0 0,1 0,1 1,0 1,0 0,-1 -1,0 0,-1 z" />
   </g>
 </svg>

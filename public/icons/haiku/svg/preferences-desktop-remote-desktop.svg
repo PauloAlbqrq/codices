@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<svg
+<svg viewBox="0 0 64 64"
    xmlns:dc="http://purl.org/dc/elements/1.1/"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
@@ -12,13 +12,13 @@
    width="64"
    height="64"
    color-interpolation="linearRGB"
-   id="svg2"
+   id="preferences-desktop-remote-desktop-svg2"
    sodipodi:version="0.32"
    inkscape:version="0.46"
    sodipodi:docname="perfs-network"
    inkscape:output_extension="org.inkscape.output.svg.inkscape">
   <metadata
-     id="metadata74">
+     id="preferences-desktop-remote-desktop-metadata74">
     <rdf:RDF>
       <cc:Work
          rdf:about="">
@@ -29,16 +29,16 @@
     </rdf:RDF>
   </metadata>
   <defs
-     id="defs72">
+     id="preferences-desktop-remote-desktop-defs72">
     <inkscape:perspective
        sodipodi:type="inkscape:persp3d"
        inkscape:vp_x="0 : 32 : 1"
        inkscape:vp_y="0 : 1000 : 0"
        inkscape:vp_z="64 : 32 : 1"
        inkscape:persp3d-origin="32 : 21.333333 : 1"
-       id="perspective76" />
+       id="preferences-desktop-remote-desktop-perspective76" />
     <inkscape:perspective
-       id="perspective2523"
+       id="preferences-desktop-remote-desktop-perspective2523"
        inkscape:persp3d-origin="32 : 21.333333 : 1"
        inkscape:vp_z="64 : 32 : 1"
        inkscape:vp_y="0 : 1000 : 0"
@@ -47,7 +47,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#gradient0"
-       id="linearGradient2569"
+       id="preferences-desktop-remote-desktop-linearGradient2569"
        gradientUnits="userSpaceOnUse"
        x1="33.69"
        y1="1.88"
@@ -56,7 +56,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#gradient1"
-       id="linearGradient2571"
+       id="preferences-desktop-remote-desktop-linearGradient2571"
        gradientUnits="userSpaceOnUse"
        x1="33.69"
        y1="1.88"
@@ -65,7 +65,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#gradient2"
-       id="linearGradient2573"
+       id="preferences-desktop-remote-desktop-linearGradient2573"
        gradientUnits="userSpaceOnUse"
        x1="24"
        y1="7.99"
@@ -74,7 +74,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#gradient3"
-       id="linearGradient2575"
+       id="preferences-desktop-remote-desktop-linearGradient2575"
        gradientUnits="userSpaceOnUse"
        x1="55.69"
        y1="-10.23"
@@ -83,7 +83,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient2551"
-       id="linearGradient2577"
+       id="preferences-desktop-remote-desktop-linearGradient2577"
        gradientUnits="userSpaceOnUse"
        x1="-1.6203461"
        y1="14.01793"
@@ -92,7 +92,7 @@
     <radialGradient
        inkscape:collect="always"
        xlink:href="#linearGradient2557"
-       id="radialGradient2579"
+       id="preferences-desktop-remote-desktop-radialGradient2579"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(0.25,0,0,0.25,10,10)"
        cx="0"
@@ -101,7 +101,7 @@
     <radialGradient
        inkscape:collect="always"
        xlink:href="#linearGradient2562"
-       id="radialGradient2581"
+       id="preferences-desktop-remote-desktop-radialGradient2581"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(0.25,0,0,0.25,10,10)"
        cx="0"
@@ -119,7 +119,7 @@
      borderopacity="1.0"
      bordercolor="#666666"
      pagecolor="#ffffff"
-     id="base"
+     id="preferences-desktop-remote-desktop-base"
      showgrid="false"
      inkscape:zoom="7.28125"
      inkscape:cx="55.759657"
@@ -128,19 +128,19 @@
      inkscape:window-y="105"
      inkscape:current-layer="svg2" />
   <g
-     id="g4">
+     id="preferences-desktop-remote-desktop-g4">
     <path
        style="fill:none; stroke:#010101; stroke-opacity:0.4313; stroke-width:4"
        d="M32 42C32 42 18 42 18 38C18 30 34 28 34 22C34 18 23 18 23 18"
        transform="matrix(1,0,0,0.9285,2,3.1428)"
-       id="path8" />
+       id="preferences-desktop-remote-desktop-path8" />
     <path
        style="fill:none; stroke:#000000; stroke-width:4"
        d="M 32,42 C 32,42 18,42 18,38 C 18,30 34,28 34,22 C 34,18 23,18 23,18 M 14,2 C 7.37,2 2,7.37 2,14 C 2,20.61 7.37,26 14,26 C 20.61,26 26,20.61 26,14 C 26,7.37 20.61,2 14,2 z"
-       id="path10"
+       id="preferences-desktop-remote-desktop-path10"
        sodipodi:nodetypes="cssccsssc" />
     <linearGradient
-       id="gradient0"
+       id="preferences-desktop-remote-desktop-gradient0"
        gradientUnits="userSpaceOnUse"
        x1="33.69"
        y1="1.88"
@@ -149,14 +149,14 @@
       <stop
          offset="0"
          stop-color="#d7d7d7"
-         id="stop13" />
+         id="preferences-desktop-remote-desktop-stop13" />
       <stop
          offset="1"
          stop-color="#b8b8b8"
-         id="stop15" />
+         id="preferences-desktop-remote-desktop-stop15" />
     </linearGradient>
     <linearGradient
-       id="gradient1"
+       id="preferences-desktop-remote-desktop-gradient1"
        gradientUnits="userSpaceOnUse"
        x1="33.69"
        y1="1.88"
@@ -165,14 +165,14 @@
       <stop
          offset="0"
          stop-color="#d2d2d2"
-         id="stop22" />
+         id="preferences-desktop-remote-desktop-stop22" />
       <stop
          offset="1"
          stop-color="#858585"
-         id="stop24" />
+         id="preferences-desktop-remote-desktop-stop24" />
     </linearGradient>
     <linearGradient
-       id="gradient2"
+       id="preferences-desktop-remote-desktop-gradient2"
        gradientUnits="userSpaceOnUse"
        x1="24"
        y1="7.99"
@@ -181,14 +181,14 @@
       <stop
          offset="0"
          stop-color="#f4f4f4"
-         id="stop31" />
+         id="preferences-desktop-remote-desktop-stop31" />
       <stop
          offset="1"
          stop-color="#dbdbdb"
-         id="stop33" />
+         id="preferences-desktop-remote-desktop-stop33" />
     </linearGradient>
     <linearGradient
-       id="gradient3"
+       id="preferences-desktop-remote-desktop-gradient3"
        gradientUnits="userSpaceOnUse"
        x1="55.69"
        y1="-10.23"
@@ -197,14 +197,14 @@
       <stop
          offset="0"
          stop-color="#5c5c5c"
-         id="stop38" />
+         id="preferences-desktop-remote-desktop-stop38" />
       <stop
          offset="1"
          stop-color="#838383"
-         id="stop40" />
+         id="preferences-desktop-remote-desktop-stop40" />
     </linearGradient>
     <linearGradient
-       id="gradient4"
+       id="preferences-desktop-remote-desktop-gradient4"
        gradientUnits="userSpaceOnUse"
        x1="33.69"
        y1="1.88"
@@ -213,14 +213,14 @@
       <stop
          offset="0"
          stop-color="#d2d2d2"
-         id="stop45" />
+         id="preferences-desktop-remote-desktop-stop45" />
       <stop
          offset="1"
          stop-color="#858585"
-         id="stop47" />
+         id="preferences-desktop-remote-desktop-stop47" />
     </linearGradient>
     <radialGradient
-       id="gradient5"
+       id="preferences-desktop-remote-desktop-gradient5"
        gradientUnits="userSpaceOnUse"
        cx="0"
        cy="0"
@@ -229,22 +229,22 @@
       <stop
          offset="0.044"
          stop-color="#9eedff"
-         id="stop54" />
+         id="preferences-desktop-remote-desktop-stop54" />
       <stop
          offset="0.1457"
          stop-color="#67ceff"
-         id="stop56" />
+         id="preferences-desktop-remote-desktop-stop56" />
       <stop
          offset="1"
          stop-color="#0473b3"
-         id="stop58" />
+         id="preferences-desktop-remote-desktop-stop58" />
     </radialGradient>
     <path
-       style="fill:url(#gradient5)"
+       style="fill:url(#preferences-desktop-remote-desktop-gradient5)"
        d="M14 2C10.46 2 7.27 3.52 5.07 5.96C5.07 5.96 8 6 8 8C8 10 4 14 4 14V16C4 16 6 16 8 18C10 20 8 22 8 22L10.27 25.41C11.44 25.78 12.69 26 14 26C16.99 26 19.72 24.9 21.83 23.07L20 22L22 18C22 18 16 16 16 14C16 12 20 8 20 8L18 6L15.87 8H14L16 6L14 4L17.39 2.48C16.31 2.16 15.17 2 14 2z"
-       id="path60" />
+       id="preferences-desktop-remote-desktop-path60" />
     <radialGradient
-       id="gradient6"
+       id="preferences-desktop-remote-desktop-gradient6"
        gradientUnits="userSpaceOnUse"
        cx="0"
        cy="0"
@@ -253,30 +253,30 @@
       <stop
          offset="0"
          stop-color="#b9ff97"
-         id="stop63" />
+         id="preferences-desktop-remote-desktop-stop63" />
       <stop
          offset="0.7457"
          stop-color="#05d65e"
-         id="stop65" />
+         id="preferences-desktop-remote-desktop-stop65" />
       <stop
          offset="1"
          stop-color="#049943"
-         id="stop67" />
+         id="preferences-desktop-remote-desktop-stop67" />
     </radialGradient>
     <path
-       style="fill:url(#gradient6)"
+       style="fill:url(#preferences-desktop-remote-desktop-gradient6)"
        d="M5.07 5.96C3.16 8.08 2 10.9 2 14C2 19.32 5.47 23.84 10.27 25.41L8 22C8 22 10 20 8 18C6 16 4 16 4 16V14C4 14 8 10 8 8C8 6 5.07 5.96 5.07 5.96z            M14 8H16.37L18 6L20 8C20 8 16 12 16 14C16 16 22 18 22 18L20 22L21.83 23.07C24.38 20.88 26 17.62 26 14C26 8.54 22.36 3.95 17.39 2.48L14 4L16 6L14 8z"
-       id="path69" />
+       id="preferences-desktop-remote-desktop-path69" />
   </g>
   <g
-     id="g2453"
+     id="preferences-desktop-remote-desktop-g2453"
      transform="matrix(0.6223176,0,0,0.6223176,24.171673,24.034335)">
     <path
-       id="path2455"
+       id="preferences-desktop-remote-desktop-path2455"
        d="M 40,64 L 52,64 L 64,50 L 57.99,46.99 L 60,45 L 50,40 L 40,64 z"
        style="fill:#010101;fill-opacity:0.49409999" />
     <path
-       id="path2457"
+       id="preferences-desktop-remote-desktop-path2457"
        d="M 24,6 L 29,3 L 46,8 L 46,14"
        style="fill:none;stroke:#010000;stroke-width:4" />
     <linearGradient
@@ -285,26 +285,26 @@
        y1="-32.330002"
        x1="122.91"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient2529">
+       id="preferences-desktop-remote-desktop-linearGradient2529">
       <stop
-         id="stop2460"
+         id="preferences-desktop-remote-desktop-stop2460"
          stop-color="#ececec"
          offset="0.0075" />
       <stop
-         id="stop2462"
+         id="preferences-desktop-remote-desktop-stop2462"
          stop-color="#c3c3c3"
          offset="1" />
     </linearGradient>
     <path
-       id="path2464"
+       id="preferences-desktop-remote-desktop-path2464"
        d="M 24,6 L 29,3 L 46,8 L 41,12 L 24,6 z"
-       style="fill:url(#linearGradient2569)" />
+       style="fill:url(#preferences-desktop-remote-desktop-linearGradient2569)" />
     <path
-       id="path2466"
+       id="preferences-desktop-remote-desktop-path2466"
        d="M 41,12 L 46,8 L 46,14 L 41,12 z"
        style="fill:#4b4b4b" />
     <path
-       id="path2468"
+       id="preferences-desktop-remote-desktop-path2468"
        d="M 2,8 L 2,42 L 40,62 L 50,50 L 50,16 L 12,2 L 2,8 z"
        style="fill:none;stroke:#010000;stroke-width:4" />
     <linearGradient
@@ -313,130 +313,130 @@
        y1="-38.139999"
        x1="13.84"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient2536">
+       id="preferences-desktop-remote-desktop-linearGradient2536">
       <stop
-         id="stop2471"
+         id="preferences-desktop-remote-desktop-stop2471"
          stop-color="#ffffff"
          offset="0" />
       <stop
-         id="stop2473"
+         id="preferences-desktop-remote-desktop-stop2473"
          stop-color="#d3d3d3"
          offset="1" />
     </linearGradient>
     <path
-       id="path2475"
+       id="preferences-desktop-remote-desktop-path2475"
        d="M 2,8 L 40,24 L 50,16 L 12,2 L 2,8 z"
-       style="fill:url(#linearGradient2571)" />
+       style="fill:url(#preferences-desktop-remote-desktop-linearGradient2571)" />
     <linearGradient
        y2="1.75"
        x2="77.769997"
        y1="-4.8899999"
        x1="40.610001"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient2541">
+       id="preferences-desktop-remote-desktop-linearGradient2541">
       <stop
-         id="stop2478"
+         id="preferences-desktop-remote-desktop-stop2478"
          stop-color="#474747"
          offset="0" />
       <stop
-         id="stop2480"
+         id="preferences-desktop-remote-desktop-stop2480"
          stop-color="#a5a0a0"
          offset="1" />
     </linearGradient>
     <path
-       id="path2482"
+       id="preferences-desktop-remote-desktop-path2482"
        d="M 40,24 L 40,62 L 50,50 L 50,16 L 40,24 z"
-       style="fill:url(#linearGradient2573)" />
+       style="fill:url(#preferences-desktop-remote-desktop-linearGradient2573)" />
     <linearGradient
        y2="46.619999"
        x2="-25.59"
        y1="82.690002"
        x1="11.3"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient2546">
+       id="preferences-desktop-remote-desktop-linearGradient2546">
       <stop
-         id="stop2485"
+         id="preferences-desktop-remote-desktop-stop2485"
          stop-color="#909090"
          offset="0" />
       <stop
-         id="stop2487"
+         id="preferences-desktop-remote-desktop-stop2487"
          stop-color="#d4d4d4"
          offset="1" />
     </linearGradient>
     <path
-       id="path2489"
+       id="preferences-desktop-remote-desktop-path2489"
        d="M 2,8 L 2,42 L 40,62 L 40,24 L 2,8 z M 37,26 L 37,55 L 4,38 L 4,12 L 37,26 z"
-       style="fill:url(#linearGradient2575)" />
+       style="fill:url(#preferences-desktop-remote-desktop-linearGradient2575)" />
     <linearGradient
        y2="-40.970001"
        x2="76.900002"
        y1="-50.950001"
        x1="6.9499998"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient2551">
+       id="preferences-desktop-remote-desktop-linearGradient2551">
       <stop
-         id="stop2492"
+         id="preferences-desktop-remote-desktop-stop2492"
          stop-color="#1d1e2c"
          offset="0" />
       <stop
-         id="stop2494"
+         id="preferences-desktop-remote-desktop-stop2494"
          stop-color="#454658"
          offset="0.2424" />
       <stop
-         id="stop2496"
+         id="preferences-desktop-remote-desktop-stop2496"
          stop-color="#010101"
          offset="1" />
     </linearGradient>
     <path
-       id="path2498"
+       id="preferences-desktop-remote-desktop-path2498"
        d="M 37,26 L 37,52 L 6,36 L 6.05,12.87 L 37,26 z"
-       style="fill:url(#linearGradient2577);fill-opacity:1" />
+       style="fill:url(#preferences-desktop-remote-desktop-linearGradient2577);fill-opacity:1" />
     <linearGradient
        y2="31.530001"
        x2="73.699997"
        y1="3.47"
        x1="63.810001"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient2557">
+       id="preferences-desktop-remote-desktop-linearGradient2557">
       <stop
-         id="stop2501"
+         id="preferences-desktop-remote-desktop-stop2501"
          stop-color="#9a9a9a"
          offset="1" />
       <stop
-         id="stop2503"
+         id="preferences-desktop-remote-desktop-stop2503"
          stop-color="#242222"
          offset="0" />
     </linearGradient>
     <path
-       id="path2505"
+       id="preferences-desktop-remote-desktop-path2505"
        d="M 5.97,36.01 L 4,38 L 4,12 L 6.05,12.87 L 5.97,36.01 z"
-       style="fill:url(#radialGradient2579);fill-opacity:1.0" />
+       style="fill:url(#preferences-desktop-remote-desktop-radialGradient2579);fill-opacity:1.0" />
     <linearGradient
        y2="-5.52"
        x2="39.299999"
        y1="-5.52"
        x1="0.69"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient2562">
+       id="preferences-desktop-remote-desktop-linearGradient2562">
       <stop
-         id="stop2508"
+         id="preferences-desktop-remote-desktop-stop2508"
          stop-color="#f3f3f3"
          offset="0.3484" />
       <stop
-         id="stop2510"
+         id="preferences-desktop-remote-desktop-stop2510"
          stop-color="#d4cece"
          offset="0" />
       <stop
-         id="stop2512"
+         id="preferences-desktop-remote-desktop-stop2512"
          stop-color="#d9d9d9"
          offset="1" />
     </linearGradient>
     <path
-       id="path2514"
+       id="preferences-desktop-remote-desktop-path2514"
        d="M 37,52 L 37,55 L 4,38 L 6,36.01 L 37,52 z"
-       style="fill:url(#radialGradient2581);fill-opacity:1.0" />
+       style="fill:url(#preferences-desktop-remote-desktop-radialGradient2581);fill-opacity:1.0" />
     <path
-       id="path2516"
+       id="preferences-desktop-remote-desktop-path2516"
        d="M 34,56 L 35,56.5"
        style="fill:none;stroke:#8dff06;stroke-width:2;stroke-linecap:round" />
   </g>

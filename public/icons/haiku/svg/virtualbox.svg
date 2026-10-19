@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<svg version="1.1" width="64" height="64" color-interpolation="linearRGB"
+<svg viewBox="0 0 64 64" version="1.1" width="64" height="64" color-interpolation="linearRGB"
      xmlns:svg="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg">
  <g>
   <path style="fill:#010101; fill-opacity:0.4235"
@@ -8,25 +8,25 @@
   <path style="fill:none; stroke:#000000; stroke-width:4"
         d="M2 17C2 26.66 2 36.33 2 46C11.33 50.66 20.66 55.33 30 60C36.66 53.33 43.33 46.66 50 40C50 31 50 22 50 13C41 10.66 32 8.33 23 6C16 9.66 9 13.33 2 17V17V17z"
   />
-  <linearGradient id="gradient0" gradientUnits="userSpaceOnUse" x1="62.31" y1="-22.67" x2="89" y2="15.11">
+  <linearGradient id="virtualbox-gradient0" gradientUnits="userSpaceOnUse" x1="62.31" y1="-22.67" x2="89" y2="15.11">
    <stop offset="0" stop-color="#0eb3b5"/>
    <stop offset="1" stop-color="#003bff"/>
   </linearGradient>
-  <path style="fill:url(#gradient0)"
+  <path style="fill:url(#virtualbox-gradient0)"
         d="M2 17C2 26.66 2 36.33 2 46C11.33 50.66 20.66 55.33 30 60C30 48.66 30 37.33 30 26C20.66 23 11.33 20 2 17V17V17z"
   />
-  <linearGradient id="gradient1" gradientUnits="userSpaceOnUse" x1="-12.06" y1="-18.78" x2="33.2" y2="-36.27">
+  <linearGradient id="virtualbox-gradient1" gradientUnits="userSpaceOnUse" x1="-12.06" y1="-18.78" x2="33.2" y2="-36.27">
    <stop offset="0" stop-color="#00fbff"/>
    <stop offset="1" stop-color="#0000ff"/>
   </linearGradient>
-  <path style="fill:url(#gradient1)"
+  <path style="fill:url(#virtualbox-gradient1)"
         d="M2 17C11.33 20 20.66 23 30 26C36.66 21.66 43.33 17.33 50 13C41 10.66 32 8.33 23 6C16 9.66 9 13.33 2 17V17V17z"
   />
-  <linearGradient id="gradient2" gradientUnits="userSpaceOnUse" x1="59.27" y1="-39.09" x2="94.37" y2="-20.82">
+  <linearGradient id="virtualbox-gradient2" gradientUnits="userSpaceOnUse" x1="59.27" y1="-39.09" x2="94.37" y2="-20.82">
    <stop offset="0" stop-color="#00aaff"/>
    <stop offset="1" stop-color="#0537c7"/>
   </linearGradient>
-  <path style="fill:url(#gradient2)"
+  <path style="fill:url(#virtualbox-gradient2)"
         d="M30 60C36.66 53.33 43.33 46.66 50 40C50 31 50 22 50 13C43.33 17.33 36.66 21.66 30 26C30 37.33 30 48.66 30 60V60V60z"
   />
   <path style="fill:none; stroke:#ffffff; stroke-width:1.6361"

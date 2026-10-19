@@ -1,33 +1,33 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<svg version="1.1" width="64" height="64" color-interpolation="linearRGB"
+<svg viewBox="0 0 64 64" version="1.1" width="64" height="64" color-interpolation="linearRGB"
      xmlns:svg="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg">
  <g>
   <path style="fill:none; stroke:#000000; stroke-width:4"
         d="M38 41L34 52L50 60L62 48L60 36L48 32L38 41z"
         transform="matrix(0.9374,0,0,0.9373,-29.9956,-12.1176)"
   />
-  <linearGradient id="gradient0" gradientUnits="userSpaceOnUse" x1="56.97" y1="24.59" x2="69.23" y2="41.89">
+  <linearGradient id="accessories-character-map-gradient0" gradientUnits="userSpaceOnUse" x1="56.97" y1="24.59" x2="69.23" y2="41.89">
    <stop offset="0" stop-color="#e9e9e9"/>
    <stop offset="1" stop-color="#b9b9b9"/>
   </linearGradient>
-  <path style="fill:url(#gradient0)"
+  <path style="fill:url(#accessories-character-map-gradient0)"
         d="M34 52L38 41L50 46V60L34 52z"
         transform="matrix(0.9374,0,0,0.9373,-29.9956,-12.1176)"
   />
-  <linearGradient id="gradient1" gradientUnits="userSpaceOnUse" x1="48.55" y1="70.99" x2="39.96" y2="66.15">
+  <linearGradient id="accessories-character-map-gradient1" gradientUnits="userSpaceOnUse" x1="48.55" y1="70.99" x2="39.96" y2="66.15">
    <stop offset="0" stop-color="#666666"/>
    <stop offset="1" stop-color="#909090"/>
   </linearGradient>
-  <path style="fill:url(#gradient1)"
+  <path style="fill:url(#accessories-character-map-gradient1)"
         d="M50 60V46L60 37L62 48L50 60z"
         transform="matrix(0.9374,0,0,0.9373,-29.9956,-12.1176)"
   />
-  <radialGradient id="gradient2" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="64" gradientTransform="matrix(-0.2782,0.0353,-0.0241,-0.1901,56.9358,39.8762)">
+  <radialGradient id="accessories-character-map-gradient2" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="64" gradientTransform="matrix(-0.2782,0.0353,-0.0241,-0.1901,56.9358,39.8762)">
    <stop offset="0" stop-color="#ffffff"/>
    <stop offset="0.3409" stop-color="#e5e5e5"/>
    <stop offset="1" stop-color="#c1c1c1"/>
   </radialGradient>
-  <path style="fill:url(#gradient2)"
+  <path style="fill:url(#accessories-character-map-gradient2)"
         d="M38 41L50 46L60 36L48 32L38 41z"
         transform="matrix(0.9374,0,0,0.9373,-29.9956,-12.1176)"
   />
@@ -41,28 +41,28 @@
         d="M38 41L34 52L50 60L62 48L60 36L48 32L38 41z"
         transform="matrix(0.9687,0,0,0.9686,-14.9978,-6.0588)"
   />
-  <linearGradient id="gradient3" gradientUnits="userSpaceOnUse" x1="56.97" y1="24.59" x2="69.23" y2="41.89">
+  <linearGradient id="accessories-character-map-gradient3" gradientUnits="userSpaceOnUse" x1="56.97" y1="24.59" x2="69.23" y2="41.89">
    <stop offset="0" stop-color="#e9e9e9"/>
    <stop offset="1" stop-color="#b9b9b9"/>
   </linearGradient>
-  <path style="fill:url(#gradient3)"
+  <path style="fill:url(#accessories-character-map-gradient3)"
         d="M34 52L38 41L50 46V60L34 52z"
         transform="matrix(0.9687,0,0,0.9686,-14.9978,-6.0588)"
   />
-  <linearGradient id="gradient4" gradientUnits="userSpaceOnUse" x1="48.55" y1="70.99" x2="39.96" y2="66.15">
+  <linearGradient id="accessories-character-map-gradient4" gradientUnits="userSpaceOnUse" x1="48.55" y1="70.99" x2="39.96" y2="66.15">
    <stop offset="0" stop-color="#666666"/>
    <stop offset="1" stop-color="#909090"/>
   </linearGradient>
-  <path style="fill:url(#gradient4)"
+  <path style="fill:url(#accessories-character-map-gradient4)"
         d="M50 60V46L60 37L62 48L50 60z"
         transform="matrix(0.9687,0,0,0.9686,-14.9978,-6.0588)"
   />
-  <radialGradient id="gradient5" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="64" gradientTransform="matrix(-0.2782,0.0353,-0.0241,-0.1901,56.9358,39.8762)">
+  <radialGradient id="accessories-character-map-gradient5" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="64" gradientTransform="matrix(-0.2782,0.0353,-0.0241,-0.1901,56.9358,39.8762)">
    <stop offset="0" stop-color="#ffffff"/>
    <stop offset="0.3409" stop-color="#e5e5e5"/>
    <stop offset="1" stop-color="#c1c1c1"/>
   </radialGradient>
-  <path style="fill:url(#gradient5)"
+  <path style="fill:url(#accessories-character-map-gradient5)"
         d="M38 41L50 46L60 36L48 32L38 41z"
         transform="matrix(0.9687,0,0,0.9686,-14.9978,-6.0588)"
   />
@@ -77,26 +77,26 @@
   <path style="fill:none; stroke:#000000; stroke-width:4"
         d="M38 41L34 52L50 60L62 48L60 36L48 32L38 41z"
   />
-  <linearGradient id="gradient6" gradientUnits="userSpaceOnUse" x1="56.97" y1="24.59" x2="69.23" y2="41.89">
+  <linearGradient id="accessories-character-map-gradient6" gradientUnits="userSpaceOnUse" x1="56.97" y1="24.59" x2="69.23" y2="41.89">
    <stop offset="0" stop-color="#e9e9e9"/>
    <stop offset="1" stop-color="#b9b9b9"/>
   </linearGradient>
-  <path style="fill:url(#gradient6)"
+  <path style="fill:url(#accessories-character-map-gradient6)"
         d="M34 52L38 41L50 46V60L34 52z"
   />
-  <linearGradient id="gradient7" gradientUnits="userSpaceOnUse" x1="48.55" y1="70.99" x2="39.96" y2="66.15">
+  <linearGradient id="accessories-character-map-gradient7" gradientUnits="userSpaceOnUse" x1="48.55" y1="70.99" x2="39.96" y2="66.15">
    <stop offset="0" stop-color="#666666"/>
    <stop offset="1" stop-color="#909090"/>
   </linearGradient>
-  <path style="fill:url(#gradient7)"
+  <path style="fill:url(#accessories-character-map-gradient7)"
         d="M50 60V46L60 37L62 48L50 60z"
   />
-  <radialGradient id="gradient8" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="64" gradientTransform="matrix(-0.2782,0.0353,-0.0241,-0.1901,56.9358,39.8762)">
+  <radialGradient id="accessories-character-map-gradient8" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="64" gradientTransform="matrix(-0.2782,0.0353,-0.0241,-0.1901,56.9358,39.8762)">
    <stop offset="0" stop-color="#ffffff"/>
    <stop offset="0.3409" stop-color="#e5e5e5"/>
    <stop offset="1" stop-color="#c1c1c1"/>
   </radialGradient>
-  <path style="fill:url(#gradient8)"
+  <path style="fill:url(#accessories-character-map-gradient8)"
         d="M38 41L50 46L60 36L48 32L38 41z"
   />
   <path style="fill:none; stroke:#000000; stroke-width:1; stroke-linecap:round; stroke-linejoin:round"

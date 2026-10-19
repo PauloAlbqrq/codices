@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <!-- Created with Inkscape (http://www.inkscape.org/) -->
 
-<svg
+<svg viewBox="0 0 64 64"
    xmlns:dc="http://purl.org/dc/elements/1.1/"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
@@ -12,7 +12,7 @@
    width="22"
    version="1.1"
    height="22"
-   id="svg2"
+   id="application-x-macbinary-svg2"
    inkscape:version="0.91 r13725"
    sodipodi:docname="application-x-macbinary.svg">
   <sodipodi:namedview
@@ -26,7 +26,7 @@
      inkscape:pageshadow="2"
      inkscape:window-width="1360"
      inkscape:window-height="708"
-     id="namedview12"
+     id="application-x-macbinary-namedview12"
      showgrid="true"
      inkscape:zoom="22.999946"
      inkscape:cx="6.0831536"
@@ -38,12 +38,12 @@
      inkscape:object-nodes="true">
     <inkscape:grid
        type="xygrid"
-       id="grid4140" />
+       id="application-x-macbinary-grid4140" />
   </sodipodi:namedview>
   <defs
-     id="defs3871" />
+     id="application-x-macbinary-defs3871" />
   <metadata
-     id="metadata3874">
+     id="application-x-macbinary-metadata3874">
     <rdf:RDF>
       <cc:Work
          rdf:about="">
@@ -57,13 +57,13 @@
   <g
      inkscape:label="Capa 1"
      inkscape:groupmode="layer"
-     id="layer1"
+     id="application-x-macbinary-layer1"
      transform="matrix(1 0 0 1 -326 -534.3622)">
     <path
        inkscape:connector-curvature="0"
        style="color:#000000;color-interpolation:sRGB;color-interpolation-filters:linearRGB;fill:#555555;color-rendering:auto;image-rendering:auto;shape-rendering:auto;text-rendering:auto"
        d="m 329,537.3622 0,16 16,0 0,-16 z m 1,3 14,0 0,12 -14,0 z m 4.06533,1.36364 2.284,3.95781 -2.792,4.76946 1.57867,0 2.00267,-3.51418 2,3.51418 1.508,0 c 0.0173,-0.0145 0.036,-0.0276 0.052,-0.0422 l -2.74267,-4.72728 2.26267,-3.95781 -1.61467,0 -1.46667,2.70109 -1.46666,-2.70109 z"
-       id="path4"
+       id="application-x-macbinary-path4"
        sodipodi:nodetypes="cccccccccccccccccccccccc" />
   </g>
 </svg>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<svg version="1.1" width="64" height="64" color-interpolation="linearRGB"
+<svg viewBox="0 0 64 64" version="1.1" width="64" height="64" color-interpolation="linearRGB"
      xmlns:svg="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg">
  <g>
   <path style="fill:#000000; fill-opacity:0.4235"
@@ -9,7 +9,7 @@
   <path style="fill:#000000"
         d="M32.05 4.99C47.2 4.99 59.11 16.82 59.11 31.89C59.11 46.95 47.2 58.8 32.05 58.8C16.9 58.8 4.99 46.95 4.99 31.89C4.99 16.82 16.9 4.99 32.05 4.99z"
   />
-  <radialGradient id="gradient0" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="64" gradientTransform="matrix(0.4254,0,0,0.423,22.8172,25.4072)">
+  <radialGradient id="smiley-gradient0" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="64" gradientTransform="matrix(0.4254,0,0,0.423,22.8172,25.4072)">
    <stop offset="0.0443" stop-color="#ffffff"/>
    <stop offset="0.0988" stop-color="#fffef8"/>
    <stop offset="0.1756" stop-color="#fefbe6"/>
@@ -21,7 +21,7 @@
    <stop offset="0.8432" stop-color="#f7d016"/>
    <stop offset="1" stop-color="#f6bc18"/>
   </radialGradient>
-  <path style="fill:url(#gradient0)"
+  <path style="fill:url(#smiley-gradient0)"
         d="M32.05 7.46C45.81 7.46 56.63 18.21 56.63 31.89C56.63 45.58 45.81 56.33 32.05 56.33C18.29 56.33 7.48 45.58 7.48 31.89C7.48 18.21 18.29 7.46 32.05 7.46z"
   />
   <path style="fill:#3e0708"

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<svg version="1.1" width="64" height="64" color-interpolation="linearRGB"
+<svg viewBox="0 0 64 64" version="1.1" width="64" height="64" color-interpolation="linearRGB"
      xmlns:svg="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg">
  <g>
   <path style="fill:#010101; fill-opacity:0.4509"
@@ -9,19 +9,19 @@
         d="M37.92 14.99L47 5L55.96 11.96L58 16L49 25L37.92 14.99z"
         transform="matrix(0.978,-0.2082,0.2082,0.978,-9.2164,7.506)"
   />
-  <radialGradient id="gradient0" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="64" gradientTransform="matrix(-0.0077,0.1366,-0.7142,-0.0405,50.1302,12.2969)">
+  <radialGradient id="media-flash-gradient0" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="64" gradientTransform="matrix(-0.0077,0.1366,-0.7142,-0.0405,50.1302,12.2969)">
    <stop offset="0" stop-color="#ededed"/>
    <stop offset="1" stop-color="#abbcc6"/>
   </radialGradient>
-  <path style="fill:url(#gradient0)"
+  <path style="fill:url(#media-flash-gradient0)"
         d="M45.96 21.96L37.92 14.99L47 5L55.96 11.96L45.96 21.96z"
         transform="matrix(0.978,-0.2082,0.2082,0.978,-9.2164,7.506)"
   />
-  <radialGradient id="gradient1" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="64" gradientTransform="matrix(-0.1096,0.0097,-0.0632,-0.7126,55.8245,42.3065)">
+  <radialGradient id="media-flash-gradient1" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="64" gradientTransform="matrix(-0.1096,0.0097,-0.0632,-0.7126,55.8245,42.3065)">
    <stop offset="0" stop-color="#d1dee4"/>
    <stop offset="1" stop-color="#7a9cae"/>
   </radialGradient>
-  <path style="fill:url(#gradient1)"
+  <path style="fill:url(#media-flash-gradient1)"
         d="M49 25L45.96 21.96L55.96 11.96L58 16L49 25z"
         transform="matrix(0.978,-0.2082,0.2082,0.978,-9.2164,7.506)"
   />
@@ -29,19 +29,19 @@
         d="M7 41L18 54L23 57C24 58 26 58 27 57L56 28L50 22L35 9L7 37C6 38 6 40 7 41z"
         transform="matrix(0.978,-0.2082,0.2082,0.978,-10.7561,9.8786)"
   />
-  <linearGradient id="gradient2" gradientUnits="userSpaceOnUse" x1="109.49" y1="-20.9" x2="121.14" y2="6.94">
+  <linearGradient id="media-flash-gradient2" gradientUnits="userSpaceOnUse" x1="109.49" y1="-20.9" x2="121.14" y2="6.94">
    <stop offset="0" stop-color="#999999"/>
    <stop offset="1" stop-color="#535353"/>
   </linearGradient>
-  <path style="fill:url(#gradient2)"
+  <path style="fill:url(#media-flash-gradient2)"
         d="M7 41L18 54L50 22L35 9L7 37C6 38 6 40 7 41z"
         transform="matrix(0.978,-0.2082,0.2082,0.978,-10.7561,9.8786)"
   />
-  <linearGradient id="gradient3" gradientUnits="userSpaceOnUse" x1="-9.01" y1="133.13" x2="-26.78" y2="121.38">
+  <linearGradient id="media-flash-gradient3" gradientUnits="userSpaceOnUse" x1="-9.01" y1="133.13" x2="-26.78" y2="121.38">
    <stop offset="0" stop-color="#404040"/>
    <stop offset="1" stop-color="#010101"/>
   </linearGradient>
-  <path style="fill:url(#gradient3)"
+  <path style="fill:url(#media-flash-gradient3)"
         d="M18 54L22 58C23 59 25 59 26 58L56 28L50 22L18 54z"
         transform="matrix(0.978,-0.2082,0.2082,0.978,-10.7561,9.8786)"
   />
@@ -66,11 +66,11 @@
         d="M26 32L30 28"
         transform="matrix(0.978,-0.2082,0.2082,0.978,-9.2164,7.506)"
   />
-  <radialGradient id="gradient4" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="64" gradientTransform="matrix(0.0293,0.1851,-0.1234,0.0195,30.0107,27.4474)">
+  <radialGradient id="media-flash-gradient4" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="64" gradientTransform="matrix(0.0293,0.1851,-0.1234,0.0195,30.0107,27.4474)">
    <stop offset="1" stop-color="#f3f3f3"/>
    <stop offset="0" stop-color="#525252"/>
   </radialGradient>
-  <path style="fill:none; stroke:url(#gradient4); stroke-width:5; stroke-linecap:round; stroke-linejoin:round"
+  <path style="fill:none; stroke:url(#media-flash-gradient4); stroke-width:5; stroke-linecap:round; stroke-linejoin:round"
         d="M26 32L30 28"
         transform="matrix(0.978,-0.2082,0.2082,0.978,-8.0301,8.2758)"
   />
@@ -86,11 +86,11 @@
         d="M30 26C31.68 26 33 27.31 33 29C33 30.68 31.68 32 30 32C28.31 32 27 30.68 27 29C27 27.31 28.31 26 30 26z"
         transform="matrix(0.7824,-0.1665,0.1665,0.7824,-15.2914,26.9977)"
   />
-  <radialGradient id="gradient5" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="64" gradientTransform="matrix(0.0781,0,0,0.0781,29,28)">
+  <radialGradient id="media-flash-gradient5" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="64" gradientTransform="matrix(0.0781,0,0,0.0781,29,28)">
    <stop offset="0" stop-color="#ffffff"/>
    <stop offset="1" stop-color="#06e306"/>
   </radialGradient>
-  <path style="fill:url(#gradient5)"
+  <path style="fill:url(#media-flash-gradient5)"
         d="M30 26C31.68 26 33 27.31 33 29C33 30.68 31.68 32 30 32C28.31 32 27 30.68 27 29C27 27.31 28.31 26 30 26z"
         transform="matrix(0.978,-0.2082,0.2082,0.978,-21.1807,23.3444)"
   />

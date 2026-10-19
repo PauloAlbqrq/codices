@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<svg version="1.1" width="64" height="64" color-interpolation="linearRGB"
+<svg viewBox="0 0 64 64" version="1.1" width="64" height="64" color-interpolation="linearRGB"
      xmlns:svg="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg">
  <g>
   <path style="fill:#ea03ff"
@@ -30,20 +30,20 @@
   <path style="fill:none; stroke:#000000; stroke-width:5.1426; stroke-linejoin:round"
         d="M7.55 49.99L13.97 56.42L43.55 26.85L37.12 20.43L7.55 49.99z"
   />
-  <linearGradient id="gradient0" gradientUnits="userSpaceOnUse" x1="114.26" y1="-60.23" x2="122.62" y2="-51.86">
+  <linearGradient id="tools-wizard-gradient0" gradientUnits="userSpaceOnUse" x1="114.26" y1="-60.23" x2="122.62" y2="-51.86">
    <stop offset="0" stop-color="#010101"/>
    <stop offset="0.4841" stop-color="#999999"/>
    <stop offset="1" stop-color="#010101"/>
   </linearGradient>
-  <path style="fill:url(#gradient0)"
+  <path style="fill:url(#tools-wizard-gradient0)"
         d="M7.55 49.99L13.97 56.42L34.54 35.85L28.11 29.42L7.55 49.99z"
   />
-  <linearGradient id="gradient1" gradientUnits="userSpaceOnUse" x1="114.26" y1="-60.23" x2="122.62" y2="-51.86">
+  <linearGradient id="tools-wizard-gradient1" gradientUnits="userSpaceOnUse" x1="114.26" y1="-60.23" x2="122.62" y2="-51.86">
    <stop offset="0" stop-color="#ffaa00"/>
    <stop offset="0.4893" stop-color="#ffffbf"/>
    <stop offset="1" stop-color="#ffaa00"/>
   </linearGradient>
-  <path style="fill:url(#gradient1)"
+  <path style="fill:url(#tools-wizard-gradient1)"
         d="M28.11 29.42L34.54 35.85L43.55 26.85L37.12 20.43L28.11 29.42z"
   />
  </g>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<svg
+<svg viewBox="0 0 64 64"
    xmlns:a="http://ns.adobe.com/AdobeSVGViewerExtensions/3.0/"
    xmlns:dc="http://purl.org/dc/elements/1.1/"
    xmlns:cc="http://creativecommons.org/ns#"
@@ -13,11 +13,11 @@
    width="64"
    height="64"
    color-interpolation="linearRGB"
-   id="svg2"
+   id="folder-cloud-svg2"
    inkscape:version="0.91 r13725"
    sodipodi:docname="folder-cloud.svg">
   <metadata
-     id="metadata44">
+     id="folder-cloud-metadata44">
     <rdf:RDF>
       <cc:Work
          rdf:about="">
@@ -29,17 +29,17 @@
     </rdf:RDF>
   </metadata>
   <defs
-     id="defs42">
+     id="folder-cloud-defs42">
     <linearGradient
-       id="linearGradient3670">
+       id="folder-cloud-linearGradient3670">
       <stop
          style="stop-color:#ffe600;stop-opacity:1;"
          offset="0"
-         id="stop3672" />
+         id="folder-cloud-stop3672" />
       <stop
          style="stop-color:#ffa800;stop-opacity:1;"
          offset="1"
-         id="stop3674" />
+         id="folder-cloud-stop3674" />
     </linearGradient>
     <inkscape:perspective
        sodipodi:type="inkscape:persp3d"
@@ -47,20 +47,20 @@
        inkscape:vp_y="0 : 1000 : 0"
        inkscape:vp_z="64 : 32 : 1"
        inkscape:persp3d-origin="32 : 21.333333 : 1"
-       id="perspective46" />
+       id="folder-cloud-perspective46" />
     <linearGradient
        y2="47.07"
        x2="102.74"
        y1="8.5"
        x1="102.6"
        gradientUnits="userSpaceOnUse"
-       id="gradient0">
+       id="folder-cloud-gradient0">
       <stop
-         id="stop11"
+         id="folder-cloud-stop11"
          stop-color="#face79"
          offset="0" />
       <stop
-         id="stop13"
+         id="folder-cloud-stop13"
          stop-color="#bc4105"
          offset="1" />
     </linearGradient>
@@ -70,13 +70,13 @@
        y1="12.68"
        x1="103.24"
        gradientUnits="userSpaceOnUse"
-       id="gradient1">
+       id="folder-cloud-gradient1">
       <stop
-         id="stop18"
+         id="folder-cloud-stop18"
          stop-color="#ffffff"
          offset="0" />
       <stop
-         id="stop20"
+         id="folder-cloud-stop20"
          stop-color="#8e8e8e"
          offset="1" />
     </linearGradient>
@@ -86,13 +86,13 @@
        y1="-26.66"
        x1="78.34"
        gradientUnits="userSpaceOnUse"
-       id="gradient2">
+       id="folder-cloud-gradient2">
       <stop
-         id="stop25"
+         id="folder-cloud-stop25"
          stop-color="#9a9a9a"
          offset="0" />
       <stop
-         id="stop27"
+         id="folder-cloud-stop27"
          stop-color="#505050"
          offset="1" />
     </linearGradient>
@@ -102,20 +102,20 @@
        y1="9.59"
        x1="88.52"
        gradientUnits="userSpaceOnUse"
-       id="gradient3">
+       id="folder-cloud-gradient3">
       <stop
-         id="stop32"
+         id="folder-cloud-stop32"
          stop-color="#ffe2ac"
          offset="0" />
       <stop
-         id="stop34"
+         id="folder-cloud-stop34"
          stop-color="#f49806"
          offset="1" />
     </linearGradient>
     <linearGradient
        inkscape:collect="always"
        xlink:href="#gradient2"
-       id="linearGradient2869"
+       id="folder-cloud-linearGradient2869"
        gradientUnits="userSpaceOnUse"
        x1="78.34"
        y1="-26.66"
@@ -124,37 +124,37 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#gradient1"
-       id="linearGradient2872"
+       id="folder-cloud-linearGradient2872"
        gradientUnits="userSpaceOnUse"
        x1="103.24"
        y1="12.68"
        x2="103.39"
        y2="55.34" />
     <linearGradient
-       id="linearGradient900">
+       id="folder-cloud-linearGradient900">
       <stop
-         id="stop901"
+         id="folder-cloud-stop901"
          offset="0"
          style="stop-color:#000;stop-opacity:1;" />
       <stop
-         id="stop902"
+         id="folder-cloud-stop902"
          offset="1"
          style="stop-color:#fff;stop-opacity:1;" />
     </linearGradient>
     <linearGradient
-       id="linearGradient903"
+       id="folder-cloud-linearGradient903"
        xlink:href="#linearGradient900" />
     <linearGradient
-       id="linearGradient904"
+       id="folder-cloud-linearGradient904"
        xlink:href="#linearGradient900" />
     <linearGradient
-       id="linearGradient905"
+       id="folder-cloud-linearGradient905"
        xlink:href="#linearGradient900" />
     <linearGradient
-       id="linearGradient906"
+       id="folder-cloud-linearGradient906"
        xlink:href="#linearGradient900" />
     <linearGradient
-       id="linearGradient907"
+       id="folder-cloud-linearGradient907"
        xlink:href="#linearGradient900" />
     <linearGradient
        y2="99.7109"
@@ -163,7 +163,7 @@
        x1="172.3457"
        gradientTransform="matrix(1.5709466,0,0,1.5709466,-68.341201,-138.0986)"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient2382"
+       id="folder-cloud-linearGradient2382"
        xlink:href="#XMLID_13_"
        inkscape:collect="always" />
     <linearGradient
@@ -173,7 +173,7 @@
        x1="170.4492"
        gradientTransform="matrix(1.5709466,0,0,1.5709466,-68.341201,-138.0986)"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient2380"
+       id="folder-cloud-linearGradient2380"
        xlink:href="#XMLID_12_"
        inkscape:collect="always" />
     <linearGradient
@@ -183,7 +183,7 @@
        x1="171.3809"
        gradientTransform="matrix(1.5709466,0,0,1.5709466,-68.341201,-138.0986)"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient2378"
+       id="folder-cloud-linearGradient2378"
        xlink:href="#XMLID_11_"
        inkscape:collect="always" />
     <linearGradient
@@ -193,7 +193,7 @@
        x1="169.2207"
        gradientTransform="matrix(1.5709466,0,0,1.5709466,-68.341201,-138.0986)"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient2376"
+       id="folder-cloud-linearGradient2376"
        xlink:href="#XMLID_10_"
        inkscape:collect="always" />
     <linearGradient
@@ -203,7 +203,7 @@
        x1="160.666"
        gradientTransform="matrix(1.5709466,0,0,1.5709466,-68.341201,-138.0986)"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient2374"
+       id="folder-cloud-linearGradient2374"
        xlink:href="#XMLID_9_"
        inkscape:collect="always" />
     <linearGradient
@@ -213,7 +213,7 @@
        x1="158.666"
        gradientTransform="matrix(1.5709466,0,0,1.5709466,-68.341201,-138.0986)"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient2372"
+       id="folder-cloud-linearGradient2372"
        xlink:href="#XMLID_8_"
        inkscape:collect="always" />
     <linearGradient
@@ -223,7 +223,7 @@
        x1="145.959"
        gradientTransform="matrix(1.5709466,0,0,1.5709466,-68.341201,-138.0986)"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient2370"
+       id="folder-cloud-linearGradient2370"
        xlink:href="#XMLID_7_"
        inkscape:collect="always" />
     <linearGradient
@@ -233,7 +233,7 @@
        x1="139.9121"
        gradientTransform="matrix(1.5709466,0,0,1.5709466,-68.341201,-138.0986)"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient2368"
+       id="folder-cloud-linearGradient2368"
        xlink:href="#XMLID_6_"
        inkscape:collect="always" />
     <linearGradient
@@ -243,7 +243,7 @@
        x1="131.501"
        gradientTransform="matrix(1.5709466,0,0,1.5709466,-68.341201,-138.0986)"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient2366"
+       id="folder-cloud-linearGradient2366"
        xlink:href="#XMLID_5_"
        inkscape:collect="always" />
     <radialGradient
@@ -254,7 +254,7 @@
        cx="223.2383"
        gradientTransform="matrix(2.1333454,-0.9771287,0.8197199,1.7897794,-1230.7106,-1528.965)"
        gradientUnits="userSpaceOnUse"
-       id="radialGradient2364"
+       id="folder-cloud-radialGradient2364"
        xlink:href="#XMLID_4_"
        inkscape:collect="always" />
     <linearGradient
@@ -264,12 +264,12 @@
        x1="111.7876"
        gradientTransform="matrix(1.5709466,0,0,1.5709466,-68.341201,-138.0986)"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient2362"
+       id="folder-cloud-linearGradient2362"
        xlink:href="#XMLID_3_"
        inkscape:collect="always" />
     <linearGradient
        gradientTransform="matrix(1.5709466,0,0,1.5709466,-72.112385,-74.103341)"
-       id="XMLID_13_"
+       id="folder-cloud-XMLID_13_"
        gradientUnits="userSpaceOnUse"
        x1="172.3457"
        y1="99.7109"
@@ -278,15 +278,15 @@
       <stop
          offset="0"
          style="stop-color:#FFAE00"
-         id="stop3253" />
+         id="folder-cloud-stop3253" />
       <stop
          offset="1"
          style="stop-color:#FFF030"
-         id="stop3254" />
+         id="folder-cloud-stop3254" />
     </linearGradient>
     <linearGradient
        gradientTransform="matrix(1.5709466,0,0,1.5709466,-72.112385,-74.103341)"
-       id="XMLID_12_"
+       id="folder-cloud-XMLID_12_"
        gradientUnits="userSpaceOnUse"
        x1="170.4492"
        y1="100.71"
@@ -295,15 +295,15 @@
       <stop
          offset="0"
          style="stop-color:#FF6D00"
-         id="stop3246" />
+         id="folder-cloud-stop3246" />
       <stop
          offset="1"
          style="stop-color:#FF3300"
-         id="stop3247" />
+         id="folder-cloud-stop3247" />
     </linearGradient>
     <linearGradient
        gradientTransform="matrix(1.5709466,0,0,1.5709466,-72.112385,-74.103341)"
-       id="XMLID_11_"
+       id="folder-cloud-XMLID_11_"
        gradientUnits="userSpaceOnUse"
        x1="171.3809"
        y1="80.1768"
@@ -312,15 +312,15 @@
       <stop
          offset="0"
          style="stop-color:#FFAE00"
-         id="stop3239" />
+         id="folder-cloud-stop3239" />
       <stop
          offset="1"
          style="stop-color:#FFF030"
-         id="stop3240" />
+         id="folder-cloud-stop3240" />
     </linearGradient>
     <linearGradient
        gradientTransform="matrix(1.5709466,0,0,1.5709466,-72.112385,-74.103341)"
-       id="XMLID_10_"
+       id="folder-cloud-XMLID_10_"
        gradientUnits="userSpaceOnUse"
        x1="169.2207"
        y1="81.1758"
@@ -329,15 +329,15 @@
       <stop
          offset="0"
          style="stop-color:#FF6D00"
-         id="stop3232" />
+         id="folder-cloud-stop3232" />
       <stop
          offset="1"
          style="stop-color:#FF3300"
-         id="stop3233" />
+         id="folder-cloud-stop3233" />
     </linearGradient>
     <linearGradient
        gradientTransform="matrix(1.5709466,0,0,1.5709466,-72.112385,-74.103341)"
-       id="XMLID_9_"
+       id="folder-cloud-XMLID_9_"
        gradientUnits="userSpaceOnUse"
        x1="160.666"
        y1="69.8423"
@@ -346,15 +346,15 @@
       <stop
          offset="0"
          style="stop-color:#FFAE00"
-         id="stop3225" />
+         id="folder-cloud-stop3225" />
       <stop
          offset="1"
          style="stop-color:#FFF030"
-         id="stop3226" />
+         id="folder-cloud-stop3226" />
     </linearGradient>
     <linearGradient
        gradientTransform="matrix(1.5709466,0,0,1.5709466,-72.112385,-74.103341)"
-       id="XMLID_8_"
+       id="folder-cloud-XMLID_8_"
        gradientUnits="userSpaceOnUse"
        x1="158.666"
        y1="69.667"
@@ -363,15 +363,15 @@
       <stop
          offset="0"
          style="stop-color:#FF6D00"
-         id="stop3218" />
+         id="folder-cloud-stop3218" />
       <stop
          offset="1"
          style="stop-color:#FF3300"
-         id="stop3219" />
+         id="folder-cloud-stop3219" />
     </linearGradient>
     <linearGradient
        gradientTransform="matrix(1.5709466,0,0,1.5709466,-72.112385,-74.103341)"
-       id="XMLID_7_"
+       id="folder-cloud-XMLID_7_"
        gradientUnits="userSpaceOnUse"
        x1="145.959"
        y1="93.0645"
@@ -380,39 +380,39 @@
       <stop
          offset="0"
          style="stop-color:#FF9200"
-         id="stop3203" />
+         id="folder-cloud-stop3203" />
       <stop
          offset="0.264"
          style="stop-color:#FF0000"
-         id="stop3204" />
+         id="folder-cloud-stop3204" />
       <stop
          offset="0.3747"
          style="stop-color:#FA0000"
-         id="stop3205" />
+         id="folder-cloud-stop3205" />
       <stop
          offset="0.5089"
          style="stop-color:#EB0000"
-         id="stop3206" />
+         id="folder-cloud-stop3206" />
       <stop
          offset="0.6554"
          style="stop-color:#D20000"
-         id="stop3207" />
+         id="folder-cloud-stop3207" />
       <stop
          offset="0.8106"
          style="stop-color:#B00000"
-         id="stop3208" />
+         id="folder-cloud-stop3208" />
       <stop
          offset="0.9711"
          style="stop-color:#850000"
-         id="stop3209" />
+         id="folder-cloud-stop3209" />
       <stop
          offset="1"
          style="stop-color:#7C0000"
-         id="stop3210" />
+         id="folder-cloud-stop3210" />
     </linearGradient>
     <linearGradient
        gradientTransform="matrix(1.5709466,0,0,1.5709466,-72.112385,-74.103341)"
-       id="XMLID_6_"
+       id="folder-cloud-XMLID_6_"
        gradientUnits="userSpaceOnUse"
        x1="139.9121"
        y1="98.6406"
@@ -421,15 +421,15 @@
       <stop
          offset="0"
          style="stop-color:#BBBBBB"
-         id="stop3196" />
+         id="folder-cloud-stop3196" />
       <stop
          offset="1"
          style="stop-color:#888888"
-         id="stop3197" />
+         id="folder-cloud-stop3197" />
     </linearGradient>
     <linearGradient
        gradientTransform="matrix(1.5709466,0,0,1.5709466,-72.112385,-74.103341)"
-       id="XMLID_5_"
+       id="folder-cloud-XMLID_5_"
        gradientUnits="userSpaceOnUse"
        x1="131.501"
        y1="96.0942"
@@ -438,14 +438,14 @@
       <stop
          offset="0"
          style="stop-color:#FFFFFF"
-         id="stop3188" />
+         id="folder-cloud-stop3188" />
       <stop
          offset="1"
          style="stop-color:#000000"
-         id="stop3189" />
+         id="folder-cloud-stop3189" />
     </linearGradient>
     <radialGradient
-       id="XMLID_4_"
+       id="folder-cloud-XMLID_4_"
        cx="223.2383"
        cy="994.0244"
        r="45.424"
@@ -456,15 +456,15 @@
       <stop
          offset="0"
          style="stop-color:#FFFFFF"
-         id="stop3180" />
+         id="folder-cloud-stop3180" />
       <stop
          offset="1"
          style="stop-color:#000000"
-         id="stop3181" />
+         id="folder-cloud-stop3181" />
     </radialGradient>
     <linearGradient
        gradientTransform="matrix(1.5709466,0,0,1.5709466,-72.112385,-74.103341)"
-       id="XMLID_3_"
+       id="folder-cloud-XMLID_3_"
        gradientUnits="userSpaceOnUse"
        x1="111.7876"
        y1="230.2852"
@@ -473,42 +473,42 @@
       <stop
          offset="0"
          style="stop-color:#FFFFFF"
-         id="stop3166" />
+         id="folder-cloud-stop3166" />
       <stop
          offset="0.1019"
          style="stop-color:#FAFAFA"
-         id="stop3167" />
+         id="folder-cloud-stop3167" />
       <stop
          offset="0.2256"
          style="stop-color:#EBEBEB"
-         id="stop3168" />
+         id="folder-cloud-stop3168" />
       <stop
          offset="0.3606"
          style="stop-color:#D2D2D2"
-         id="stop3169" />
+         id="folder-cloud-stop3169" />
       <stop
          offset="0.5037"
          style="stop-color:#B0B0B0"
-         id="stop3170" />
+         id="folder-cloud-stop3170" />
       <stop
          offset="0.6532"
          style="stop-color:#848484"
-         id="stop3171" />
+         id="folder-cloud-stop3171" />
       <stop
          offset="0.8081"
          style="stop-color:#4E4E4E"
-         id="stop3172" />
+         id="folder-cloud-stop3172" />
       <stop
          offset="0.9646"
          style="stop-color:#0F0F0F"
-         id="stop3173" />
+         id="folder-cloud-stop3173" />
       <stop
          offset="1"
          style="stop-color:#000000"
-         id="stop3174" />
+         id="folder-cloud-stop3174" />
     </linearGradient>
     <inkscape:perspective
-       id="perspective2950"
+       id="folder-cloud-perspective2950"
        inkscape:persp3d-origin="30 : 20 : 1"
        inkscape:vp_z="60 : 30 : 1"
        inkscape:vp_y="0 : 1000 : 0"
@@ -517,14 +517,14 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient3670"
-       id="linearGradient3676"
+       id="folder-cloud-linearGradient3676"
        x1="-3.5084746"
        y1="17.745762"
        x2="36.033897"
        y2="42.966103"
        gradientUnits="userSpaceOnUse" />
     <inkscape:perspective
-       id="perspective33"
+       id="folder-cloud-perspective33"
        inkscape:persp3d-origin="30 : 20 : 1"
        inkscape:vp_z="60 : 30 : 1"
        inkscape:vp_y="0 : 1000 : 0"
@@ -536,35 +536,35 @@
        inkscape:vp_y="0 : 1000 : 0"
        inkscape:vp_z="64 : 32 : 1"
        inkscape:persp3d-origin="32 : 21.333333 : 1"
-       id="perspective2883" />
+       id="folder-cloud-perspective2883" />
     <linearGradient
        y2="66.058502"
        x2="103.745"
        y1="30.3428"
        x1="25.819799"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_1_">
+       id="folder-cloud-XMLID_1_">
       <stop
-         id="stop8"
+         id="folder-cloud-stop8"
          style="stop-color:#ffab15;stop-opacity:1;"
          offset="0" />
       <stop
-         id="stop10"
+         id="folder-cloud-stop10"
          style="stop-color:#f8e414;stop-opacity:1;"
          offset="0.30899999" />
       <stop
-         id="stop12"
+         id="folder-cloud-stop12"
          style="stop-color:#ffd949;stop-opacity:1;"
          offset="1" />
     </linearGradient>
     <linearGradient
-       id="linearGradient8465">
+       id="folder-cloud-linearGradient8465">
       <stop
-         id="stop8467"
+         id="folder-cloud-stop8467"
          offset="0"
          style="stop-color:#000000;stop-opacity:1;" />
       <stop
-         id="stop8469"
+         id="folder-cloud-stop8469"
          offset="1"
          style="stop-color:#000000;stop-opacity:0;" />
     </linearGradient>
@@ -574,25 +574,25 @@
        y1="35.398399"
        x1="52.383301"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_4_-8">
+       id="folder-cloud-XMLID_4_-8">
       <stop
-         id="stop47"
+         id="folder-cloud-stop47"
          style="stop-color:#FFFFFF"
          offset="0" />
       <stop
-         id="stop49"
+         id="folder-cloud-stop49"
          style="stop-color:#000000"
          offset="1" />
     </linearGradient>
     <inkscape:perspective
-       id="perspective63"
+       id="folder-cloud-perspective63"
        inkscape:persp3d-origin="32 : 21.333333 : 1"
        inkscape:vp_z="64 : 32 : 1"
        inkscape:vp_y="0 : 1000 : 0"
        inkscape:vp_x="0 : 32 : 1"
        sodipodi:type="inkscape:persp3d" />
     <linearGradient
-       id="gradient0-9"
+       id="folder-cloud-gradient0-9"
        gradientUnits="userSpaceOnUse"
        x1="66"
        y1="-81.76"
@@ -602,25 +602,25 @@
          style="stop-color:#ee5f5d;stop-opacity:1;"
          offset="0.25749999"
          stop-color="#04a3a5"
-         id="stop11-4" />
+         id="folder-cloud-stop11-4" />
       <stop
          style="stop-color:#ff001f;stop-opacity:1;"
          offset="0.52270001"
          stop-color="#b3feff"
-         id="stop13-7" />
+         id="folder-cloud-stop13-7" />
       <stop
          style="stop-color:#920f67;stop-opacity:1;"
          offset="0.88249999"
          stop-color="#026667"
-         id="stop15" />
+         id="folder-cloud-stop15" />
       <stop
          style="stop-color:#450023;stop-opacity:1;"
          offset="1"
          stop-color="#037072"
-         id="stop17" />
+         id="folder-cloud-stop17" />
     </linearGradient>
     <linearGradient
-       id="gradient1-8"
+       id="folder-cloud-gradient1-8"
        gradientUnits="userSpaceOnUse"
        x1="76.8"
        y1="-54.65"
@@ -630,20 +630,20 @@
          style="stop-color:#bb0e92;stop-opacity:1;"
          offset="0.48859999"
          stop-color="#40c5c7"
-         id="stop22" />
+         id="folder-cloud-stop22" />
       <stop
          style="stop-color:#c558a5;stop-opacity:1;"
          offset="0"
          stop-color="#30a3a5"
-         id="stop24" />
+         id="folder-cloud-stop24" />
       <stop
          style="stop-color:#7e50a5;stop-opacity:1;"
          offset="1"
          stop-color="#28a3a5"
-         id="stop26" />
+         id="folder-cloud-stop26" />
     </linearGradient>
     <linearGradient
-       id="gradient2-4"
+       id="folder-cloud-gradient2-4"
        gradientUnits="userSpaceOnUse"
        x1="15.05"
        y1="6.93"
@@ -653,19 +653,19 @@
          style="stop-color:#ff5ef0;stop-opacity:1;"
          offset="0"
          stop-color="#9beff0"
-         id="stop31" />
+         id="folder-cloud-stop31" />
       <stop
          offset="0.25"
          stop-color="#ffffff"
-         id="stop33" />
+         id="folder-cloud-stop33" />
       <stop
          style="stop-color:#a5000b;stop-opacity:1;"
          offset="1"
          stop-color="#04a8aa"
-         id="stop35" />
+         id="folder-cloud-stop35" />
     </linearGradient>
     <radialGradient
-       id="gradient3-5"
+       id="folder-cloud-gradient3-5"
        gradientUnits="userSpaceOnUse"
        cx="0"
        cy="0"
@@ -674,14 +674,14 @@
       <stop
          offset="0"
          stop-color="#f8f8ff"
-         id="stop42" />
+         id="folder-cloud-stop42" />
       <stop
          offset="1"
          stop-color="#9898ff"
-         id="stop44" />
+         id="folder-cloud-stop44" />
     </radialGradient>
     <linearGradient
-       id="gradient4"
+       id="folder-cloud-gradient4"
        gradientUnits="userSpaceOnUse"
        x1="74.63"
        y1="-48.18"
@@ -690,21 +690,21 @@
       <stop
          offset="0"
          stop-color="#dadada"
-         id="stop51" />
+         id="folder-cloud-stop51" />
       <stop
          offset="1"
          stop-color="#000000"
-         id="stop53" />
+         id="folder-cloud-stop53" />
     </linearGradient>
     <inkscape:perspective
-       id="perspective48"
+       id="folder-cloud-perspective48"
        inkscape:persp3d-origin="32 : 21.333333 : 1"
        inkscape:vp_z="64 : 32 : 1"
        inkscape:vp_y="0 : 1000 : 0"
        inkscape:vp_x="0 : 32 : 1"
        sodipodi:type="inkscape:persp3d" />
     <linearGradient
-       id="aigrd12"
+       id="folder-cloud-aigrd12"
        gradientUnits="userSpaceOnUse"
        x1="26.6709"
        y1="27.8799"
@@ -713,14 +713,14 @@
       <stop
          offset="0"
          style="stop-color:#184375"
-         id="stop103" />
+         id="folder-cloud-stop103" />
       <stop
          offset="1"
          style="stop-color:#C8BDDC"
-         id="stop105" />
+         id="folder-cloud-stop105" />
     </linearGradient>
     <linearGradient
-       id="aigrd11"
+       id="folder-cloud-aigrd11"
        gradientUnits="userSpaceOnUse"
        x1="26.8223"
        y1="28.005899"
@@ -729,14 +729,14 @@
       <stop
          offset="0"
          style="stop-color:#184375"
-         id="stop96" />
+         id="folder-cloud-stop96" />
       <stop
          offset="1"
          style="stop-color:#C8BDDC"
-         id="stop98" />
+         id="folder-cloud-stop98" />
     </linearGradient>
     <linearGradient
-       id="aigrd10"
+       id="folder-cloud-aigrd10"
        gradientUnits="userSpaceOnUse"
        x1="26.9736"
        y1="28.1318"
@@ -745,14 +745,14 @@
       <stop
          offset="0"
          style="stop-color:#184375"
-         id="stop89" />
+         id="folder-cloud-stop89" />
       <stop
          offset="1"
          style="stop-color:#C8BDDC"
-         id="stop91" />
+         id="folder-cloud-stop91" />
     </linearGradient>
     <linearGradient
-       id="aigrd9"
+       id="folder-cloud-aigrd9"
        gradientUnits="userSpaceOnUse"
        x1="27.125"
        y1="28.257799"
@@ -761,14 +761,14 @@
       <stop
          offset="0"
          style="stop-color:#184375"
-         id="stop82" />
+         id="folder-cloud-stop82" />
       <stop
          offset="1"
          style="stop-color:#C8BDDC"
-         id="stop84" />
+         id="folder-cloud-stop84" />
     </linearGradient>
     <linearGradient
-       id="aigrd8-8"
+       id="folder-cloud-aigrd8-8"
        gradientUnits="userSpaceOnUse"
        x1="27.2773"
        y1="28.3848"
@@ -777,14 +777,14 @@
       <stop
          offset="0"
          style="stop-color:#184375"
-         id="stop75" />
+         id="folder-cloud-stop75" />
       <stop
          offset="1"
          style="stop-color:#C8BDDC"
-         id="stop77" />
+         id="folder-cloud-stop77" />
     </linearGradient>
     <linearGradient
-       id="aigrd7-7"
+       id="folder-cloud-aigrd7-7"
        gradientUnits="userSpaceOnUse"
        x1="27.4277"
        y1="28.5107"
@@ -793,14 +793,14 @@
       <stop
          offset="0"
          style="stop-color:#184375"
-         id="stop68" />
+         id="folder-cloud-stop68" />
       <stop
          offset="1"
          style="stop-color:#C8BDDC"
-         id="stop70" />
+         id="folder-cloud-stop70" />
     </linearGradient>
     <linearGradient
-       id="aigrd6-6"
+       id="folder-cloud-aigrd6-6"
        gradientUnits="userSpaceOnUse"
        x1="27.580099"
        y1="28.6357"
@@ -809,14 +809,14 @@
       <stop
          offset="0"
          style="stop-color:#184375"
-         id="stop61-1" />
+         id="folder-cloud-stop61-1" />
       <stop
          offset="1"
          style="stop-color:#C8BDDC"
-         id="stop63-1" />
+         id="folder-cloud-stop63-1" />
     </linearGradient>
     <linearGradient
-       id="aigrd5-0"
+       id="folder-cloud-aigrd5-0"
        gradientUnits="userSpaceOnUse"
        x1="27.038099"
        y1="18.419399"
@@ -825,14 +825,14 @@
       <stop
          offset="0"
          style="stop-color:#184375"
-         id="stop50-5" />
+         id="folder-cloud-stop50-5" />
       <stop
          offset="1"
          style="stop-color:#C8BDDC"
-         id="stop52-2" />
+         id="folder-cloud-stop52-2" />
     </linearGradient>
     <inkscape:perspective
-       id="perspective14601"
+       id="folder-cloud-perspective14601"
        inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
        inkscape:vp_z="1 : 0.5 : 1"
        inkscape:vp_y="0 : 1000 : 0"
@@ -841,7 +841,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient13393"
-       id="linearGradient13581"
+       id="folder-cloud-linearGradient13581"
        gradientUnits="userSpaceOnUse"
        x1="86.338898"
        y1="119.146"
@@ -850,7 +850,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient13386"
-       id="linearGradient13579"
+       id="folder-cloud-linearGradient13579"
        gradientUnits="userSpaceOnUse"
        x1="131.3936"
        y1="117.0928"
@@ -859,7 +859,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient13386"
-       id="linearGradient13577"
+       id="folder-cloud-linearGradient13577"
        gradientUnits="userSpaceOnUse"
        x1="54.796902"
        y1="91.944801"
@@ -868,7 +868,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient13386"
-       id="linearGradient13575"
+       id="folder-cloud-linearGradient13575"
        gradientUnits="userSpaceOnUse"
        x1="53.688"
        y1="83.8647"
@@ -877,7 +877,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient13393"
-       id="linearGradient13573"
+       id="folder-cloud-linearGradient13573"
        gradientUnits="userSpaceOnUse"
        x1="56.372601"
        y1="248.1563"
@@ -886,7 +886,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient13393"
-       id="linearGradient13571"
+       id="folder-cloud-linearGradient13571"
        gradientUnits="userSpaceOnUse"
        x1="131.3936"
        y1="261.38089"
@@ -895,7 +895,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient13393"
-       id="linearGradient13569"
+       id="folder-cloud-linearGradient13569"
        gradientUnits="userSpaceOnUse"
        x1="121.5098"
        y1="249.623"
@@ -904,7 +904,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient13386"
-       id="linearGradient13567"
+       id="folder-cloud-linearGradient13567"
        gradientUnits="userSpaceOnUse"
        x1="180.4922"
        y1="103.4287"
@@ -913,7 +913,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient13386"
-       id="linearGradient13565"
+       id="folder-cloud-linearGradient13565"
        gradientUnits="userSpaceOnUse"
        x1="209.09959"
        y1="83.8647"
@@ -922,7 +922,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient13386"
-       id="linearGradient13563"
+       id="folder-cloud-linearGradient13563"
        gradientUnits="userSpaceOnUse"
        x1="202.34959"
        y1="43.149399"
@@ -931,7 +931,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient13386"
-       id="linearGradient13561"
+       id="folder-cloud-linearGradient13561"
        gradientUnits="userSpaceOnUse"
        x1="131.3936"
        y1="11.145"
@@ -940,7 +940,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient13393"
-       id="linearGradient13559"
+       id="folder-cloud-linearGradient13559"
        gradientUnits="userSpaceOnUse"
        x1="60.429199"
        y1="43.158199"
@@ -951,14 +951,14 @@
        y1="119.146"
        x2="176.44949"
        x1="86.338898"
-       id="linearGradient13393"
+       id="folder-cloud-linearGradient13393"
        gradientUnits="userSpaceOnUse">
       <stop
-         id="stop13395"
+         id="folder-cloud-stop13395"
          style="stop-color:#6b0000;stop-opacity:1;"
          offset="0" />
       <stop
-         id="stop13397"
+         id="folder-cloud-stop13397"
          style="stop-color:#ff0005;stop-opacity:1;"
          offset="1" />
       <a:midPointStop
@@ -976,14 +976,14 @@
        y1="117.0928"
        x2="131.3936"
        x1="131.3936"
-       id="linearGradient13386"
+       id="folder-cloud-linearGradient13386"
        gradientUnits="userSpaceOnUse">
       <stop
-         id="stop13388"
+         id="folder-cloud-stop13388"
          style="stop-color:#810000;stop-opacity:1;"
          offset="0" />
       <stop
-         id="stop13390"
+         id="folder-cloud-stop13390"
          style="stop-color:#ff0000;stop-opacity:1;"
          offset="1" />
       <a:midPointStop
@@ -997,14 +997,14 @@
          offset="1" />
     </linearGradient>
     <inkscape:perspective
-       id="perspective13317"
+       id="folder-cloud-perspective13317"
        inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
        inkscape:vp_z="1 : 0.5 : 1"
        inkscape:vp_y="0 : 1000 : 0"
        inkscape:vp_x="0 : 0.5 : 1"
        sodipodi:type="inkscape:persp3d" />
     <inkscape:perspective
-       id="perspective12721"
+       id="folder-cloud-perspective12721"
        inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
        inkscape:vp_z="1 : 0.5 : 1"
        inkscape:vp_y="0 : 1000 : 0"
@@ -1017,13 +1017,13 @@
        y1="506.366"
        x1="-225.524"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_20_-1">
+       id="folder-cloud-XMLID_20_-1">
       <stop
-         id="stop1613"
+         id="folder-cloud-stop1613"
          style="stop-color:rgb(0,0,0)"
          offset="0.27" />
       <stop
-         id="stop1615"
+         id="folder-cloud-stop1615"
          style="stop-color:rgb(255,255,255)"
          offset="0.73" />
       <a:midPointStop
@@ -1043,7 +1043,7 @@
        x1="-225.524"
        gradientTransform="matrix(0.9242,0,0,1.2097,284.655,-514.16)"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient2972"
+       id="folder-cloud-linearGradient2972"
        xlink:href="#XMLID_20_-1"
        inkscape:collect="always" />
     <linearGradient
@@ -1052,13 +1052,13 @@
        y1="57.8232"
        x1="65.625999"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_19_-4">
+       id="folder-cloud-XMLID_19_-4">
       <stop
-         id="stop1604"
+         id="folder-cloud-stop1604"
          style="stop-color:rgb(255,255,255)"
          offset="4.5977%" />
       <stop
-         id="stop1606"
+         id="folder-cloud-stop1606"
          style="stop-opacity:0;stop-color:rgb(255,255,255)"
          offset="100%" />
     </linearGradient>
@@ -1068,7 +1068,7 @@
        y1="57.8232"
        x1="65.625999"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient2970"
+       id="folder-cloud-linearGradient2970"
        xlink:href="#XMLID_19_-4"
        inkscape:collect="always" />
     <linearGradient
@@ -1077,13 +1077,13 @@
        y1="37.401901"
        x1="27.188499"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_18_-2">
+       id="folder-cloud-XMLID_18_-2">
       <stop
-         id="stop1597"
+         id="folder-cloud-stop1597"
          style="stop-color:rgb(255,255,255)"
          offset="2.87356%" />
       <stop
-         id="stop1599"
+         id="folder-cloud-stop1599"
          style="stop-opacity:0;stop-color:rgb(255,255,255)"
          offset="100%" />
     </linearGradient>
@@ -1093,7 +1093,7 @@
        y1="37.401901"
        x1="27.188499"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient2968"
+       id="folder-cloud-linearGradient2968"
        xlink:href="#XMLID_18_-2"
        inkscape:collect="always" />
     <linearGradient
@@ -1102,37 +1102,37 @@
        y1="89.705101"
        x1="68.1045"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_17_-0">
+       id="folder-cloud-XMLID_17_-0">
       <stop
-         id="stop1576"
+         id="folder-cloud-stop1576"
          style="stop-color:rgb(255,255,255)"
          offset="0" />
       <stop
-         id="stop1578"
+         id="folder-cloud-stop1578"
          style="stop-color:rgb(247,251,255)"
          offset="0.0862" />
       <stop
-         id="stop1580"
+         id="folder-cloud-stop1580"
          style="stop-color:rgb(226,240,255)"
          offset="0.2177" />
       <stop
-         id="stop1582"
+         id="folder-cloud-stop1582"
          style="stop-color:rgb(192,222,255)"
          offset="0.3779" />
       <stop
-         id="stop1584-1"
+         id="folder-cloud-stop1584-1"
          style="stop-color:rgb(143,198,255)"
          offset="0.5609" />
       <stop
-         id="stop1586-3"
+         id="folder-cloud-stop1586-3"
          style="stop-color:rgb(82,166,255)"
          offset="0.7631" />
       <stop
-         id="stop1588"
+         id="folder-cloud-stop1588"
          style="stop-color:rgb(8,128,255)"
          offset="0.9783" />
       <stop
-         id="stop1590"
+         id="folder-cloud-stop1590"
          style="stop-color:rgb(0,124,255)"
          offset="1" />
     </linearGradient>
@@ -1142,7 +1142,7 @@
        y1="89.705101"
        x1="68.1045"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient2966"
+       id="folder-cloud-linearGradient2966"
        xlink:href="#XMLID_17_-0"
        inkscape:collect="always" />
     <linearGradient
@@ -1151,37 +1151,37 @@
        y1="66.662102"
        x1="29.8755"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_16_-0">
+       id="folder-cloud-XMLID_16_-0">
       <stop
-         id="stop1555"
+         id="folder-cloud-stop1555"
          style="stop-color:rgb(255,255,255)"
          offset="0" />
       <stop
-         id="stop1557"
+         id="folder-cloud-stop1557"
          style="stop-color:rgb(247,251,255)"
          offset="0.0862" />
       <stop
-         id="stop1559"
+         id="folder-cloud-stop1559"
          style="stop-color:rgb(226,240,255)"
          offset="0.2177" />
       <stop
-         id="stop1561-0"
+         id="folder-cloud-stop1561-0"
          style="stop-color:rgb(192,222,255)"
          offset="0.3779" />
       <stop
-         id="stop1563-4"
+         id="folder-cloud-stop1563-4"
          style="stop-color:rgb(143,198,255)"
          offset="0.5609" />
       <stop
-         id="stop1565"
+         id="folder-cloud-stop1565"
          style="stop-color:rgb(82,166,255)"
          offset="0.7631" />
       <stop
-         id="stop1567"
+         id="folder-cloud-stop1567"
          style="stop-color:rgb(8,128,255)"
          offset="0.9783" />
       <stop
-         id="stop1569"
+         id="folder-cloud-stop1569"
          style="stop-color:rgb(0,124,255)"
          offset="1" />
     </linearGradient>
@@ -1191,7 +1191,7 @@
        y1="66.662102"
        x1="29.8755"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient2964"
+       id="folder-cloud-linearGradient2964"
        xlink:href="#XMLID_16_-0"
        inkscape:collect="always" />
     <linearGradient
@@ -1201,21 +1201,21 @@
        y1="490.56699"
        x1="-263.51401"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_15_-8">
+       id="folder-cloud-XMLID_15_-8">
       <stop
-         id="stop1544"
+         id="folder-cloud-stop1544"
          style="stop-color:rgb(255,255,255)"
          offset="0.23" />
       <stop
-         id="stop1546"
+         id="folder-cloud-stop1546"
          style="stop-color:rgb(0,0,0)"
          offset="0.3272" />
       <stop
-         id="stop1548"
+         id="folder-cloud-stop1548"
          style="stop-color:rgb(0,0,0)"
          offset="0.6782" />
       <stop
-         id="stop1550"
+         id="folder-cloud-stop1550"
          style="stop-color:rgb(255,255,255)"
          offset="0.77" />
     </linearGradient>
@@ -1226,7 +1226,7 @@
        x1="-263.51401"
        gradientTransform="translate(283.487,-422.658)"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient2962"
+       id="folder-cloud-linearGradient2962"
        xlink:href="#XMLID_15_-8"
        inkscape:collect="always" />
     <linearGradient
@@ -1236,21 +1236,21 @@
        y1="508.729"
        x1="-237.22"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_14_-2">
+       id="folder-cloud-XMLID_14_-2">
       <stop
-         id="stop1533"
+         id="folder-cloud-stop1533"
          style="stop-color:rgb(255,255,255)"
          offset="0.23" />
       <stop
-         id="stop1535"
+         id="folder-cloud-stop1535"
          style="stop-color:rgb(0,0,0)"
          offset="0.3272" />
       <stop
-         id="stop1537"
+         id="folder-cloud-stop1537"
          style="stop-color:rgb(0,0,0)"
          offset="0.6782" />
       <stop
-         id="stop1539"
+         id="folder-cloud-stop1539"
          style="stop-color:rgb(255,255,255)"
          offset="0.77" />
     </linearGradient>
@@ -1261,7 +1261,7 @@
        x1="-237.22"
        gradientTransform="translate(294.294,-418.19)"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient2960"
+       id="folder-cloud-linearGradient2960"
        xlink:href="#XMLID_14_-2"
        inkscape:collect="always" />
     <linearGradient
@@ -1271,21 +1271,21 @@
        y1="498.397"
        x1="-252.739"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_13_-2">
+       id="folder-cloud-XMLID_13_-2">
       <stop
-         id="stop1514-0"
+         id="folder-cloud-stop1514-0"
          style="stop-color:rgb(255,255,255)"
          offset="0.23" />
       <stop
-         id="stop1516-2"
+         id="folder-cloud-stop1516-2"
          style="stop-color:rgb(0,0,0)"
          offset="0.3272" />
       <stop
-         id="stop1518-4"
+         id="folder-cloud-stop1518-4"
          style="stop-color:rgb(0,0,0)"
          offset="0.6782" />
       <stop
-         id="stop1520"
+         id="folder-cloud-stop1520"
          style="stop-color:rgb(255,255,255)"
          offset="0.77" />
       <a:midPointStop
@@ -1317,7 +1317,7 @@
        x1="-252.739"
        gradientTransform="matrix(0.8964,0,0,0.9444,267.24,-395.928)"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient2958"
+       id="folder-cloud-linearGradient2958"
        xlink:href="#XMLID_13_-2"
        inkscape:collect="always" />
     <linearGradient
@@ -1326,13 +1326,13 @@
        y1="31.9561"
        x1="56.348099"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_12_-5">
+       id="folder-cloud-XMLID_12_-5">
       <stop
-         id="stop1495"
+         id="folder-cloud-stop1495"
          style="stop-color:rgb(255,255,255)"
          offset="0.26" />
       <stop
-         id="stop1497"
+         id="folder-cloud-stop1497"
          style="stop-color:rgb(0,0,0)"
          offset="0.74" />
       <a:midPointStop
@@ -1351,7 +1351,7 @@
        y1="31.9561"
        x1="56.348099"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient2956"
+       id="folder-cloud-linearGradient2956"
        xlink:href="#XMLID_12_-5"
        inkscape:collect="always" />
     <linearGradient
@@ -1360,21 +1360,21 @@
        y1="499.24701"
        x1="-229.603"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_11_-8">
+       id="folder-cloud-XMLID_11_-8">
       <stop
-         id="stop1482-4"
+         id="folder-cloud-stop1482-4"
          style="stop-color:rgb(0,0,0)"
          offset="0.03" />
       <stop
-         id="stop1484"
+         id="folder-cloud-stop1484"
          style="stop-color:rgb(255,255,255)"
          offset="0.4154" />
       <stop
-         id="stop1486-0"
+         id="folder-cloud-stop1486-0"
          style="stop-color:rgb(0,0,0)"
          offset="0.7068" />
       <stop
-         id="stop1488-8"
+         id="folder-cloud-stop1488-8"
          style="stop-color:rgb(255,255,255)"
          offset="0.97" />
     </linearGradient>
@@ -1384,7 +1384,7 @@
        y1="499.24701"
        x1="-229.603"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient2954"
+       id="folder-cloud-linearGradient2954"
        xlink:href="#XMLID_11_-8"
        inkscape:collect="always" />
     <linearGradient
@@ -1394,13 +1394,13 @@
        y1="483.35901"
        x1="-286.22601"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_10_-4">
+       id="folder-cloud-XMLID_10_-4">
       <stop
-         id="stop1471-2"
+         id="folder-cloud-stop1471-2"
          style="stop-color:rgb(0,0,0)"
          offset="0.27" />
       <stop
-         id="stop1473-5"
+         id="folder-cloud-stop1473-5"
          style="stop-color:rgb(255,255,255)"
          offset="0.73" />
     </linearGradient>
@@ -1411,7 +1411,7 @@
        x1="-286.22601"
        gradientTransform="matrix(0.6161,0,0,0.975,192.742,-411.772)"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient2952"
+       id="folder-cloud-linearGradient2952"
        xlink:href="#XMLID_10_-4"
        inkscape:collect="always" />
     <linearGradient
@@ -1421,13 +1421,13 @@
        y1="483.285"
        x1="-209.582"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_9_-4">
+       id="folder-cloud-XMLID_9_-4">
       <stop
-         id="stop1462-2"
+         id="folder-cloud-stop1462-2"
          style="stop-color:rgb(255,255,255)"
          offset="0.26" />
       <stop
-         id="stop1464-7"
+         id="folder-cloud-stop1464-7"
          style="stop-color:rgb(0,0,0)"
          offset="0.74" />
     </linearGradient>
@@ -1438,7 +1438,7 @@
        x1="-209.582"
        gradientTransform="translate(310.472,-419.952)"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient2950"
+       id="folder-cloud-linearGradient2950"
        xlink:href="#XMLID_9_-4"
        inkscape:collect="always" />
     <linearGradient
@@ -1448,21 +1448,21 @@
        y1="505.69199"
        x1="-212.175"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_8_-5">
+       id="folder-cloud-XMLID_8_-5">
       <stop
-         id="stop1449"
+         id="folder-cloud-stop1449"
          style="stop-color:rgb(0,0,0)"
          offset="0" />
       <stop
-         id="stop1451"
+         id="folder-cloud-stop1451"
          style="stop-color:rgb(255,255,255)"
          offset="0.41" />
       <stop
-         id="stop1453-7"
+         id="folder-cloud-stop1453-7"
          style="stop-color:rgb(0,0,0)"
          offset="0.72" />
       <stop
-         id="stop1455-5"
+         id="folder-cloud-stop1455-5"
          style="stop-color:rgb(255,255,255)"
          offset="1" />
     </linearGradient>
@@ -1473,11 +1473,11 @@
        x1="-212.175"
        gradientTransform="translate(285.343,-423.543)"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient2948"
+       id="folder-cloud-linearGradient2948"
        xlink:href="#XMLID_8_-5"
        inkscape:collect="always" />
     <inkscape:perspective
-       id="perspective12032"
+       id="folder-cloud-perspective12032"
        inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
        inkscape:vp_z="1 : 0.5 : 1"
        inkscape:vp_y="0 : 1000 : 0"
@@ -1486,7 +1486,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_40_"
-       id="linearGradient11466"
+       id="folder-cloud-linearGradient11466"
        gradientUnits="userSpaceOnUse"
        gradientTransform="translate(-0.0181,-14.751)"
        x1="22.5879"
@@ -1496,7 +1496,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_39_"
-       id="linearGradient11464"
+       id="folder-cloud-linearGradient11464"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(0.0301,-0.4734,-0.4953,-0.1543,109.2221,91.85)"
        x1="88.071297"
@@ -1506,7 +1506,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_38_"
-       id="linearGradient11462"
+       id="folder-cloud-linearGradient11462"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(0.137,-0.4108,0.7052,0.2473,5.4668,59.4601)"
        x1="84.570297"
@@ -1516,7 +1516,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_37_"
-       id="linearGradient11460"
+       id="folder-cloud-linearGradient11460"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(0.1783,0,-0.0407,0.4903,53.5471,20.5797)"
        x1="-14.7515"
@@ -1526,7 +1526,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_36_"
-       id="linearGradient11458"
+       id="folder-cloud-linearGradient11458"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(0.6795,0,0,0.6795,24.3872,5.3907)"
        x1="36.024899"
@@ -1536,7 +1536,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_35_"
-       id="linearGradient11456"
+       id="folder-cloud-linearGradient11456"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(0.8713,0,0,0.8441,15.2285,-7.7885)"
        x1="37.067902"
@@ -1546,7 +1546,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_34_"
-       id="linearGradient11454"
+       id="folder-cloud-linearGradient11454"
        gradientUnits="userSpaceOnUse"
        gradientTransform="translate(3.0068,-19.0635)"
        x1="29.9126"
@@ -1556,7 +1556,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_33_"
-       id="linearGradient11452"
+       id="folder-cloud-linearGradient11452"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(-0.3857,-0.2128,-0.224,0.5534,87.3038,26.7363)"
        x1="112.5176"
@@ -1566,7 +1566,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_32_"
-       id="linearGradient11450"
+       id="folder-cloud-linearGradient11450"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(-0.533,-0.2128,-0.174,0.5534,92.2149,27.3584)"
        x1="98.925797"
@@ -1576,7 +1576,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_31_"
-       id="linearGradient11448"
+       id="folder-cloud-linearGradient11448"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(0.6018,-0.2128,0.3495,0.5534,-0.5758,27.9815)"
        x1="26.8325"
@@ -1586,7 +1586,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_30_"
-       id="linearGradient11446"
+       id="folder-cloud-linearGradient11446"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(0.7345,-0.0209,0.1877,0.7297,4.7347,4.6306)"
        x1="26.3599"
@@ -1596,7 +1596,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_29_"
-       id="linearGradient11444"
+       id="folder-cloud-linearGradient11444"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(0.8673,0,0.1969,0.8673,-3.8214,-7.4709)"
        x1="27.575199"
@@ -1606,7 +1606,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_28_"
-       id="linearGradient11442"
+       id="folder-cloud-linearGradient11442"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(0.8673,0,0,0.8673,11.1006,-7.4709)"
        x1="25.5928"
@@ -1616,7 +1616,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_27_"
-       id="linearGradient11440"
+       id="folder-cloud-linearGradient11440"
        gradientUnits="userSpaceOnUse"
        gradientTransform="translate(4.1958,-18.5322)"
        x1="34.519001"
@@ -1626,7 +1626,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_26_"
-       id="linearGradient11438"
+       id="folder-cloud-linearGradient11438"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(1,0.0721,0,0.8449,11.3203,-14.1697)"
        x1="50.582001"
@@ -1636,7 +1636,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_25_"
-       id="linearGradient11436"
+       id="folder-cloud-linearGradient11436"
        gradientUnits="userSpaceOnUse"
        gradientTransform="translate(4.377,-21.7188)"
        x1="41.1035"
@@ -1646,7 +1646,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_24_"
-       id="linearGradient11434"
+       id="folder-cloud-linearGradient11434"
        gradientUnits="userSpaceOnUse"
        gradientTransform="translate(55.5591,-15.874)"
        x1="9.0254002"
@@ -1656,7 +1656,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_23_"
-       id="linearGradient11432"
+       id="folder-cloud-linearGradient11432"
        gradientUnits="userSpaceOnUse"
        gradientTransform="translate(55.5591,-15.874)"
        x1="13.0571"
@@ -1666,7 +1666,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_22_"
-       id="linearGradient11430"
+       id="folder-cloud-linearGradient11430"
        gradientUnits="userSpaceOnUse"
        gradientTransform="translate(55.5591,-15.874)"
        x1="-16.1367"
@@ -1676,7 +1676,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_21_"
-       id="linearGradient11428"
+       id="folder-cloud-linearGradient11428"
        gradientUnits="userSpaceOnUse"
        gradientTransform="translate(1.9185,-16.8857)"
        x1="18.0688"
@@ -1686,7 +1686,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_20_"
-       id="linearGradient11426"
+       id="folder-cloud-linearGradient11426"
        gradientUnits="userSpaceOnUse"
        gradientTransform="translate(1.686,-18.7188)"
        x1="60.443802"
@@ -1696,7 +1696,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_19_"
-       id="linearGradient11424"
+       id="folder-cloud-linearGradient11424"
        gradientUnits="userSpaceOnUse"
        gradientTransform="translate(2.0083,-16.5264)"
        x1="65.713898"
@@ -1706,7 +1706,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_18_"
-       id="linearGradient11422"
+       id="folder-cloud-linearGradient11422"
        gradientUnits="userSpaceOnUse"
        gradientTransform="translate(15.8477,-26.6807)"
        x1="57.122601"
@@ -1716,7 +1716,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_17_"
-       id="linearGradient11420"
+       id="folder-cloud-linearGradient11420"
        gradientUnits="userSpaceOnUse"
        gradientTransform="translate(15.6641,-25.5439)"
        x1="53.283699"
@@ -1726,7 +1726,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_16_"
-       id="linearGradient11418"
+       id="folder-cloud-linearGradient11418"
        gradientUnits="userSpaceOnUse"
        gradientTransform="translate(22.8418,-21.9404)"
        x1="49.820801"
@@ -1736,7 +1736,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_15_"
-       id="linearGradient11416"
+       id="folder-cloud-linearGradient11416"
        gradientUnits="userSpaceOnUse"
        gradientTransform="translate(15.6846,-26.2227)"
        x1="55.082001"
@@ -1746,7 +1746,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_14_"
-       id="linearGradient11414"
+       id="folder-cloud-linearGradient11414"
        gradientUnits="userSpaceOnUse"
        gradientTransform="translate(15.6763,-20.668)"
        x1="40.5117"
@@ -1756,7 +1756,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_13_-1"
-       id="linearGradient11412"
+       id="folder-cloud-linearGradient11412"
        gradientUnits="userSpaceOnUse"
        gradientTransform="translate(17.0923,-19.7354)"
        x1="57.159199"
@@ -1766,7 +1766,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_12_-0"
-       id="linearGradient11410"
+       id="folder-cloud-linearGradient11410"
        gradientUnits="userSpaceOnUse"
        gradientTransform="translate(17.0566,-19.1318)"
        x1="55.2925"
@@ -1776,7 +1776,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_11_-6"
-       id="linearGradient11408"
+       id="folder-cloud-linearGradient11408"
        gradientUnits="userSpaceOnUse"
        gradientTransform="translate(15.0498,-15.8262)"
        x1="49.8032"
@@ -1786,7 +1786,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_10_-3"
-       id="linearGradient11406"
+       id="folder-cloud-linearGradient11406"
        gradientUnits="userSpaceOnUse"
        gradientTransform="translate(12.7646,-14.4238)"
        x1="47.311001"
@@ -1796,7 +1796,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_9_-2"
-       id="linearGradient11404"
+       id="folder-cloud-linearGradient11404"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(0.9736,-0.1099,-0.0908,0.9916,26.387,-6.4824)"
        x1="48.366699"
@@ -1806,7 +1806,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_8_-0"
-       id="linearGradient11402"
+       id="folder-cloud-linearGradient11402"
        gradientUnits="userSpaceOnUse"
        gradientTransform="translate(14.3774,-10.7061)"
        x1="40.7188"
@@ -1816,7 +1816,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_7_-6"
-       id="linearGradient11400"
+       id="folder-cloud-linearGradient11400"
        gradientUnits="userSpaceOnUse"
        gradientTransform="translate(12.6226,-14.4951)"
        x1="42.0215"
@@ -1826,7 +1826,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_6_-3"
-       id="linearGradient11398"
+       id="folder-cloud-linearGradient11398"
        gradientUnits="userSpaceOnUse"
        gradientTransform="translate(55.563,-15.8262)"
        x1="30.5186"
@@ -1836,7 +1836,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_5_-4"
-       id="linearGradient11396"
+       id="folder-cloud-linearGradient11396"
        gradientUnits="userSpaceOnUse"
        gradientTransform="translate(55.563,-15.8262)"
        x1="33.996601"
@@ -1850,13 +1850,13 @@
        y1="87.403297"
        x1="22.5879"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_40_">
+       id="folder-cloud-XMLID_40_">
       <stop
-         id="stop1738"
+         id="folder-cloud-stop1738"
          style="stop-color:#4C4C4C"
          offset="0.21" />
       <stop
-         id="stop1740"
+         id="folder-cloud-stop1740"
          style="stop-color:#FFFFFF"
          offset="0.79" />
       <a:midPointStop
@@ -1876,17 +1876,17 @@
        y1="83.769501"
        x1="88.071297"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_39_">
+       id="folder-cloud-XMLID_39_">
       <stop
-         id="stop1725"
+         id="folder-cloud-stop1725"
          style="stop-color:#009933"
          offset="0.29" />
       <stop
-         id="stop1727"
+         id="folder-cloud-stop1727"
          style="stop-color:#33CC33"
          offset="0.4454" />
       <stop
-         id="stop1729"
+         id="folder-cloud-stop1729"
          style="stop-color:#99FF00"
          offset="0.71" />
       <a:midPointStop
@@ -1912,17 +1912,17 @@
        y1="135.0986"
        x1="84.570297"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_38_">
+       id="folder-cloud-XMLID_38_">
       <stop
-         id="stop1716"
+         id="folder-cloud-stop1716"
          style="stop-color:#009933"
          offset="0" />
       <stop
-         id="stop1718"
+         id="folder-cloud-stop1718"
          style="stop-color:#33CC33"
          offset="0.37" />
       <stop
-         id="stop1720"
+         id="folder-cloud-stop1720"
          style="stop-color:#99FF00"
          offset="1" />
       <a:midPointStop
@@ -1948,13 +1948,13 @@
        y1="73.681602"
        x1="-14.7515"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_37_">
+       id="folder-cloud-XMLID_37_">
       <stop
-         id="stop1709"
+         id="folder-cloud-stop1709"
          style="stop-color:#999966"
          offset="0.17" />
       <stop
-         id="stop1711"
+         id="folder-cloud-stop1711"
          style="stop-color:#333300"
          offset="0.83" />
       <a:midPointStop
@@ -1974,13 +1974,13 @@
        y1="80.982399"
        x1="36.024899"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_36_">
+       id="folder-cloud-XMLID_36_">
       <stop
-         id="stop1702"
+         id="folder-cloud-stop1702"
          style="stop-color:#999966"
          offset="0.32" />
       <stop
-         id="stop1704"
+         id="folder-cloud-stop1704"
          style="stop-color:#FFFFFF"
          offset="0.68" />
       <a:midPointStop
@@ -2000,13 +2000,13 @@
        y1="74.693398"
        x1="37.067902"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_35_">
+       id="folder-cloud-XMLID_35_">
       <stop
-         id="stop1695"
+         id="folder-cloud-stop1695"
          style="stop-color:#999966"
          offset="0.21" />
       <stop
-         id="stop1697"
+         id="folder-cloud-stop1697"
          style="stop-color:#333300"
          offset="0.79" />
       <a:midPointStop
@@ -2026,17 +2026,17 @@
        y1="75.296898"
        x1="29.9126"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_34_">
+       id="folder-cloud-XMLID_34_">
       <stop
-         id="stop1686"
+         id="folder-cloud-stop1686"
          style="stop-color:#009933"
          offset="0.33" />
       <stop
-         id="stop1688"
+         id="folder-cloud-stop1688"
          style="stop-color:#33CC33"
          offset="0.466" />
       <stop
-         id="stop1690"
+         id="folder-cloud-stop1690"
          style="stop-color:#99FF00"
          offset="0.67" />
       <a:midPointStop
@@ -2062,17 +2062,17 @@
        y1="104.1523"
        x1="112.5176"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_33_">
+       id="folder-cloud-XMLID_33_">
       <stop
-         id="stop1677"
+         id="folder-cloud-stop1677"
          style="stop-color:#85DE00"
          offset="0" />
       <stop
-         id="stop1679"
+         id="folder-cloud-stop1679"
          style="stop-color:#FFFF99"
          offset="0.5" />
       <stop
-         id="stop1681"
+         id="folder-cloud-stop1681"
          style="stop-color:#FFFFCC"
          offset="1" />
       <a:midPointStop
@@ -2098,17 +2098,17 @@
        y1="101.7295"
        x1="98.925797"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_32_">
+       id="folder-cloud-XMLID_32_">
       <stop
-         id="stop1668"
+         id="folder-cloud-stop1668"
          style="stop-color:#85DE00"
          offset="0" />
       <stop
-         id="stop1670"
+         id="folder-cloud-stop1670"
          style="stop-color:#FFFF99"
          offset="0.5" />
       <stop
-         id="stop1672"
+         id="folder-cloud-stop1672"
          style="stop-color:#FFFFCC"
          offset="1" />
       <a:midPointStop
@@ -2134,17 +2134,17 @@
        y1="74.090797"
        x1="26.8325"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_31_">
+       id="folder-cloud-XMLID_31_">
       <stop
-         id="stop1659"
+         id="folder-cloud-stop1659"
          style="stop-color:#85DE00"
          offset="0" />
       <stop
-         id="stop1661"
+         id="folder-cloud-stop1661"
          style="stop-color:#FFFF99"
          offset="0.5" />
       <stop
-         id="stop1663"
+         id="folder-cloud-stop1663"
          style="stop-color:#FFFFCC"
          offset="1" />
       <a:midPointStop
@@ -2170,17 +2170,17 @@
        y1="83.009804"
        x1="26.3599"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_30_">
+       id="folder-cloud-XMLID_30_">
       <stop
-         id="stop1650"
+         id="folder-cloud-stop1650"
          style="stop-color:#85DE00"
          offset="0" />
       <stop
-         id="stop1652"
+         id="folder-cloud-stop1652"
          style="stop-color:#FFFF99"
          offset="0.5" />
       <stop
-         id="stop1654"
+         id="folder-cloud-stop1654"
          style="stop-color:#FFFFCC"
          offset="1" />
       <a:midPointStop
@@ -2206,17 +2206,17 @@
        y1="82.741203"
        x1="27.575199"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_29_">
+       id="folder-cloud-XMLID_29_">
       <stop
-         id="stop1641"
+         id="folder-cloud-stop1641"
          style="stop-color:#85DE00"
          offset="0" />
       <stop
-         id="stop1643"
+         id="folder-cloud-stop1643"
          style="stop-color:#FFFF99"
          offset="0.5" />
       <stop
-         id="stop1645"
+         id="folder-cloud-stop1645"
          style="stop-color:#FFFFCC"
          offset="1" />
       <a:midPointStop
@@ -2242,17 +2242,17 @@
        y1="82.741203"
        x1="25.5928"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_28_">
+       id="folder-cloud-XMLID_28_">
       <stop
-         id="stop1632"
+         id="folder-cloud-stop1632"
          style="stop-color:#85DE00"
          offset="0" />
       <stop
-         id="stop1634"
+         id="folder-cloud-stop1634"
          style="stop-color:#FFFF99"
          offset="0.5" />
       <stop
-         id="stop1636"
+         id="folder-cloud-stop1636"
          style="stop-color:#FFFFCC"
          offset="1" />
       <a:midPointStop
@@ -2278,17 +2278,17 @@
        y1="78.648399"
        x1="34.519001"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_27_">
+       id="folder-cloud-XMLID_27_">
       <stop
-         id="stop1623"
+         id="folder-cloud-stop1623"
          style="stop-color:#85DE00"
          offset="0" />
       <stop
-         id="stop1625"
+         id="folder-cloud-stop1625"
          style="stop-color:#FFFF99"
          offset="0.5" />
       <stop
-         id="stop1627"
+         id="folder-cloud-stop1627"
          style="stop-color:#FFFFCC"
          offset="1" />
       <a:midPointStop
@@ -2314,17 +2314,17 @@
        y1="70.997101"
        x1="50.582001"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_26_">
+       id="folder-cloud-XMLID_26_">
       <stop
-         id="stop1614"
+         id="folder-cloud-stop1614"
          style="stop-color:#009933"
          offset="0.21" />
       <stop
-         id="stop1616"
+         id="folder-cloud-stop1616"
          style="stop-color:#33CC33"
          offset="0.442" />
       <stop
-         id="stop1618"
+         id="folder-cloud-stop1618"
          style="stop-color:#99FF00"
          offset="0.79" />
       <a:midPointStop
@@ -2350,13 +2350,13 @@
        y1="72.183601"
        x1="41.1035"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_25_">
+       id="folder-cloud-XMLID_25_">
       <stop
-         id="stop1607"
+         id="folder-cloud-stop1607"
          style="stop-color:#33CC33"
          offset="0.23" />
       <stop
-         id="stop1609"
+         id="folder-cloud-stop1609"
          style="stop-color:#CCFF66"
          offset="0.77" />
       <a:midPointStop
@@ -2376,17 +2376,17 @@
        y1="61.991699"
        x1="9.0254002"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_24_">
+       id="folder-cloud-XMLID_24_">
       <stop
-         id="stop1598"
+         id="folder-cloud-stop1598"
          style="stop-color:#009933"
          offset="0.21" />
       <stop
-         id="stop1600"
+         id="folder-cloud-stop1600"
          style="stop-color:#33CC33"
          offset="0.442" />
       <stop
-         id="stop1602"
+         id="folder-cloud-stop1602"
          style="stop-color:#99FF00"
          offset="0.79" />
       <a:midPointStop
@@ -2412,13 +2412,13 @@
        y1="71.7939"
        x1="13.0571"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_23_">
+       id="folder-cloud-XMLID_23_">
       <stop
-         id="stop1591"
+         id="folder-cloud-stop1591"
          style="stop-color:#33CC33"
          offset="0.06" />
       <stop
-         id="stop1593"
+         id="folder-cloud-stop1593"
          style="stop-color:#99FF00"
          offset="0.94" />
       <a:midPointStop
@@ -2438,13 +2438,13 @@
        y1="72.610397"
        x1="-16.1367"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_22_">
+       id="folder-cloud-XMLID_22_">
       <stop
-         id="stop1584"
+         id="folder-cloud-stop1584"
          style="stop-color:#33CC33"
          offset="0.11" />
       <stop
-         id="stop1586"
+         id="folder-cloud-stop1586"
          style="stop-color:#99FF00"
          offset="0.89" />
       <a:midPointStop
@@ -2464,13 +2464,13 @@
        y1="85.740196"
        x1="18.0688"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_21_">
+       id="folder-cloud-XMLID_21_">
       <stop
-         id="stop1577"
+         id="folder-cloud-stop1577"
          style="stop-color:#336666"
          offset="0.09" />
       <stop
-         id="stop1579"
+         id="folder-cloud-stop1579"
          style="stop-color:#FFFFFF"
          offset="0.91" />
       <a:midPointStop
@@ -2490,17 +2490,17 @@
        y1="69.914101"
        x1="60.443802"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_20_">
+       id="folder-cloud-XMLID_20_">
       <stop
-         id="stop1568"
+         id="folder-cloud-stop1568"
          style="stop-color:#99FF00"
          offset="0.2" />
       <stop
-         id="stop1570"
+         id="folder-cloud-stop1570"
          style="stop-color:#FFFF99"
          offset="0.62" />
       <stop
-         id="stop1572"
+         id="folder-cloud-stop1572"
          style="stop-color:#FFFFCC"
          offset="0.8" />
       <a:midPointStop
@@ -2526,13 +2526,13 @@
        y1="71.566399"
        x1="65.713898"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_19_">
+       id="folder-cloud-XMLID_19_">
       <stop
-         id="stop1561"
+         id="folder-cloud-stop1561"
          style="stop-color:#FFFF66"
          offset="0.33" />
       <stop
-         id="stop1563"
+         id="folder-cloud-stop1563"
          style="stop-color:#FFFFFF"
          offset="0.67" />
       <a:midPointStop
@@ -2552,17 +2552,17 @@
        y1="64.425797"
        x1="57.122601"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_18_">
+       id="folder-cloud-XMLID_18_">
       <stop
-         id="stop1530"
+         id="folder-cloud-stop1530"
          style="stop-color:#99FF00"
          offset="0.01" />
       <stop
-         id="stop1532"
+         id="folder-cloud-stop1532"
          style="stop-color:#FFFF99"
          offset="0.7548" />
       <stop
-         id="stop1534"
+         id="folder-cloud-stop1534"
          style="stop-color:#FFFFCC"
          offset="0.99" />
       <a:midPointStop
@@ -2588,13 +2588,13 @@
        y1="65.442398"
        x1="53.283699"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_17_">
+       id="folder-cloud-XMLID_17_">
       <stop
-         id="stop1523"
+         id="folder-cloud-stop1523"
          style="stop-color:#FFFF66"
          offset="0.17" />
       <stop
-         id="stop1525"
+         id="folder-cloud-stop1525"
          style="stop-color:#FFFFFF"
          offset="0.83" />
       <a:midPointStop
@@ -2614,17 +2614,17 @@
        y1="69.679703"
        x1="49.820801"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_16_">
+       id="folder-cloud-XMLID_16_">
       <stop
-         id="stop1514"
+         id="folder-cloud-stop1514"
          style="stop-color:#006633"
          offset="0.28" />
       <stop
-         id="stop1516"
+         id="folder-cloud-stop1516"
          style="stop-color:#009933"
          offset="0.456" />
       <stop
-         id="stop1518"
+         id="folder-cloud-stop1518"
          style="stop-color:#99FF00"
          offset="0.72" />
       <a:midPointStop
@@ -2650,17 +2650,17 @@
        y1="61.888199"
        x1="55.082001"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_15_">
+       id="folder-cloud-XMLID_15_">
       <stop
-         id="stop1505"
+         id="folder-cloud-stop1505"
          style="stop-color:#009933"
          offset="0.05" />
       <stop
-         id="stop1507"
+         id="folder-cloud-stop1507"
          style="stop-color:#33CC33"
          offset="0.32" />
       <stop
-         id="stop1509"
+         id="folder-cloud-stop1509"
          style="stop-color:#99FF00"
          offset="0.95" />
       <a:midPointStop
@@ -2686,17 +2686,17 @@
        y1="68.945297"
        x1="40.5117"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_14_">
+       id="folder-cloud-XMLID_14_">
       <stop
-         id="stop1496"
+         id="folder-cloud-stop1496"
          style="stop-color:#006633"
          offset="0.18" />
       <stop
-         id="stop1498"
+         id="folder-cloud-stop1498"
          style="stop-color:#009933"
          offset="0.436" />
       <stop
-         id="stop1500"
+         id="folder-cloud-stop1500"
          style="stop-color:#99FF00"
          offset="0.82" />
       <a:midPointStop
@@ -2722,17 +2722,17 @@
        y1="77.318398"
        x1="57.159199"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_13_-1">
+       id="folder-cloud-XMLID_13_-1">
       <stop
-         id="stop1487"
+         id="folder-cloud-stop1487"
          style="stop-color:#99FF00"
          offset="0.09" />
       <stop
-         id="stop1489"
+         id="folder-cloud-stop1489"
          style="stop-color:#FFFF99"
          offset="0.7132" />
       <stop
-         id="stop1491"
+         id="folder-cloud-stop1491"
          style="stop-color:#FFFFCC"
          offset="0.91" />
       <a:midPointStop
@@ -2758,13 +2758,13 @@
        y1="82.391602"
        x1="55.2925"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_12_-0">
+       id="folder-cloud-XMLID_12_-0">
       <stop
-         id="stop1480-0"
+         id="folder-cloud-stop1480-0"
          style="stop-color:#FFFF66"
          offset="0.16" />
       <stop
-         id="stop1482"
+         id="folder-cloud-stop1482"
          style="stop-color:#FFFFFF"
          offset="0.84" />
       <a:midPointStop
@@ -2784,17 +2784,17 @@
        y1="71.917999"
        x1="49.8032"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_11_-6">
+       id="folder-cloud-XMLID_11_-6">
       <stop
-         id="stop1471"
+         id="folder-cloud-stop1471"
          style="stop-color:#009933"
          offset="0.04" />
       <stop
-         id="stop1473"
+         id="folder-cloud-stop1473"
          style="stop-color:#33CC33"
          offset="0.316" />
       <stop
-         id="stop1475"
+         id="folder-cloud-stop1475"
          style="stop-color:#99FF00"
          offset="0.96" />
       <a:midPointStop
@@ -2820,17 +2820,17 @@
        y1="102.0107"
        x1="47.311001"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_10_-3">
+       id="folder-cloud-XMLID_10_-3">
       <stop
-         id="stop1462"
+         id="folder-cloud-stop1462"
          style="stop-color:#006633"
          offset="0.13" />
       <stop
-         id="stop1464"
+         id="folder-cloud-stop1464"
          style="stop-color:#33CC33"
          offset="0.4852" />
       <stop
-         id="stop1466"
+         id="folder-cloud-stop1466"
          style="stop-color:#99FF00"
          offset="0.87" />
       <a:midPointStop
@@ -2856,17 +2856,17 @@
        y1="128.4502"
        x1="48.366699"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_9_-2">
+       id="folder-cloud-XMLID_9_-2">
       <stop
-         id="stop1453"
+         id="folder-cloud-stop1453"
          style="stop-color:#009933"
          offset="0.22" />
       <stop
-         id="stop1455"
+         id="folder-cloud-stop1455"
          style="stop-color:#33CC33"
          offset="0.472" />
       <stop
-         id="stop1457"
+         id="folder-cloud-stop1457"
          style="stop-color:#99FF00"
          offset="0.78" />
       <a:midPointStop
@@ -2892,17 +2892,17 @@
        y1="128.53709"
        x1="40.7188"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_8_-0">
+       id="folder-cloud-XMLID_8_-0">
       <stop
-         id="stop1444"
+         id="folder-cloud-stop1444"
          style="stop-color:#009933"
          offset="0.28" />
       <stop
-         id="stop1446"
+         id="folder-cloud-stop1446"
          style="stop-color:#33CC33"
          offset="0.478" />
       <stop
-         id="stop1448"
+         id="folder-cloud-stop1448"
          style="stop-color:#99FF00"
          offset="0.72" />
       <a:midPointStop
@@ -2928,17 +2928,17 @@
        y1="114.9443"
        x1="42.0215"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_7_-6">
+       id="folder-cloud-XMLID_7_-6">
       <stop
-         id="stop1435"
+         id="folder-cloud-stop1435"
          style="stop-color:#009933"
          offset="0.36" />
       <stop
-         id="stop1437"
+         id="folder-cloud-stop1437"
          style="stop-color:#33CC33"
          offset="0.472" />
       <stop
-         id="stop1439"
+         id="folder-cloud-stop1439"
          style="stop-color:#99FF00"
          offset="0.64" />
       <a:midPointStop
@@ -2964,17 +2964,17 @@
        y1="62.041"
        x1="30.5186"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_6_-3">
+       id="folder-cloud-XMLID_6_-3">
       <stop
-         id="stop1424-3"
+         id="folder-cloud-stop1424-3"
          style="stop-color:#009933"
          offset="0.27" />
       <stop
-         id="stop1426-9"
+         id="folder-cloud-stop1426-9"
          style="stop-color:#33CC33"
          offset="0.5092" />
       <stop
-         id="stop1428-0"
+         id="folder-cloud-stop1428-0"
          style="stop-color:#99FF00"
          offset="0.73" />
       <a:midPointStop
@@ -3000,17 +3000,17 @@
        y1="102.499"
        x1="33.996601"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_5_-4">
+       id="folder-cloud-XMLID_5_-4">
       <stop
-         id="stop1415"
+         id="folder-cloud-stop1415"
          style="stop-color:#009933"
          offset="0.28" />
       <stop
-         id="stop1417"
+         id="folder-cloud-stop1417"
          style="stop-color:#33CC33"
          offset="0.5396" />
       <stop
-         id="stop1419"
+         id="folder-cloud-stop1419"
          style="stop-color:#99FF00"
          offset="0.72" />
       <a:midPointStop
@@ -3030,7 +3030,7 @@
          offset="0.72" />
     </linearGradient>
     <inkscape:perspective
-       id="perspective10431"
+       id="folder-cloud-perspective10431"
        inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
        inkscape:vp_z="1 : 0.5 : 1"
        inkscape:vp_y="0 : 1000 : 0"
@@ -3039,129 +3039,129 @@
     <radialGradient
        spreadMethod="pad"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_5_-3"
+       id="folder-cloud-XMLID_5_-3"
        r="94.2369"
        fy="38.881302"
        fx="31.216299"
        cy="38.881302"
        cx="31.216299">
       <stop
-         id="stop601"
+         id="folder-cloud-stop601"
          offset="0.00000000"
          style="stop-color:#33cc33;stop-opacity:1;" />
       <stop
-         id="stop602"
+         id="folder-cloud-stop602"
          offset="0.57539999"
          style="stop-color:#009900;stop-opacity:1;" />
       <stop
-         id="stop603"
+         id="folder-cloud-stop603"
          offset="1.00000000"
          style="stop-color:#005e07;stop-opacity:1;" />
     </radialGradient>
     <radialGradient
        spreadMethod="pad"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_4_-7"
+       id="folder-cloud-XMLID_4_-7"
        r="96.673203"
        fy="39.9473"
        fx="30.999001"
        cy="39.9473"
        cx="30.999001">
       <stop
-         id="stop589"
+         id="folder-cloud-stop589"
          offset="0.00000000"
          style="stop-color:#33cc33;stop-opacity:1;" />
       <stop
-         id="stop590"
+         id="folder-cloud-stop590"
          offset="0.57539999"
          style="stop-color:#009900;stop-opacity:1;" />
       <stop
-         id="stop591"
+         id="folder-cloud-stop591"
          offset="1.00000000"
          style="stop-color:#005e07;stop-opacity:1;" />
     </radialGradient>
     <radialGradient
        spreadMethod="pad"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_3_-9"
+       id="folder-cloud-XMLID_3_-9"
        r="3.0527"
        fy="13.4312"
        fx="28.443399"
        cy="13.4312"
        cx="28.443399">
       <stop
-         id="stop578"
+         id="folder-cloud-stop578"
          offset="0.00000000"
          style="stop-color:#33cc33;stop-opacity:1;" />
       <stop
-         id="stop579"
+         id="folder-cloud-stop579"
          offset="0.57539999"
          style="stop-color:#009900;stop-opacity:1;" />
       <stop
-         id="stop580"
+         id="folder-cloud-stop580"
          offset="1.00000000"
          style="stop-color:#005e07;stop-opacity:1;" />
     </radialGradient>
     <radialGradient
        spreadMethod="pad"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_2_-2"
+       id="folder-cloud-XMLID_2_-2"
        r="92.723602"
        fy="38.0522"
        fx="31.455099"
        cy="38.0522"
        cx="31.455099">
       <stop
-         id="stop567"
+         id="folder-cloud-stop567"
          offset="0.00000000"
          style="stop-color:#33cc33;stop-opacity:1;" />
       <stop
-         id="stop568"
+         id="folder-cloud-stop568"
          offset="0.49439999"
          style="stop-color:#009900;stop-opacity:1;" />
       <stop
-         id="stop569"
+         id="folder-cloud-stop569"
          offset="1.00000000"
          style="stop-color:#005e07;stop-opacity:1;" />
     </radialGradient>
     <radialGradient
        spreadMethod="pad"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_1_-1"
+       id="folder-cloud-XMLID_1_-1"
        r="94.272102"
        fy="38.862801"
        fx="31.2153"
        cy="38.862801"
        cx="31.2153">
       <stop
-         id="stop556"
+         id="folder-cloud-stop556"
          offset="0.00000000"
          style="stop-color:#33cc33;stop-opacity:1;" />
       <stop
-         id="stop557"
+         id="folder-cloud-stop557"
          offset="0.57539999"
          style="stop-color:#009900;stop-opacity:1;" />
       <stop
-         id="stop558"
+         id="folder-cloud-stop558"
          offset="1.00000000"
          style="stop-color:#005e07;stop-opacity:1;" />
     </radialGradient>
     <inkscape:perspective
-       id="perspective8897"
+       id="folder-cloud-perspective8897"
        inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
        inkscape:vp_z="1 : 0.5 : 1"
        inkscape:vp_y="0 : 1000 : 0"
        inkscape:vp_x="0 : 0.5 : 1"
        sodipodi:type="inkscape:persp3d" />
     <inkscape:perspective
-       id="perspective7909"
+       id="folder-cloud-perspective7909"
        inkscape:persp3d-origin="15 : 10 : 1"
        inkscape:vp_z="30 : 15 : 1"
        inkscape:vp_y="0 : 1000 : 0"
        inkscape:vp_x="0 : 15 : 1"
        sodipodi:type="inkscape:persp3d" />
     <inkscape:perspective
-       id="perspective7835"
+       id="folder-cloud-perspective7835"
        inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
        inkscape:vp_z="1 : 0.5 : 1"
        inkscape:vp_y="0 : 1000 : 0"
@@ -3173,13 +3173,13 @@
        y1="31.274401"
        x1="27.4932"
        gradientUnits="userSpaceOnUse"
-       id="aigrd7-0">
+       id="folder-cloud-aigrd7-0">
       <stop
-         id="stop76-8"
+         id="folder-cloud-stop76-8"
          style="stop-color:#FFFFFF"
          offset="0" />
       <stop
-         id="stop78-0"
+         id="folder-cloud-stop78-0"
          style="stop-color:#901505"
          offset="1" />
     </linearGradient>
@@ -3190,13 +3190,13 @@
        r="6.6567001"
        cy="32.1553"
        cx="27.975599"
-       id="aigrd6-5">
+       id="folder-cloud-aigrd6-5">
       <stop
-         id="stop61"
+         id="folder-cloud-stop61"
          style="stop-color:#E41E08"
          offset="0" />
       <stop
-         id="stop63"
+         id="folder-cloud-stop63"
          style="stop-color:#901505"
          offset="1" />
     </radialGradient>
@@ -3207,18 +3207,18 @@
        r="5.9909"
        cy="35.461899"
        cx="32.275398"
-       id="aigrd5-63">
+       id="folder-cloud-aigrd5-63">
       <stop
-         id="stop54"
+         id="folder-cloud-stop54"
          style="stop-color:#E41E08"
          offset="0" />
       <stop
-         id="stop56"
+         id="folder-cloud-stop56"
          style="stop-color:#901505"
          offset="1" />
     </radialGradient>
     <inkscape:perspective
-       id="perspective6326"
+       id="folder-cloud-perspective6326"
        inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
        inkscape:vp_z="1 : 0.5 : 1"
        inkscape:vp_y="0 : 1000 : 0"
@@ -3227,7 +3227,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient8465"
-       id="linearGradient11143"
+       id="folder-cloud-linearGradient11143"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(1.25,0,0,1.25,9.8767669,0.35855777)"
        x1="36.192284"
@@ -3237,7 +3237,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient8465"
-       id="linearGradient11141"
+       id="folder-cloud-linearGradient11141"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(1.25,0,0,1.25,9.8767669,0.35855777)"
        x1="19.60638"
@@ -3247,7 +3247,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient8465"
-       id="linearGradient11139"
+       id="folder-cloud-linearGradient11139"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(1.25,0,0,1.25,9.8767669,0.35855777)"
        x1="30.974529"
@@ -3257,7 +3257,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient8465"
-       id="linearGradient11137"
+       id="folder-cloud-linearGradient11137"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(1.25,0,0,1.25,9.8767669,0.35855777)"
        x1="25.560295"
@@ -3267,7 +3267,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient8465"
-       id="linearGradient11135"
+       id="folder-cloud-linearGradient11135"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(1.25,0,0,1.25,9.8767669,0.35855777)"
        x1="37.8032"
@@ -3277,7 +3277,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient8465"
-       id="linearGradient11133"
+       id="folder-cloud-linearGradient11133"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(1.25,0,0,1.25,9.8767669,0.35855777)"
        x1="31.950619"
@@ -3287,7 +3287,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient8465"
-       id="linearGradient11131"
+       id="folder-cloud-linearGradient11131"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(1.25,0,0,1.25,9.8767669,0.35855777)"
        x1="19.596304"
@@ -3297,7 +3297,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient8465"
-       id="linearGradient11129"
+       id="folder-cloud-linearGradient11129"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(1.25,0,0,1.25,9.8767669,0.35855777)"
        x1="10.8825"
@@ -3307,7 +3307,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient8465"
-       id="linearGradient11127"
+       id="folder-cloud-linearGradient11127"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(1.25,0,0,1.25,9.8767669,0.35855777)"
        x1="13.787101"
@@ -3315,7 +3315,7 @@
        x2="30.915428"
        y2="29.509729" />
     <linearGradient
-       id="aigrd8"
+       id="folder-cloud-aigrd8"
        gradientUnits="userSpaceOnUse"
        x1="20.4277"
        y1="18.444799"
@@ -3324,23 +3324,23 @@
       <stop
          offset="0"
          style="stop-color:#184375"
-         id="stop2044" />
+         id="folder-cloud-stop2044" />
       <stop
          offset="1"
          style="stop-color:#C8BDDC"
-         id="stop2046" />
+         id="folder-cloud-stop2046" />
     </linearGradient>
     <linearGradient
        inkscape:collect="always"
        xlink:href="#aigrd8"
-       id="linearGradient11125"
+       id="folder-cloud-linearGradient11125"
        gradientUnits="userSpaceOnUse"
        x1="20.4277"
        y1="18.444799"
        x2="24.834"
        y2="28.2623" />
     <linearGradient
-       id="aigrd7"
+       id="folder-cloud-aigrd7"
        gradientUnits="userSpaceOnUse"
        x1="20.6689"
        y1="18.646"
@@ -3349,23 +3349,23 @@
       <stop
          offset="0"
          style="stop-color:#184375"
-         id="stop2037" />
+         id="folder-cloud-stop2037" />
       <stop
          offset="1"
          style="stop-color:#C8BDDC"
-         id="stop2039" />
+         id="folder-cloud-stop2039" />
     </linearGradient>
     <linearGradient
        inkscape:collect="always"
        xlink:href="#aigrd7"
-       id="linearGradient11123"
+       id="folder-cloud-linearGradient11123"
        gradientUnits="userSpaceOnUse"
        x1="20.6689"
        y1="18.646"
        x2="25.118"
        y2="28.558901" />
     <linearGradient
-       id="aigrd6"
+       id="folder-cloud-aigrd6"
        gradientUnits="userSpaceOnUse"
        x1="20.9102"
        y1="18.8472"
@@ -3374,23 +3374,23 @@
       <stop
          offset="0"
          style="stop-color:#184375"
-         id="stop2030" />
+         id="folder-cloud-stop2030" />
       <stop
          offset="1"
          style="stop-color:#C8BDDC"
-         id="stop2032" />
+         id="folder-cloud-stop2032" />
     </linearGradient>
     <linearGradient
        inkscape:collect="always"
        xlink:href="#aigrd6"
-       id="linearGradient11121"
+       id="folder-cloud-linearGradient11121"
        gradientUnits="userSpaceOnUse"
        x1="20.9102"
        y1="18.8472"
        x2="25.402201"
        y2="28.8559" />
     <linearGradient
-       id="aigrd5-6"
+       id="folder-cloud-aigrd5-6"
        gradientUnits="userSpaceOnUse"
        x1="21.1509"
        y1="19.0464"
@@ -3399,23 +3399,23 @@
       <stop
          offset="0"
          style="stop-color:#184375"
-         id="stop2023" />
+         id="folder-cloud-stop2023" />
       <stop
          offset="1"
          style="stop-color:#C8BDDC"
-         id="stop2025" />
+         id="folder-cloud-stop2025" />
     </linearGradient>
     <linearGradient
        inkscape:collect="always"
        xlink:href="#aigrd5-6"
-       id="linearGradient11119"
+       id="folder-cloud-linearGradient11119"
        gradientUnits="userSpaceOnUse"
        x1="21.1509"
        y1="19.0464"
        x2="25.686001"
        y2="29.1509" />
     <linearGradient
-       id="aigrd4"
+       id="folder-cloud-aigrd4"
        gradientUnits="userSpaceOnUse"
        x1="10.1172"
        y1="7.5537"
@@ -3424,23 +3424,23 @@
       <stop
          offset="0"
          style="stop-color:#EDEDED"
-         id="stop33-1" />
+         id="folder-cloud-stop33-1" />
       <stop
          offset="1"
          style="stop-color:#CACACA"
-         id="stop35-5" />
+         id="folder-cloud-stop35-5" />
     </linearGradient>
     <linearGradient
        inkscape:collect="always"
        xlink:href="#aigrd4"
-       id="linearGradient11117"
+       id="folder-cloud-linearGradient11117"
        gradientUnits="userSpaceOnUse"
        x1="10.1172"
        y1="7.5537"
        x2="9.6941004"
        y2="41.0821" />
     <radialGradient
-       id="aigrd3"
+       id="folder-cloud-aigrd3"
        cx="7.9224"
        cy="18.871099"
        r="1.247"
@@ -3450,16 +3450,16 @@
       <stop
          offset="0"
          style="stop-color:#F0F0F0"
-         id="stop24-8" />
+         id="folder-cloud-stop24-8" />
       <stop
          offset="1"
          style="stop-color:#474747"
-         id="stop26-5" />
+         id="folder-cloud-stop26-5" />
     </radialGradient>
     <radialGradient
        inkscape:collect="always"
        xlink:href="#aigrd3"
-       id="radialGradient11115"
+       id="folder-cloud-radialGradient11115"
        gradientUnits="userSpaceOnUse"
        cx="7.9224"
        cy="18.871099"
@@ -3467,7 +3467,7 @@
        fy="18.871099"
        r="1.247" />
     <radialGradient
-       id="aigrd2"
+       id="folder-cloud-aigrd2"
        cx="7.9224"
        cy="30.7285"
        r="1.247"
@@ -3477,16 +3477,16 @@
       <stop
          offset="0"
          style="stop-color:#F0F0F0"
-         id="stop17-4" />
+         id="folder-cloud-stop17-4" />
       <stop
          offset="1"
          style="stop-color:#474747"
-         id="stop19" />
+         id="folder-cloud-stop19" />
     </radialGradient>
     <radialGradient
        inkscape:collect="always"
        xlink:href="#aigrd2"
-       id="radialGradient11113"
+       id="folder-cloud-radialGradient11113"
        gradientUnits="userSpaceOnUse"
        cx="7.9224"
        cy="30.7285"
@@ -3494,7 +3494,7 @@
        fy="30.7285"
        r="1.247" />
     <linearGradient
-       id="aigrd1"
+       id="folder-cloud-aigrd1"
        gradientUnits="userSpaceOnUse"
        x1="12.2363"
        y1="7.7627001"
@@ -3503,16 +3503,16 @@
       <stop
          offset="0"
          style="stop-color:#F0F0F0"
-         id="stop8-7" />
+         id="folder-cloud-stop8-7" />
       <stop
          offset="1"
          style="stop-color:#D6D6D6"
-         id="stop10-6" />
+         id="folder-cloud-stop10-6" />
     </linearGradient>
     <linearGradient
        inkscape:collect="always"
        xlink:href="#aigrd1"
-       id="linearGradient11111"
+       id="folder-cloud-linearGradient11111"
        gradientUnits="userSpaceOnUse"
        x1="12.2363"
        y1="7.7627001"
@@ -3521,7 +3521,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient8465"
-       id="linearGradient11109"
+       id="folder-cloud-linearGradient11109"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(1.25,0,0,1.25,9.8767669,0.35855777)"
        x1="28.506201"
@@ -3531,7 +3531,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient8465"
-       id="linearGradient11107"
+       id="folder-cloud-linearGradient11107"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(1.25,0,0,1.25,9.8767669,0.35855777)"
        x1="26.574564"
@@ -3539,7 +3539,7 @@
        x2="30.754919"
        y2="25.269154" />
     <inkscape:perspective
-       id="perspective11153"
+       id="folder-cloud-perspective11153"
        inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
        inkscape:vp_z="1 : 0.5 : 1"
        inkscape:vp_y="0 : 1000 : 0"
@@ -3548,7 +3548,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_5_-0"
-       id="linearGradient10604"
+       id="folder-cloud-linearGradient10604"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(1,0,0,-1,232.8652,479.5703)"
        x1="-217.9888"
@@ -3558,7 +3558,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_4_-4"
-       id="linearGradient10602"
+       id="folder-cloud-linearGradient10602"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(1,0,0,-1,232.8652,479.5703)"
        x1="-232.97169"
@@ -3568,7 +3568,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_3_-2"
-       id="linearGradient10600"
+       id="folder-cloud-linearGradient10600"
        gradientUnits="userSpaceOnUse"
        x1="61.318401"
        y1="10.4624"
@@ -3577,7 +3577,7 @@
     <radialGradient
        inkscape:collect="always"
        xlink:href="#XMLID_2_-4"
-       id="radialGradient10598"
+       id="folder-cloud-radialGradient10598"
        gradientUnits="userSpaceOnUse"
        cx="58.745602"
        cy="111.291"
@@ -3587,14 +3587,14 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_1_-3"
-       id="linearGradient10596"
+       id="folder-cloud-linearGradient10596"
        gradientUnits="userSpaceOnUse"
        x1="61.318401"
        y1="35.442902"
        x2="61.318401"
        y2="134.158" />
     <linearGradient
-       id="XMLID_5_-0"
+       id="folder-cloud-XMLID_5_-0"
        gradientUnits="userSpaceOnUse"
        x1="-217.9888"
        y1="408.74509"
@@ -3604,18 +3604,18 @@
       <stop
          offset="0"
          style="stop-color:#303162"
-         id="stop212" />
+         id="folder-cloud-stop212" />
       <stop
          offset="0.6492"
          style="stop-color:#383A74"
-         id="stop213" />
+         id="folder-cloud-stop213" />
       <stop
          offset="1"
          style="stop-color:#3E4080"
-         id="stop214" />
+         id="folder-cloud-stop214" />
     </linearGradient>
     <linearGradient
-       id="XMLID_4_-4"
+       id="folder-cloud-XMLID_4_-4"
        gradientUnits="userSpaceOnUse"
        x1="-232.97169"
        y1="426.58789"
@@ -3625,22 +3625,22 @@
       <stop
          offset="0"
          style="stop-color:#F8FAED"
-         id="stop198" />
+         id="folder-cloud-stop198" />
       <stop
          offset="0.2005"
          style="stop-color:#E3E9F0"
-         id="stop199" />
+         id="folder-cloud-stop199" />
       <stop
          offset="0.6106"
          style="stop-color:#AFBEF7"
-         id="stop200" />
+         id="folder-cloud-stop200" />
       <stop
          offset="1"
          style="stop-color:#7790FF"
-         id="stop201" />
+         id="folder-cloud-stop201" />
     </linearGradient>
     <linearGradient
-       id="XMLID_3_-2"
+       id="folder-cloud-XMLID_3_-2"
        gradientUnits="userSpaceOnUse"
        x1="61.318401"
        y1="10.4624"
@@ -3649,14 +3649,14 @@
       <stop
          offset="14.9425%"
          style="stop-color:rgb(255,255,255)"
-         id="stop76" />
+         id="folder-cloud-stop76" />
       <stop
          offset="100%"
          style="stop-opacity:0;stop-color:rgb(255,255,255)"
-         id="stop78" />
+         id="folder-cloud-stop78" />
     </linearGradient>
     <radialGradient
-       id="XMLID_2_-4"
+       id="folder-cloud-XMLID_2_-4"
        cx="58.745602"
        cy="111.291"
        r="87.855499"
@@ -3666,34 +3666,34 @@
       <stop
          offset="0"
          style="stop-color:rgb(255,255,0)"
-         id="stop1486" />
+         id="folder-cloud-stop1486" />
       <stop
          offset="0.1643"
          style="stop-color:rgb(255,241,0)"
-         id="stop1488" />
+         id="folder-cloud-stop1488" />
       <stop
          offset="0.7192"
          style="stop-color:rgb(255,196,0)"
-         id="stop37" />
+         id="folder-cloud-stop37" />
       <stop
          offset="1"
          style="stop-color:rgb(255,179,0)"
-         id="stop39" />
+         id="folder-cloud-stop39" />
       <a:midPointStop
          offset="0"
          style="stop-color:#FFFF00"
-         id="midPointStop41" />
+         id="folder-cloud-midPointStop41" />
       <a:midPointStop
          offset="0.4463"
          style="stop-color:#FFFF00"
-         id="midPointStop43" />
+         id="folder-cloud-midPointStop43" />
       <a:midPointStop
          offset="1"
          style="stop-color:#FFB300"
-         id="midPointStop45" />
+         id="folder-cloud-midPointStop45" />
     </radialGradient>
     <linearGradient
-       id="XMLID_1_-3"
+       id="folder-cloud-XMLID_1_-3"
        gradientUnits="userSpaceOnUse"
        x1="61.318401"
        y1="35.442902"
@@ -3702,45 +3702,45 @@
       <stop
          offset="0"
          style="stop-color:rgb(255,167,0)"
-         id="stop14" />
+         id="folder-cloud-stop14" />
       <stop
          offset="0.691"
          style="stop-color:rgb(255,255,0)"
-         id="stop16" />
+         id="folder-cloud-stop16" />
       <stop
          offset="0.792"
          style="stop-color:rgb(255,252,0)"
-         id="stop18-5" />
+         id="folder-cloud-stop18-5" />
       <stop
          offset="0.8546"
          style="stop-color:rgb(255,244,0)"
-         id="stop20-5" />
+         id="folder-cloud-stop20-5" />
       <stop
          offset="0.9067"
          style="stop-color:rgb(255,229,0)"
-         id="stop22-5" />
+         id="folder-cloud-stop22-5" />
       <stop
          offset="0.953"
          style="stop-color:rgb(255,209,0)"
-         id="stop1478" />
+         id="folder-cloud-stop1478" />
       <stop
          offset="0.9952"
          style="stop-color:rgb(255,183,0)"
-         id="stop1480" />
+         id="folder-cloud-stop1480" />
       <stop
          offset="1"
          style="stop-color:rgb(255,179,0)"
-         id="stop28" />
+         id="folder-cloud-stop28" />
     </linearGradient>
     <inkscape:perspective
-       id="perspective8157"
+       id="folder-cloud-perspective8157"
        inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
        inkscape:vp_z="1 : 0.5 : 1"
        inkscape:vp_y="0 : 1000 : 0"
        inkscape:vp_x="0 : 0.5 : 1"
        sodipodi:type="inkscape:persp3d" />
     <inkscape:perspective
-       id="perspective6122"
+       id="folder-cloud-perspective6122"
        inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
        inkscape:vp_z="1 : 0.5 : 1"
        inkscape:vp_y="0 : 1000 : 0"
@@ -3749,7 +3749,7 @@
     <radialGradient
        inkscape:collect="always"
        xlink:href="#aigrd5-15"
-       id="radialGradient5951"
+       id="folder-cloud-radialGradient5951"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(1.49089,0,0,1.49089,5.9761583,-3.6521102)"
        cx="18.585899"
@@ -3759,7 +3759,7 @@
        r="20.5907" />
     <radialGradient
        gradientTransform="matrix(1.1927121,0,0,1.1927121,-2.4007012,-1.6363185)"
-       id="aigrd5-15"
+       id="folder-cloud-aigrd5-15"
        cx="18.585899"
        cy="12.9375"
        r="20.5907"
@@ -3769,20 +3769,20 @@
       <stop
          offset="0"
          style="stop-color:#00ffff;stop-opacity:1;"
-         id="stop50" />
+         id="folder-cloud-stop50" />
       <stop
-         id="stop3159"
+         id="folder-cloud-stop3159"
          style="stop-color:#ffff00;stop-opacity:1;"
          offset="0.5" />
       <stop
          offset="1"
          style="stop-color:#ff0000;stop-opacity:1;"
-         id="stop52" />
+         id="folder-cloud-stop52" />
     </radialGradient>
     <radialGradient
        inkscape:collect="always"
        xlink:href="#aigrd5-15"
-       id="radialGradient5890"
+       id="folder-cloud-radialGradient5890"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(1.49089,0,0,1.49089,5.9761583,-3.6521102)"
        cx="18.585899"
@@ -3791,7 +3791,7 @@
        fy="12.9375"
        r="20.5907" />
     <inkscape:perspective
-       id="perspective5907"
+       id="folder-cloud-perspective5907"
        inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
        inkscape:vp_z="1 : 0.5 : 1"
        inkscape:vp_y="0 : 1000 : 0"
@@ -3800,7 +3800,7 @@
     <radialGradient
        inkscape:collect="always"
        xlink:href="#XMLID_3_-93"
-       id="radialGradient5641"
+       id="folder-cloud-radialGradient5641"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(0.13707803,0,0,0.13602675,34.204859,12.344126)"
        cx="90.745598"
@@ -3811,7 +3811,7 @@
     <radialGradient
        inkscape:collect="always"
        xlink:href="#XMLID_4_-74"
-       id="radialGradient5638"
+       id="folder-cloud-radialGradient5638"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(0.13707803,0,0,0.13602675,34.204859,12.344126)"
        cx="36.6133"
@@ -3822,7 +3822,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_5_-5"
-       id="linearGradient5635"
+       id="folder-cloud-linearGradient5635"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(0.13707803,0,0,0.13602675,34.204859,12.344126)"
        x1="86.518997"
@@ -3832,7 +3832,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_6_-2"
-       id="linearGradient5632"
+       id="folder-cloud-linearGradient5632"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(0.13707803,0,0,0.13602675,34.204859,12.344126)"
        x1="34.505901"
@@ -3842,7 +3842,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_6_-2"
-       id="linearGradient5629"
+       id="folder-cloud-linearGradient5629"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(0.461716,0,0,0.458175,1.629516,1.778104)"
        x1="34.505901"
@@ -3852,7 +3852,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_5_-5"
-       id="linearGradient5627"
+       id="folder-cloud-linearGradient5627"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(0.461716,0,0,0.458175,1.629516,1.778104)"
        x1="86.518997"
@@ -3862,7 +3862,7 @@
     <radialGradient
        inkscape:collect="always"
        xlink:href="#XMLID_4_-74"
-       id="radialGradient5625"
+       id="folder-cloud-radialGradient5625"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(0.461716,0,0,0.458175,1.629516,1.778104)"
        cx="36.6133"
@@ -3873,7 +3873,7 @@
     <radialGradient
        inkscape:collect="always"
        xlink:href="#XMLID_3_-93"
-       id="radialGradient5623"
+       id="folder-cloud-radialGradient5623"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(0.461716,0,0,0.458175,1.629516,1.778104)"
        cx="90.745598"
@@ -3882,7 +3882,7 @@
        fy="135.49699"
        r="49.494999" />
     <inkscape:perspective
-       id="perspective90"
+       id="folder-cloud-perspective90"
        inkscape:persp3d-origin="30 : 20 : 1"
        inkscape:vp_z="60 : 30 : 1"
        inkscape:vp_y="0 : 1000 : 0"
@@ -3894,57 +3894,57 @@
        y1="28.735399"
        x1="16.387199"
        gradientUnits="userSpaceOnUse"
-       id="aigrd5-1">
+       id="folder-cloud-aigrd5-1">
       <stop
-         id="stop1408"
+         id="folder-cloud-stop1408"
          style="stop-color:#F6EDC8"
          offset="0" />
       <stop
-         id="stop1410"
+         id="folder-cloud-stop1410"
          style="stop-color:#F3EAC0"
          offset="1.444304e-002" />
       <stop
-         id="stop1412"
+         id="folder-cloud-stop1412"
          style="stop-color:#E8DEA3"
          offset="7.716820e-002" />
       <stop
-         id="stop1414"
+         id="folder-cloud-stop1414"
          style="stop-color:#E1D48F"
          offset="0.1471" />
       <stop
-         id="stop1416"
+         id="folder-cloud-stop1416"
          style="stop-color:#DACD81"
          offset="0.2271" />
       <stop
-         id="stop1418"
+         id="folder-cloud-stop1418"
          style="stop-color:#D7CA78"
          offset="0.3259" />
       <stop
-         id="stop1420"
+         id="folder-cloud-stop1420"
          style="stop-color:#D6C876"
          offset="0.5" />
       <stop
-         id="stop1422"
+         id="folder-cloud-stop1422"
          style="stop-color:#D3C575"
          offset="0.7061" />
       <stop
-         id="stop1424"
+         id="folder-cloud-stop1424"
          style="stop-color:#CABE70"
          offset="0.7987" />
       <stop
-         id="stop1426"
+         id="folder-cloud-stop1426"
          style="stop-color:#BAAF67"
          offset="0.8686" />
       <stop
-         id="stop1428"
+         id="folder-cloud-stop1428"
          style="stop-color:#A49B5C"
          offset="0.9271" />
       <stop
-         id="stop1430"
+         id="folder-cloud-stop1430"
          style="stop-color:#8A844E"
          offset="0.9779" />
       <stop
-         id="stop1432"
+         id="folder-cloud-stop1432"
          style="stop-color:#7D7746"
          offset="1" />
     </linearGradient>
@@ -3955,7 +3955,7 @@
        cy="118.243"
        cx="88.666496"
        gradientUnits="userSpaceOnUse"
-       id="radialGradient2955"
+       id="folder-cloud-radialGradient2955"
        xlink:href="#XMLID_1_-6"
        inkscape:collect="always" />
     <radialGradient
@@ -3965,7 +3965,7 @@
        cy="118.243"
        cx="34.226601"
        gradientUnits="userSpaceOnUse"
-       id="radialGradient2957"
+       id="folder-cloud-radialGradient2957"
        xlink:href="#XMLID_2_"
        inkscape:collect="always" />
     <radialGradient
@@ -3975,7 +3975,7 @@
        cy="135.49699"
        cx="90.745598"
        gradientUnits="userSpaceOnUse"
-       id="radialGradient2959"
+       id="folder-cloud-radialGradient2959"
        xlink:href="#XMLID_3_-93"
        inkscape:collect="always" />
     <radialGradient
@@ -3985,7 +3985,7 @@
        cy="135.49699"
        cx="36.6133"
        gradientUnits="userSpaceOnUse"
-       id="radialGradient2961"
+       id="folder-cloud-radialGradient2961"
        xlink:href="#XMLID_4_-74"
        inkscape:collect="always" />
     <linearGradient
@@ -3994,7 +3994,7 @@
        y1="13.7202"
        x1="86.518997"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient2963"
+       id="folder-cloud-linearGradient2963"
        xlink:href="#XMLID_5_-5"
        inkscape:collect="always" />
     <linearGradient
@@ -4003,7 +4003,7 @@
        y1="-5.8379002"
        x1="34.505901"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient2965"
+       id="folder-cloud-linearGradient2965"
        xlink:href="#XMLID_6_-2"
        inkscape:collect="always" />
     <radialGradient
@@ -4013,7 +4013,7 @@
        cy="118.243"
        cx="88.666496"
        gradientUnits="userSpaceOnUse"
-       id="radialGradient3776"
+       id="folder-cloud-radialGradient3776"
        xlink:href="#XMLID_1_-6"
        inkscape:collect="always" />
     <radialGradient
@@ -4023,7 +4023,7 @@
        cy="118.243"
        cx="34.226601"
        gradientUnits="userSpaceOnUse"
-       id="radialGradient3778"
+       id="folder-cloud-radialGradient3778"
        xlink:href="#XMLID_2_"
        inkscape:collect="always" />
     <radialGradient
@@ -4033,7 +4033,7 @@
        cy="135.49699"
        cx="90.745598"
        gradientUnits="userSpaceOnUse"
-       id="radialGradient3780"
+       id="folder-cloud-radialGradient3780"
        xlink:href="#XMLID_3_-93"
        inkscape:collect="always" />
     <radialGradient
@@ -4043,11 +4043,11 @@
        cy="135.49699"
        cx="36.6133"
        gradientUnits="userSpaceOnUse"
-       id="radialGradient3782"
+       id="folder-cloud-radialGradient3782"
        xlink:href="#XMLID_4_-74"
        inkscape:collect="always" />
     <radialGradient
-       id="XMLID_1_-6"
+       id="folder-cloud-XMLID_1_-6"
        cx="88.666496"
        cy="118.243"
        r="56.1092"
@@ -4057,26 +4057,26 @@
       <stop
          offset="0"
          style="stop-color:rgb(242,0,0)"
-         id="stop630" />
+         id="folder-cloud-stop630" />
       <stop
          offset="1"
          style="stop-color:rgb(141,0,0)"
-         id="stop631" />
+         id="folder-cloud-stop631" />
       <midPointStop
          offset="0"
          style="stop-color:#F20000"
-         id="midPointStop632" />
+         id="folder-cloud-midPointStop632" />
       <midPointStop
          offset="0.5"
          style="stop-color:#F20000"
-         id="midPointStop633" />
+         id="folder-cloud-midPointStop633" />
       <midPointStop
          offset="1"
          style="stop-color:#8D0000"
-         id="midPointStop634" />
+         id="folder-cloud-midPointStop634" />
     </radialGradient>
     <radialGradient
-       id="XMLID_2_"
+       id="folder-cloud-XMLID_2_"
        cx="34.226601"
        cy="118.243"
        r="56.108299"
@@ -4086,26 +4086,26 @@
       <stop
          offset="0"
          style="stop-color:rgb(242,0,0)"
-         id="stop637" />
+         id="folder-cloud-stop637" />
       <stop
          offset="1"
          style="stop-color:rgb(141,0,0)"
-         id="stop638" />
+         id="folder-cloud-stop638" />
       <midPointStop
          offset="0"
          style="stop-color:#F20000"
-         id="midPointStop639" />
+         id="folder-cloud-midPointStop639" />
       <midPointStop
          offset="0.5"
          style="stop-color:#F20000"
-         id="midPointStop640" />
+         id="folder-cloud-midPointStop640" />
       <midPointStop
          offset="1"
          style="stop-color:#8D0000"
-         id="midPointStop641" />
+         id="folder-cloud-midPointStop641" />
     </radialGradient>
     <radialGradient
-       id="XMLID_3_-93"
+       id="folder-cloud-XMLID_3_-93"
        cx="90.745598"
        cy="135.49699"
        r="49.494999"
@@ -4115,26 +4115,26 @@
       <stop
          offset="0"
          style="stop-color:rgb(255,255,255)"
-         id="stop644" />
+         id="folder-cloud-stop644" />
       <stop
          offset="1"
          style="stop-color:rgb(224,0,0)"
-         id="stop645" />
+         id="folder-cloud-stop645" />
       <midPointStop
          offset="0"
          style="stop-color:#FFFFFF"
-         id="midPointStop646" />
+         id="folder-cloud-midPointStop646" />
       <midPointStop
          offset="0.5"
          style="stop-color:#FFFFFF"
-         id="midPointStop647" />
+         id="folder-cloud-midPointStop647" />
       <midPointStop
          offset="1"
          style="stop-color:#E00000"
-         id="midPointStop648" />
+         id="folder-cloud-midPointStop648" />
     </radialGradient>
     <radialGradient
-       id="XMLID_4_-74"
+       id="folder-cloud-XMLID_4_-74"
        cx="36.6133"
        cy="135.49699"
        r="49.497002"
@@ -4144,26 +4144,26 @@
       <stop
          offset="0"
          style="stop-color:rgb(255,255,255)"
-         id="stop651" />
+         id="folder-cloud-stop651" />
       <stop
          offset="1"
          style="stop-color:rgb(224,0,0)"
-         id="stop652" />
+         id="folder-cloud-stop652" />
       <midPointStop
          offset="0"
          style="stop-color:#FFFFFF"
-         id="midPointStop653" />
+         id="folder-cloud-midPointStop653" />
       <midPointStop
          offset="0.5"
          style="stop-color:#FFFFFF"
-         id="midPointStop654" />
+         id="folder-cloud-midPointStop654" />
       <midPointStop
          offset="1"
          style="stop-color:#E00000"
-         id="midPointStop655" />
+         id="folder-cloud-midPointStop655" />
     </radialGradient>
     <linearGradient
-       id="XMLID_5_-5"
+       id="folder-cloud-XMLID_5_-5"
        gradientUnits="userSpaceOnUse"
        x1="86.518997"
        y1="13.7202"
@@ -4172,14 +4172,14 @@
       <stop
          offset="9.1954%"
          style="stop-color:rgb(255,255,255)"
-         id="stop658" />
+         id="folder-cloud-stop658" />
       <stop
          offset="100%"
          style="stop-opacity:0;stop-color:rgb(255,255,255)"
-         id="stop659" />
+         id="folder-cloud-stop659" />
     </linearGradient>
     <linearGradient
-       id="XMLID_6_-2"
+       id="folder-cloud-XMLID_6_-2"
        gradientUnits="userSpaceOnUse"
        x1="34.505901"
        y1="-5.8379002"
@@ -4188,11 +4188,11 @@
       <stop
          offset="0%"
          style="stop-color:rgb(255,255,255)"
-         id="stop662" />
+         id="folder-cloud-stop662" />
       <stop
          offset="100%"
          style="stop-opacity:0;stop-color:rgb(255,255,255)"
-         id="stop663" />
+         id="folder-cloud-stop663" />
     </linearGradient>
     <radialGradient
        gradientTransform="matrix(0.461716,0,0,0.458175,1.629516,1.778104)"
@@ -4202,7 +4202,7 @@
        cy="135.49699"
        cx="36.6133"
        gradientUnits="userSpaceOnUse"
-       id="radialGradient3825"
+       id="folder-cloud-radialGradient3825"
        xlink:href="#XMLID_4_-74"
        inkscape:collect="always" />
     <radialGradient
@@ -4213,13 +4213,13 @@
        cy="135.49699"
        cx="90.745598"
        gradientUnits="userSpaceOnUse"
-       id="radialGradient3828"
+       id="folder-cloud-radialGradient3828"
        xlink:href="#XMLID_3_-93"
        inkscape:collect="always" />
     <linearGradient
        inkscape:collect="always"
        xlink:href="#aigrd4"
-       id="linearGradient5467"
+       id="folder-cloud-linearGradient5467"
        gradientUnits="userSpaceOnUse"
        x1="11.1548"
        y1="6.5537"
@@ -4228,7 +4228,7 @@
     <radialGradient
        inkscape:collect="always"
        xlink:href="#aigrd3"
-       id="radialGradient5465"
+       id="folder-cloud-radialGradient5465"
        gradientUnits="userSpaceOnUse"
        cx="8.9589996"
        cy="17.871099"
@@ -4238,7 +4238,7 @@
     <radialGradient
        inkscape:collect="always"
        xlink:href="#aigrd2"
-       id="radialGradient5463"
+       id="folder-cloud-radialGradient5463"
        gradientUnits="userSpaceOnUse"
        cx="8.9589996"
        cy="29.7285"
@@ -4248,45 +4248,45 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#aigrd1"
-       id="linearGradient5461"
+       id="folder-cloud-linearGradient5461"
        gradientUnits="userSpaceOnUse"
        x1="13.2734"
        y1="6.7627001"
        x2="32.588699"
        y2="40.316399" />
     <inkscape:perspective
-       id="perspective5350"
+       id="folder-cloud-perspective5350"
        inkscape:persp3d-origin="32.5 : 20 : 1"
        inkscape:vp_z="65 : 30 : 1"
        inkscape:vp_y="0 : 1000 : 0"
        inkscape:vp_x="0 : 30 : 1"
        sodipodi:type="inkscape:persp3d" />
     <inkscape:perspective
-       id="perspective5068"
+       id="folder-cloud-perspective5068"
        inkscape:persp3d-origin="24 : 16 : 1"
        inkscape:vp_z="48 : 24 : 1"
        inkscape:vp_y="0 : 1000 : 0"
        inkscape:vp_x="0 : 24 : 1"
        sodipodi:type="inkscape:persp3d" />
     <linearGradient
-       id="linearGradient8542">
+       id="folder-cloud-linearGradient8542">
       <stop
-         id="stop8544"
+         id="folder-cloud-stop8544"
          offset="0"
          style="stop-color:#5b676b;stop-opacity:1" />
       <stop
-         id="stop8546"
+         id="folder-cloud-stop8546"
          offset="1"
          style="stop-color:#141718;stop-opacity:1" />
     </linearGradient>
     <linearGradient
-       id="linearGradient8524">
+       id="folder-cloud-linearGradient8524">
       <stop
-         id="stop8526"
+         id="folder-cloud-stop8526"
          offset="0"
          style="stop-color:white;stop-opacity:1" />
       <stop
-         id="stop8528"
+         id="folder-cloud-stop8528"
          offset="1"
          style="stop-color:white;stop-opacity:0" />
     </linearGradient>
@@ -4294,19 +4294,19 @@
        gradientTransform="matrix(0.755165,0.395143,-0.395143,0.755165,-25.91245,6.532586)"
        gradientUnits="userSpaceOnUse"
        xlink:href="#linearGradient8524"
-       id="linearGradient2452"
+       id="folder-cloud-linearGradient2452"
        y2="42.282146"
        x2="7.7521091"
        y1="37.752247"
        x1="13.236155" />
     <linearGradient
-       id="linearGradient6963">
+       id="folder-cloud-linearGradient6963">
       <stop
-         id="stop6965"
+         id="folder-cloud-stop6965"
          offset="0"
          style="stop-color:#696969;stop-opacity:1" />
       <stop
-         id="stop6967"
+         id="folder-cloud-stop6967"
          offset="1"
          style="stop-color:black;stop-opacity:1" />
     </linearGradient>
@@ -4314,28 +4314,28 @@
        gradientTransform="matrix(1.572694,0,0,1.532639,-55.36682,-21.35823)"
        gradientUnits="userSpaceOnUse"
        xlink:href="#linearGradient6963"
-       id="radialGradient6969"
+       id="folder-cloud-radialGradient6969"
        fy="35.356506"
        fx="15.415101"
        r="7.5791559"
        cy="35.356506"
        cx="15.415101" />
     <linearGradient
-       id="linearGradient6939">
+       id="folder-cloud-linearGradient6939">
       <stop
-         id="stop6941"
+         id="folder-cloud-stop6941"
          offset="0"
          style="stop-color:#bdbdbd;stop-opacity:1" />
       <stop
-         id="stop6947"
+         id="folder-cloud-stop6947"
          offset="0.33333334"
          style="stop-color:#e2e2e2;stop-opacity:1" />
       <stop
-         id="stop6949"
+         id="folder-cloud-stop6949"
          offset="0.66666669"
          style="stop-color:#a3a3a3;stop-opacity:1" />
       <stop
-         id="stop6943"
+         id="folder-cloud-stop6943"
          offset="1"
          style="stop-color:#ddd;stop-opacity:1" />
     </linearGradient>
@@ -4343,27 +4343,27 @@
        gradientTransform="translate(-46.40695,-1.802856)"
        gradientUnits="userSpaceOnUse"
        xlink:href="#linearGradient6939"
-       id="linearGradient6945"
+       id="folder-cloud-linearGradient6945"
        y2="33.438831"
        x2="23.109331"
        y1="30.001331"
        x1="19.394735" />
     <linearGradient
-       id="linearGradient6951">
+       id="folder-cloud-linearGradient6951">
       <stop
-         id="stop6953"
+         id="folder-cloud-stop6953"
          offset="0"
          style="stop-color:#6e3d09;stop-opacity:1" />
       <stop
-         id="stop6959"
+         id="folder-cloud-stop6959"
          offset="0.24242425"
          style="stop-color:#ea8113;stop-opacity:1" />
       <stop
-         id="stop6961"
+         id="folder-cloud-stop6961"
          offset="0.62121212"
          style="stop-color:#5c3307;stop-opacity:1" />
       <stop
-         id="stop6955"
+         id="folder-cloud-stop6955"
          offset="1"
          style="stop-color:#e07c12;stop-opacity:1" />
     </linearGradient>
@@ -4371,37 +4371,37 @@
        gradientTransform="translate(-49.30496,1.877723)"
        gradientUnits="userSpaceOnUse"
        xlink:href="#linearGradient6951"
-       id="linearGradient6957"
+       id="folder-cloud-linearGradient6957"
        y2="11.182488"
        x2="27.753893"
        y1="19.239889"
        x1="37.017639" />
     <linearGradient
-       id="linearGradient6500">
+       id="folder-cloud-linearGradient6500">
       <stop
-         id="stop6502"
+         id="folder-cloud-stop6502"
          offset="0"
          style="stop-color:#857c63;stop-opacity:1" />
       <stop
-         id="stop6504"
+         id="folder-cloud-stop6504"
          offset="1"
          style="stop-color:#221f19;stop-opacity:1" />
     </linearGradient>
     <linearGradient
-       id="linearGradient6468">
+       id="folder-cloud-linearGradient6468">
       <stop
-         id="stop6470"
+         id="folder-cloud-stop6470"
          offset="0"
          style="stop-color:white;stop-opacity:1" />
       <stop
-         id="stop6472"
+         id="folder-cloud-stop6472"
          offset="1"
          style="stop-color:#b9b9b0;stop-opacity:1" />
     </linearGradient>
     <linearGradient
        gradientUnits="userSpaceOnUse"
        xlink:href="#linearGradient8524"
-       id="linearGradient6458"
+       id="folder-cloud-linearGradient6458"
        y2="31.57"
        x2="5.9846287"
        y1="23.362427"
@@ -4410,7 +4410,7 @@
        gradientTransform="matrix(1.318488,0,0,1.318488,-22.1264,-6.241691)"
        gradientUnits="userSpaceOnUse"
        xlink:href="#linearGradient6468"
-       id="radialGradient6474"
+       id="folder-cloud-radialGradient6474"
        fy="19.597878"
        fx="69.473244"
        r="3.5153139"
@@ -4420,7 +4420,7 @@
        gradientTransform="matrix(1,0,0,0.284247,0,24.29088)"
        gradientUnits="userSpaceOnUse"
        xlink:href="#linearGradient8465"
-       id="radialGradient6498"
+       id="folder-cloud-radialGradient6498"
        fy="33.9375"
        fx="23"
        r="18.25"
@@ -4429,7 +4429,7 @@
     <linearGradient
        gradientUnits="userSpaceOnUse"
        xlink:href="#linearGradient8524"
-       id="linearGradient8530"
+       id="folder-cloud-linearGradient8530"
        y2="46.98568"
        x2="39.524544"
        y1="19.110678"
@@ -4438,7 +4438,7 @@
        gradientTransform="matrix(0.916159,0.09318684,-0.108765,1.069309,3.253668,-3.029272)"
        gradientUnits="userSpaceOnUse"
        xlink:href="#linearGradient8542"
-       id="radialGradient8548"
+       id="folder-cloud-radialGradient8548"
        fy="25.271027"
        fx="6.0242186"
        r="4.8310289"
@@ -4447,7 +4447,7 @@
     <linearGradient
        gradientUnits="userSpaceOnUse"
        xlink:href="#linearGradient8465"
-       id="linearGradient4330"
+       id="folder-cloud-linearGradient4330"
        y2="30.985245"
        x2="24.328892"
        y1="30.543303"
@@ -4456,7 +4456,7 @@
        gradientTransform="translate(-3.836549,0.345971)"
        gradientUnits="userSpaceOnUse"
        xlink:href="#linearGradient8465"
-       id="linearGradient4351"
+       id="folder-cloud-linearGradient4351"
        y2="30.293064"
        x2="21.213203"
        y1="28.083355"
@@ -4465,7 +4465,7 @@
        gradientTransform="matrix(1.77275,0,0,1.29668,-16.3404,-6.615959)"
        gradientUnits="userSpaceOnUse"
        xlink:href="#linearGradient6500"
-       id="radialGradient4354"
+       id="folder-cloud-radialGradient4354"
        fy="22.300018"
        fx="18.557627"
        r="19.2292"
@@ -4475,14 +4475,14 @@
        gradientTransform="matrix(1.318488,0,0,1.318488,-22.1264,-6.241691)"
        gradientUnits="userSpaceOnUse"
        xlink:href="#linearGradient6468"
-       id="radialGradient4363"
+       id="folder-cloud-radialGradient4363"
        fy="19.597878"
        fx="69.473244"
        r="3.5153139"
        cy="19.597878"
        cx="69.473244" />
     <inkscape:perspective
-       id="perspective4906"
+       id="folder-cloud-perspective4906"
        inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
        inkscape:vp_z="1 : 0.5 : 1"
        inkscape:vp_y="0 : 1000 : 0"
@@ -4491,7 +4491,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#aigrd5"
-       id="linearGradient3963"
+       id="folder-cloud-linearGradient3963"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(1.25,0,0,1.25,3.4999998,-17.625)"
        x1="23.252001"
@@ -4501,7 +4501,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#aigrd5"
-       id="linearGradient3373"
+       id="folder-cloud-linearGradient3373"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(1.25,0,0,1.25,-9.3421592,-18.152026)"
        x1="23.252001"
@@ -4509,7 +4509,7 @@
        x2="39.501301"
        y2="44.9753" />
     <linearGradient
-       id="aigrd5"
+       id="folder-cloud-aigrd5"
        gradientUnits="userSpaceOnUse"
        x1="23.252001"
        y1="16.747601"
@@ -4518,21 +4518,21 @@
       <stop
          offset="0"
          style="stop-color:#D2D2D2"
-         id="stop47-5" />
+         id="folder-cloud-stop47-5" />
       <stop
          offset="1"
          style="stop-color:#EDEDED"
-         id="stop49-4" />
+         id="folder-cloud-stop49-4" />
     </linearGradient>
     <inkscape:perspective
-       id="perspective3281"
+       id="folder-cloud-perspective3281"
        inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
        inkscape:vp_z="1 : 0.5 : 1"
        inkscape:vp_y="0 : 1000 : 0"
        inkscape:vp_x="0 : 0.5 : 1"
        sodipodi:type="inkscape:persp3d" />
     <inkscape:perspective
-       id="perspective35"
+       id="folder-cloud-perspective35"
        inkscape:persp3d-origin="32 : 21.333333 : 1"
        inkscape:vp_z="64 : 32 : 1"
        inkscape:vp_y="0 : 1000 : 0"
@@ -4544,7 +4544,7 @@
        inkscape:vp_y="0 : 1000 : 0"
        inkscape:vp_z="64 : 32 : 1"
        inkscape:persp3d-origin="32 : 21.333333 : 1"
-       id="perspective33-7" />
+       id="folder-cloud-perspective33-7" />
   </defs>
   <sodipodi:namedview
      pagecolor="#ffffff"
@@ -4557,7 +4557,7 @@
      inkscape:pageshadow="2"
      inkscape:window-width="936"
      inkscape:window-height="829"
-     id="namedview40"
+     id="folder-cloud-namedview40"
      showgrid="false"
      inkscape:zoom="26.100586"
      inkscape:cx="10.350519"
@@ -4567,67 +4567,67 @@
      inkscape:window-maximized="0"
      inkscape:current-layer="svg2" />
   <path
-     id="path6"
+     id="folder-cloud-path6"
      d="m 42,61 h 6 l 4,-4 h 4 l 6,-6 -14,-4 -6,14 z"
      style="fill:#010101;fill-opacity:0.39599998" />
   <path
-     id="path8"
+     id="folder-cloud-path8"
      d="M 3,15 13,41 42,59 60,12 48,10 44,12 26,8 24,13 16,11 15.91,19.2 3,15 z"
      style="fill:none;stroke:#000000;stroke-width:4" />
   <path
-     id="path15"
+     id="folder-cloud-path15"
      d="M 26,8 14,41 42,58 60,12 48,10 44,12 26,8 z"
      style="fill:#ffdb00;fill-opacity:1" />
   <path
-     id="path22"
+     id="folder-cloud-path22"
      d="M 16,11 V 41 L 42,57 49,22 16,11 z"
-     style="fill:url(#linearGradient2872)" />
+     style="fill:url(#folder-cloud-linearGradient2872)" />
   <path
-     id="path29"
+     id="folder-cloud-path29"
      d="M 16,11 49,22 42,57 52,20.37 16,11 z"
-     style="fill:url(#linearGradient2869)" />
+     style="fill:url(#folder-cloud-linearGradient2869)" />
   <path
-     id="path36"
+     id="folder-cloud-path36"
      d="M 3,15 13,41 42,59 38,30 3,15 z"
-     style="fill:url(#linearGradient3676);fill-opacity:1" />
+     style="fill:url(#folder-cloud-linearGradient3676);fill-opacity:1" />
   <path
-     id="path38"
+     id="folder-cloud-path38"
      d="M 3,15 38,30 42,59 40.5,28 3,15 z"
      style="fill:#a03d03" />
   <path
      style="fill:#000000;fill-opacity:0.39607843;stroke:none;stroke-width:0.60000002;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
      d="m 22.534293,61.2382 c -1.013381,-0.214591 -1.928714,-0.654993 -2.740174,-1.319253 l -0.356539,-0.291651 -0.683597,0.342128 c -1.457744,0.730101 -2.780913,1.001999 -4.540766,0.933719 -1.899569,-0.07315 -3.672924,-0.657918 -4.930754,-1.624315 L 8.8156189,58.920118 8.1215955,59.149342 C 6.3590237,59.731668 4.4814482,59.422703 2.9719224,58.301459 2.3100943,57.809848 1.7957844,57.173631 1.4146973,56.375497 0.68353549,54.844089 0.7003524,53.244891 1.4638781,51.697389 c 0.6159222,-1.248292 1.7366855,-2.208104 3.1408878,-2.68996 0.6384807,-0.21947 0.8489442,-0.248732 1.7825835,-0.251903 l 1.0586296,0 0.1404505,-0.434305 c 0.7265027,-2.246389 2.4979615,-3.872898 4.9365545,-4.533012 0.982336,-0.266046 2.552055,-0.185331 3.911228,0.2024 0.159705,0.04633 0.236449,-0.04633 0.579559,-0.690841 2.201669,-4.138701 6.974252,-5.577198 10.88813,-3.281794 0.816247,0.47893 2.008859,1.65065 2.612683,2.567301 0.649408,0.98566 1.002957,1.880361 1.329785,3.364949 0.03865,0.175575 0.119076,0.245074 0.33274,0.287748 1.963816,0.392362 3.611332,1.82891 4.350789,3.793403 0.693781,1.843296 0.608911,3.977999 -0.22425,5.6406 -0.801489,1.599443 -1.911675,2.585102 -3.541381,3.144748 -0.365511,0.126805 -0.709278,0.160945 -1.473525,0.156067 -0.867965,0 -1.079732,-0.03658 -1.638493,-0.247025 -0.571283,-0.214591 -0.650175,-0.224346 -0.718931,-0.102417 -0.145826,0.260679 -0.768456,0.936644 -1.20909,1.312668 -0.542838,0.463324 -1.394505,0.91543 -2.197565,1.166602 -0.771366,0.241415 -2.189633,0.306037 -2.990381,0.136557 z"
-     id="path7465"
+     id="folder-cloud-path7465"
      inkscape:connector-curvature="0"
      sodipodi:nodetypes="cscssscsssssccsscssscssssssssscc" />
   <path
      sodipodi:nodetypes="cscssscsssssccsscssscssssssssscc"
      inkscape:connector-curvature="0"
-     id="path12728"
+     id="folder-cloud-path12728"
      d="m 21.163774,58.49264 c -0.992447,-0.209713 -1.888869,-0.64158 -2.683567,-1.291941 l -0.349171,-0.285796 -0.669475,0.335055 c -1.427627,0.714982 -2.72346,0.981271 -4.446955,0.914456 C 11.15428,58.091252 9.4175611,57.520149 8.185718,56.573505 L 7.7285189,56.222354 7.0488339,56.446701 C 5.3226758,57.017076 3.4838901,56.714454 2.0055504,55.616376 1.3573954,55.135007 0.85371052,54.511959 0.48049684,53.730406 -0.23555894,52.230455 -0.21908923,50.664176 0.52866227,49.148864 1.1318597,47.926421 2.2294686,46.986362 3.6046608,46.514503 4.2299506,46.299911 4.4360663,46.270649 5.350417,46.267722 l 1.036759,0 0.1375485,-0.425281 c 0.7114939,-2.199814 2.4463543,-3.792916 4.8345675,-4.439373 0.962043,-0.260439 2.499332,-0.180453 3.830424,0.19996 0.156406,0.04389 0.231565,-0.04389 0.567586,-0.676696 2.156183,-4.053108 6.830172,-5.461856 10.663193,-3.213761 0.799382,0.468932 1.967353,1.616512 2.558704,2.514142 0.635991,0.965419 0.982238,1.84159 1.302313,3.29545 0.03784,0.173137 0.116613,0.238977 0.325866,0.281897 1.923242,0.384314 3.53672,1.791112 4.260903,3.714881 0.679448,1.805254 0.596332,3.89582 -0.219614,5.524037 -0.78493,1.566278 -1.872182,2.531942 -3.468219,3.079884 -0.357959,0.121927 -0.694623,0.158506 -1.443082,0.153628 -0.850036,0 -1.057424,-0.03658 -1.604643,-0.241417 -0.559481,-0.209713 -0.636742,-0.221906 -0.704079,-0.09998 -0.142802,0.255316 -0.752577,0.917381 -1.18411,1.285602 -0.531622,0.453812 -1.365696,0.896654 -2.152162,1.142458 -0.755431,0.236539 -2.144398,0.299698 -2.928609,0.134121 z"
      style="fill:#fdffff;fill-opacity:1;stroke:#000000;stroke-width:1.46312773;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
   <path
      style="fill:#cbcbcb;fill-opacity:0.87029263;fill-rule:evenodd;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
      d="m 13.36081,42.070542 c 1.130546,5.042188 3.371286,7.259888 5.494947,8.925487 -1.928754,-2.989527 -4.253304,-6.053266 -3.03426,-8.452581 z"
-     id="path12817"
+     id="folder-cloud-path12817"
      inkscape:connector-curvature="0"
      sodipodi:nodetypes="cccc" />
   <path
      sodipodi:nodetypes="cccc"
      inkscape:connector-curvature="0"
-     id="path12819"
+     id="folder-cloud-path12819"
      d="m 28.692895,55.287121 c -0.606427,-2.704639 -1.808365,-3.894218 -2.947501,-4.787649 1.034588,1.603588 2.281481,3.246984 1.627583,4.533981 z"
      style="fill:#cbcbcb;fill-opacity:0.87029263;fill-rule:evenodd;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
   <path
      style="fill:#cbcbcb;fill-opacity:0.87029263;fill-rule:evenodd;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
      d="m 29.773614,44.108657 c -2.170293,1.365063 -2.669441,2.587848 -2.929198,3.66356 0.958059,-1.258591 1.849024,-2.672623 3.340695,-2.694968 z"
-     id="path12821"
+     id="folder-cloud-path12821"
      inkscape:connector-curvature="0"
      sodipodi:nodetypes="cccc" />
   <path
      sodipodi:nodetypes="cccc"
      inkscape:connector-curvature="0"
-     id="path12823"
+     id="folder-cloud-path12823"
      d="M 8.6553527,55.988345 C 11.978978,52.980314 9.0659454,52.547078 8.4438358,52.271261 9.1967079,52.759382 10.45881,53.407279 8.0904514,55.372892 Z"
      style="fill:#cbcbcb;fill-opacity:0.87029263;fill-rule:evenodd;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
 </svg>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<svg version="1.1" width="64" height="64" color-interpolation="linearRGB"
+<svg viewBox="0 0 64 64" version="1.1" width="64" height="64" color-interpolation="linearRGB"
      xmlns:svg="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg">
  <g>
   <path style="fill:#000000; fill-opacity:0.3764"
@@ -19,11 +19,11 @@
         d="M54.09 17.25L44.27 7.43L30.76 20.94L17.25 7.43L7.43 17.25L20.94 30.76L7.43 44.27L17.25 54.09L30.76 40.59L44.27 54.09L54.09 44.27L40.59 30.76L54.09 17.25z"
         transform="matrix(0.5357,0,0,0.5543,31.3515,30.2574)"
   />
-  <linearGradient id="gradient0" gradientUnits="userSpaceOnUse" x1="162.14" y1="12.34" x2="162.14" y2="54.09">
+  <linearGradient id="delete-comment-gradient0" gradientUnits="userSpaceOnUse" x1="162.14" y1="12.34" x2="162.14" y2="54.09">
    <stop offset="0" stop-color="#ffabab"/>
    <stop offset="1" stop-color="#d90000"/>
   </linearGradient>
-  <path style="fill:url(#gradient0)"
+  <path style="fill:url(#delete-comment-gradient0)"
         d="M54.09 17.25L44.27 7.43L30.76 20.94L17.25 7.43L7.43 17.25L20.94 30.76L7.43 44.27L17.25 54.09L30.76 40.59L44.27 54.09L54.09 44.27L40.59 30.76L54.09 17.25z"
         transform="matrix(0.5357,0,0,0.5543,31.3515,30.2574)"
   />

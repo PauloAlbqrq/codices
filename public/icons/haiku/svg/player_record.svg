@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <!-- Created with Inkscape (http://www.inkscape.org/) -->
-<svg
+<svg viewBox="0 0 64 64"
    xmlns:dc="http://purl.org/dc/elements/1.1/"
    xmlns:cc="http://web.resource.org/cc/"
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
@@ -11,7 +11,7 @@
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    width="48"
    height="48"
-   id="svg7854"
+   id="player-record-svg7854"
    sodipodi:version="0.32"
    inkscape:version="0.45"
    version="1.0"
@@ -22,57 +22,57 @@
    inkscape:export-xdpi="90"
    inkscape:export-ydpi="90">
   <defs
-     id="defs7856">
+     id="player-record-defs7856">
     <linearGradient
-       id="linearGradient7577">
+       id="player-record-linearGradient7577">
       <stop
          style="stop-color:#000000;stop-opacity:0.3137255;"
          offset="0"
-         id="stop7579" />
+         id="player-record-stop7579" />
       <stop
          style="stop-color:#ffffff;stop-opacity:1"
          offset="1"
-         id="stop7581" />
+         id="player-record-stop7581" />
     </linearGradient>
     <linearGradient
-       id="linearGradient5167">
+       id="player-record-linearGradient5167">
       <stop
-         id="stop5169"
+         id="player-record-stop5169"
          offset="0"
          style="stop-color:#ef2929;stop-opacity:1;" />
       <stop
-         id="stop5171"
+         id="player-record-stop5171"
          offset="1"
          style="stop-color:#c60e0e;stop-opacity:1;" />
     </linearGradient>
     <linearGradient
-       id="linearGradient5184"
+       id="player-record-linearGradient5184"
        inkscape:collect="always">
       <stop
-         id="stop5186"
+         id="player-record-stop5186"
          offset="0"
          style="stop-color:white;stop-opacity:1;" />
       <stop
-         id="stop5188"
+         id="player-record-stop5188"
          offset="1"
          style="stop-color:white;stop-opacity:0;" />
     </linearGradient>
     <linearGradient
-       id="linearGradient5172"
+       id="player-record-linearGradient5172"
        inkscape:collect="always">
       <stop
-         id="stop5174"
+         id="player-record-stop5174"
          offset="0"
          style="stop-color:white;stop-opacity:1;" />
       <stop
-         id="stop5176"
+         id="player-record-stop5176"
          offset="1"
          style="stop-color:white;stop-opacity:0;" />
     </linearGradient>
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient7577"
-       id="linearGradient8317"
+       id="player-record-linearGradient8317"
        gradientUnits="userSpaceOnUse"
        x1="15.011773"
        y1="10.883683"
@@ -81,7 +81,7 @@
     <radialGradient
        inkscape:collect="always"
        xlink:href="#linearGradient5167"
-       id="radialGradient8319"
+       id="player-record-radialGradient8319"
        gradientUnits="userSpaceOnUse"
        cx="15.865708"
        cy="20.410854"
@@ -91,7 +91,7 @@
     <radialGradient
        inkscape:collect="always"
        xlink:href="#linearGradient5184"
-       id="radialGradient8321"
+       id="player-record-radialGradient8321"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(-4.2002315,0.5953403,0.2958442,2.0989386,-274.68882,-18.732928)"
        cx="14.05685"
@@ -102,7 +102,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient5172"
-       id="linearGradient8323"
+       id="player-record-linearGradient8323"
        gradientUnits="userSpaceOnUse"
        x1="8.9317284"
        y1="2.0178134"
@@ -110,7 +110,7 @@
        y2="26.431587" />
   </defs>
   <sodipodi:namedview
-     id="base"
+     id="player-record-base"
      pagecolor="#ffffff"
      bordercolor="#afafaf"
      borderopacity="1"
@@ -143,62 +143,62 @@
     <sodipodi:guide
        orientation="horizontal"
        position="13.125"
-       id="guide7377" />
+       id="player-record-guide7377" />
     <sodipodi:guide
        orientation="horizontal"
        position="5.4800776"
-       id="guide7379" />
+       id="player-record-guide7379" />
     <sodipodi:guide
        orientation="horizontal"
        position="35"
-       id="guide7492" />
+       id="player-record-guide7492" />
     <sodipodi:guide
        orientation="horizontal"
        position="48"
-       id="guide7046" />
+       id="player-record-guide7046" />
     <sodipodi:guide
        orientation="horizontal"
        position="-17.5"
-       id="guide7233" />
+       id="player-record-guide7233" />
     <sodipodi:guide
        orientation="horizontal"
        position="-29"
-       id="guide7235" />
+       id="player-record-guide7235" />
     <sodipodi:guide
        orientation="horizontal"
        position="22.097087"
-       id="guide7556" />
+       id="player-record-guide7556" />
     <sodipodi:guide
        orientation="vertical"
        position="-76.125"
-       id="guide7644" />
+       id="player-record-guide7644" />
     <sodipodi:guide
        orientation="vertical"
        position="-26.125"
-       id="guide7646" />
+       id="player-record-guide7646" />
     <sodipodi:guide
        orientation="vertical"
        position="24"
-       id="guide7648" />
+       id="player-record-guide7648" />
     <sodipodi:guide
        orientation="vertical"
        position="-125.28125"
-       id="guide7665" />
+       id="player-record-guide7665" />
     <sodipodi:guide
        orientation="vertical"
        position="-175.125"
-       id="guide7667" />
+       id="player-record-guide7667" />
     <sodipodi:guide
        orientation="vertical"
        position="-225.83223"
-       id="guide7685" />
+       id="player-record-guide7685" />
     <sodipodi:guide
        orientation="vertical"
        position="-326.06462"
-       id="guide7695" />
+       id="player-record-guide7695" />
   </sodipodi:namedview>
   <metadata
-     id="metadata7859">
+     id="player-record-metadata7859">
     <rdf:RDF>
       <cc:Work
          rdf:about="">
@@ -246,14 +246,14 @@
   <g
      inkscape:label="Layer 1"
      inkscape:groupmode="layer"
-     id="layer1">
+     id="player-record-layer1">
     <g
-       id="g7170"
+       id="player-record-g7170"
        transform="translate(350,0)">
       <path
          sodipodi:type="arc"
-         style="opacity:0.4;color:#000000;fill:url(#linearGradient8317);fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.52702755;stroke-linecap:butt;stroke-linejoin:miter;marker:none;marker-start:none;marker-mid:none;marker-end:none;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;visibility:visible;display:inline;overflow:visible"
-         id="path7691"
+         style="opacity:0.4;color:#000000;fill:url(#player-record-linearGradient8317);fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.52702755;stroke-linecap:butt;stroke-linejoin:miter;marker:none;marker-start:none;marker-mid:none;marker-end:none;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;visibility:visible;display:inline;overflow:visible"
+         id="player-record-path7691"
          sodipodi:cx="15.865708"
          sodipodi:cy="16.134291"
          sodipodi:rx="7.115262"
@@ -261,11 +261,11 @@
          d="M 22.98097 16.134291 A 7.115262 7.115262 0 1 1  8.7504463,16.134291 A 7.115262 7.115262 0 1 1  22.98097 16.134291 z"
          transform="matrix(2.1074616,0,0,2.1078593,-359.43551,-10.006786)" />
       <g
-         id="g7564">
+         id="player-record-g7564">
         <path
            sodipodi:type="arc"
-           style="color:#000000;fill:url(#radialGradient8319);fill-opacity:1;fill-rule:nonzero;stroke:#a40000;stroke-width:0.52702755;stroke-linecap:butt;stroke-linejoin:miter;marker:none;marker-start:none;marker-mid:none;marker-end:none;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;visibility:visible;display:inline;overflow:visible"
-           id="path7968"
+           style="color:#000000;fill:url(#player-record-radialGradient8319);fill-opacity:1;fill-rule:nonzero;stroke:#a40000;stroke-width:0.52702755;stroke-linecap:butt;stroke-linejoin:miter;marker:none;marker-start:none;marker-mid:none;marker-end:none;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;visibility:visible;display:inline;overflow:visible"
+           id="player-record-path7968"
            sodipodi:cx="15.865708"
            sodipodi:cy="16.134291"
            sodipodi:rx="7.115262"
@@ -273,9 +273,9 @@
            d="M 22.98097 16.134291 A 7.115262 7.115262 0 1 1  8.7504463,16.134291 A 7.115262 7.115262 0 1 1  22.98097 16.134291 z"
            transform="matrix(1.897257,0,0,1.897615,-356.10046,-6.6146433)" />
         <path
-           style="opacity:0.64044949;color:#000000;fill:url(#radialGradient8321);fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.09465754;stroke-linecap:butt;stroke-linejoin:miter;marker:none;marker-start:none;marker-mid:none;marker-end:none;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;visibility:visible;display:inline;overflow:visible"
+           style="opacity:0.64044949;color:#000000;fill:url(#player-record-radialGradient8321);fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.09465754;stroke-linecap:butt;stroke-linejoin:miter;marker:none;marker-start:none;marker-mid:none;marker-end:none;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;visibility:visible;display:inline;overflow:visible"
            d="M -324.6139,13.485003 C -329.68021,12.724926 -334.54817,15.857848 -336,20.764516 C -334.81129,23.944906 -332.09189,26.474446 -328.53323,27.241756 C -323.23864,28.383358 -318.03208,25.214213 -316.51818,20.097861 C -317.70687,16.917448 -320.4263,14.387909 -323.98493,13.620622 C -324.20193,13.573837 -324.39741,13.51747 -324.6139,13.485003 z "
-           id="path7970" />
+           id="player-record-path7970" />
         <path
            transform="matrix(1.7591324,0,0,1.7580929,-353.90899,-4.3562887)"
            d="M 22.98097 16.134291 A 7.115262 7.115262 0 1 1  8.7504463,16.134291 A 7.115262 7.115262 0 1 1  22.98097 16.134291 z"
@@ -283,8 +283,8 @@
            sodipodi:rx="7.115262"
            sodipodi:cy="16.134291"
            sodipodi:cx="15.865708"
-           id="path7972"
-           style="opacity:0.54494413;color:#000000;fill:none;fill-opacity:1;fill-rule:nonzero;stroke:url(#linearGradient8323);stroke-width:0.56863129;stroke-linecap:butt;stroke-linejoin:miter;marker:none;marker-start:none;marker-mid:none;marker-end:none;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;visibility:visible;display:inline;overflow:visible"
+           id="player-record-path7972"
+           style="opacity:0.54494413;color:#000000;fill:none;fill-opacity:1;fill-rule:nonzero;stroke:url(#player-record-linearGradient8323);stroke-width:0.56863129;stroke-linecap:butt;stroke-linejoin:miter;marker:none;marker-start:none;marker-mid:none;marker-end:none;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;visibility:visible;display:inline;overflow:visible"
            sodipodi:type="arc" />
       </g>
     </g>

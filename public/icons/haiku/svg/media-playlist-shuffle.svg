@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<svg version="1.1" width="64" height="64" color-interpolation="linearRGB"
+<svg viewBox="0 0 64 64" version="1.1" width="64" height="64" color-interpolation="linearRGB"
      xmlns:svg="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg">
  <g>
   <path style="fill:none; stroke:#000000; stroke-opacity:0.4; stroke-width:8; stroke-linecap:round; stroke-linejoin:round"
@@ -27,11 +27,11 @@
         d="M32 32C32 32 30 32 24 32C18 32 18 10 12 10C6 10 4 10 4 10"
         transform="matrix(1.2737,0,0,1.2732,3.9725,3.9895)"
   />
-  <linearGradient id="gradient0" gradientUnits="userSpaceOnUse" x1="128" y1="1.99" x2="128" y2="40">
+  <linearGradient id="media-playlist-shuffle-gradient0" gradientUnits="userSpaceOnUse" x1="128" y1="1.99" x2="128" y2="40">
    <stop offset="0" stop-color="#ff8080"/>
    <stop offset="1" stop-color="#d90000"/>
   </linearGradient>
-  <path style="fill:none; stroke:url(#gradient0); stroke-width:4; stroke-linecap:round; stroke-linejoin:round"
+  <path style="fill:none; stroke:url(#media-playlist-shuffle-gradient0); stroke-width:4; stroke-linecap:round; stroke-linejoin:round"
         d="M32 32C32 32 30 32 24 32C18 32 18 10 12 10C6 10 4 10 4 10"
         transform="matrix(1.2737,0,0,1.2732,3.9725,3.9895)"
   />
@@ -39,27 +39,27 @@
         d="M32 10C32 10 30 10 24 10C18 10 18 32 12 32C6 32 4 32 4 32"
         transform="matrix(1.2737,0,0,1.2732,3.9725,3.9895)"
   />
-  <linearGradient id="gradient1" gradientUnits="userSpaceOnUse" x1="128" y1="1.99" x2="128" y2="40">
+  <linearGradient id="media-playlist-shuffle-gradient1" gradientUnits="userSpaceOnUse" x1="128" y1="1.99" x2="128" y2="40">
    <stop offset="0" stop-color="#80ff80"/>
    <stop offset="1" stop-color="#00b200"/>
   </linearGradient>
-  <path style="fill:none; stroke:url(#gradient1); stroke-width:4; stroke-linecap:round; stroke-linejoin:round"
+  <path style="fill:none; stroke:url(#media-playlist-shuffle-gradient1); stroke-width:4; stroke-linecap:round; stroke-linejoin:round"
         d="M32 10C32 10 30 10 24 10C18 10 18 32 12 32C6 32 4 32 4 32"
         transform="matrix(1.2737,0,0,1.2732,3.9725,3.9895)"
   />
-  <linearGradient id="gradient2" gradientUnits="userSpaceOnUse" x1="128" y1="1.99" x2="128" y2="40">
+  <linearGradient id="media-playlist-shuffle-gradient2" gradientUnits="userSpaceOnUse" x1="128" y1="1.99" x2="128" y2="40">
    <stop offset="0" stop-color="#ff8080"/>
    <stop offset="1" stop-color="#d90000"/>
   </linearGradient>
-  <path style="fill:url(#gradient2)"
+  <path style="fill:url(#media-playlist-shuffle-gradient2)"
         d="M32 24V40L40 32L32 24z"
         transform="matrix(1.2737,0,0,1.2732,3.9725,3.9895)"
   />
-  <linearGradient id="gradient3" gradientUnits="userSpaceOnUse" x1="128" y1="1.99" x2="128" y2="40">
+  <linearGradient id="media-playlist-shuffle-gradient3" gradientUnits="userSpaceOnUse" x1="128" y1="1.99" x2="128" y2="40">
    <stop offset="0" stop-color="#80ff80"/>
    <stop offset="1" stop-color="#00b200"/>
   </linearGradient>
-  <path style="fill:url(#gradient3)"
+  <path style="fill:url(#media-playlist-shuffle-gradient3)"
         d="M32 2V18L40 10L32 2z"
         transform="matrix(1.2737,0,0,1.2732,3.9725,3.9895)"
   />

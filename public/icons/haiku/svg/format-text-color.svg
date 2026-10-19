@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<svg version="1.1" width="64" height="64" color-interpolation="linearRGB"
+<svg viewBox="0 0 64 64" version="1.1" width="64" height="64" color-interpolation="linearRGB"
      xmlns:svg="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg">
  <g>
   <path style="fill:none; stroke:#000000; stroke-opacity:0.4; stroke-width:11.2792; stroke-linecap:round; stroke-linejoin:round"
@@ -12,11 +12,11 @@
            M16.49 40.46H44.67"
         transform="matrix(0.8709,0,0,0.871,4.1303,4.1242)"
   />
-  <linearGradient id="gradient0" gradientUnits="userSpaceOnUse" x1="181.35" y1="3.76" x2="181.35" y2="57.39">
+  <linearGradient id="format-text-color-gradient0" gradientUnits="userSpaceOnUse" x1="181.35" y1="3.76" x2="181.35" y2="57.39">
    <stop offset="0" stop-color="#ffff80"/>
    <stop offset="1" stop-color="#ffd500"/>
   </linearGradient>
-  <path style="fill:none; stroke:url(#gradient0); stroke-width:5.6396; stroke-linecap:round; stroke-linejoin:round"
+  <path style="fill:none; stroke:url(#format-text-color-gradient0); stroke-width:5.6396; stroke-linecap:round; stroke-linejoin:round"
         d="M6.63 54.57L30.58 6.6L54.54 54.57
            M16.49 40.46H44.67"
         transform="matrix(0.8709,0,0,0.871,4.1303,4.1242)"

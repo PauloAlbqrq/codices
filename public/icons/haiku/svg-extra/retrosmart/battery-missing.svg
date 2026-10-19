@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<svg
+<svg viewBox="0 0 64 64"
    xmlns:dc="http://purl.org/dc/elements/1.1/"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
@@ -12,14 +12,14 @@
    width="64"
    height="64"
    color-interpolation="linearRGB"
-   id="svg2"
+   id="battery-missing-svg2"
    inkscape:version="0.91 r13725"
    sodipodi:docname="xfpm-primary-missing.svg"
    inkscape:export-filename="/home/mdl/.icons/unix/scalable/battery.png"
    inkscape:export-xdpi="90"
    inkscape:export-ydpi="90">
   <metadata
-     id="metadata84">
+     id="battery-missing-metadata84">
     <rdf:RDF>
       <cc:Work
          rdf:about="">
@@ -31,30 +31,30 @@
     </rdf:RDF>
   </metadata>
   <defs
-     id="defs82">
+     id="battery-missing-defs82">
     <inkscape:perspective
        sodipodi:type="inkscape:persp3d"
        inkscape:vp_x="0 : 32 : 1"
        inkscape:vp_y="0 : 1000 : 0"
        inkscape:vp_z="64 : 32 : 1"
        inkscape:persp3d-origin="32 : 21.333333 : 1"
-       id="perspective86" />
+       id="battery-missing-perspective86" />
     <inkscape:perspective
-       id="perspective2902"
+       id="battery-missing-perspective2902"
        inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
        inkscape:vp_z="1 : 0.5 : 1"
        inkscape:vp_y="0 : 1000 : 0"
        inkscape:vp_x="0 : 0.5 : 1"
        sodipodi:type="inkscape:persp3d" />
     <inkscape:perspective
-       id="perspective3283"
+       id="battery-missing-perspective3283"
        inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
        inkscape:vp_z="1 : 0.5 : 1"
        inkscape:vp_y="0 : 1000 : 0"
        inkscape:vp_x="0 : 0.5 : 1"
        sodipodi:type="inkscape:persp3d" />
     <inkscape:perspective
-       id="perspective4474"
+       id="battery-missing-perspective4474"
        inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
        inkscape:vp_z="1 : 0.5 : 1"
        inkscape:vp_y="0 : 1000 : 0"
@@ -63,62 +63,62 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient2536"
-       id="linearGradient3978"
+       id="battery-missing-linearGradient3978"
        gradientUnits="userSpaceOnUse"
        x1="36.917976"
        y1="66.288063"
        x2="19.071495"
        y2="5.5410109" />
     <linearGradient
-       id="linearGradient2536">
+       id="battery-missing-linearGradient2536">
       <stop
          style="stop-color:#a40000;stop-opacity:1;"
          offset="0"
-         id="stop2538" />
+         id="battery-missing-stop2538" />
       <stop
          style="stop-color:#ff1717;stop-opacity:1;"
          offset="1"
-         id="stop2540" />
+         id="battery-missing-stop2540" />
     </linearGradient>
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient2479"
-       id="linearGradient3980"
+       id="battery-missing-linearGradient3980"
        gradientUnits="userSpaceOnUse"
        x1="43.93581"
        y1="53.835983"
        x2="20.064686"
        y2="-8.5626707" />
     <linearGradient
-       id="linearGradient2479">
+       id="battery-missing-linearGradient2479">
       <stop
          style="stop-color:#ffe69b;stop-opacity:1;"
          offset="0"
-         id="stop2481" />
+         id="battery-missing-stop2481" />
       <stop
          style="stop-color:#ffffff;stop-opacity:1;"
          offset="1"
-         id="stop2483" />
+         id="battery-missing-stop2483" />
     </linearGradient>
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient3957"
-       id="linearGradient3982"
+       id="battery-missing-linearGradient3982"
        gradientUnits="userSpaceOnUse"
        x1="21.993773"
        y1="33.955299"
        x2="20.917078"
        y2="15.814602" />
     <linearGradient
-       id="linearGradient3957">
+       id="battery-missing-linearGradient3957">
       <stop
          style="stop-color:#fffeff;stop-opacity:0.33333334;"
          offset="0"
-         id="stop3959" />
+         id="battery-missing-stop3959" />
       <stop
          style="stop-color:#fffeff;stop-opacity:0.21568628;"
          offset="1"
-         id="stop3961" />
+         id="battery-missing-stop3961" />
     </linearGradient>
     <radialGradient
        r="0.984375"
@@ -128,17 +128,17 @@
        cx="41.245354"
        gradientTransform="matrix(1.253968,0,0,1.253968,-10.36111,-8.56746)"
        gradientUnits="userSpaceOnUse"
-       id="radialGradient2377"
+       id="battery-missing-radialGradient2377"
        xlink:href="#linearGradient2673"
        inkscape:collect="always" />
     <linearGradient
-       id="linearGradient2673">
+       id="battery-missing-linearGradient2673">
       <stop
-         id="stop2675"
+         id="battery-missing-stop2675"
          offset="0"
          style="stop-color:#ffffff;stop-opacity:1;" />
       <stop
-         id="stop2677"
+         id="battery-missing-stop2677"
          offset="1"
          style="stop-color:#888a85;stop-opacity:1" />
     </linearGradient>
@@ -150,13 +150,13 @@
        cx="41.245354"
        gradientTransform="matrix(1.253968,0,0,1.253968,-10.36111,-8.56746)"
        gradientUnits="userSpaceOnUse"
-       id="radialGradient4507"
+       id="battery-missing-radialGradient4507"
        xlink:href="#linearGradient2673"
        inkscape:collect="always" />
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient2536"
-       id="linearGradient4576"
+       id="battery-missing-linearGradient4576"
        gradientUnits="userSpaceOnUse"
        x1="36.917976"
        y1="66.288063"
@@ -165,7 +165,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient2479"
-       id="linearGradient4578"
+       id="battery-missing-linearGradient4578"
        gradientUnits="userSpaceOnUse"
        x1="43.93581"
        y1="53.835983"
@@ -174,7 +174,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient3957"
-       id="linearGradient4580"
+       id="battery-missing-linearGradient4580"
        gradientUnits="userSpaceOnUse"
        x1="21.993773"
        y1="33.955299"
@@ -183,7 +183,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient2536"
-       id="linearGradient4602"
+       id="battery-missing-linearGradient4602"
        gradientUnits="userSpaceOnUse"
        x1="36.917976"
        y1="66.288063"
@@ -192,7 +192,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient2479"
-       id="linearGradient4604"
+       id="battery-missing-linearGradient4604"
        gradientUnits="userSpaceOnUse"
        x1="43.93581"
        y1="53.835983"
@@ -201,7 +201,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient2536"
-       id="linearGradient4613"
+       id="battery-missing-linearGradient4613"
        gradientUnits="userSpaceOnUse"
        x1="36.917976"
        y1="66.288063"
@@ -210,7 +210,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient2479"
-       id="linearGradient4615"
+       id="battery-missing-linearGradient4615"
        gradientUnits="userSpaceOnUse"
        x1="43.93581"
        y1="53.835983"
@@ -219,7 +219,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient2479"
-       id="linearGradient4619"
+       id="battery-missing-linearGradient4619"
        gradientUnits="userSpaceOnUse"
        x1="43.93581"
        y1="53.835983"
@@ -237,7 +237,7 @@
      inkscape:pageshadow="2"
      inkscape:window-width="785"
      inkscape:window-height="501"
-     id="namedview80"
+     id="battery-missing-namedview80"
      showgrid="false"
      inkscape:zoom="2.3283826"
      inkscape:cx="34.477686"
@@ -247,18 +247,18 @@
      inkscape:window-maximized="0"
      inkscape:current-layer="svg2" />
   <g
-     id="g4"
+     id="battery-missing-g4"
      transform="translate(-7.9999062,0)">
     <path
        style="fill:#000100;fill-opacity:0.44310004"
        d="M 48,40 H 44 L 26,64 H 48 C 54.62,64 60,58.62 60,52 60,45.37 54.62,40 48,40 z"
-       id="path6" />
+       id="battery-missing-path6" />
     <path
        style="fill:none;stroke:#000100;stroke-width:4;stroke-linecap:round;stroke-linejoin:round"
        d="m 10,38 c 0.02,5.51 7.14,10 16,10 8.81,0 15.97,-4.49 16,-10 V 14 C 42,8.47 34.83,4 26,4 17.16,4 10,8.47 10,14 V 38 z M 41.97,37.98 C 42,43.5 34.81,48 26,48 17.14,48 9.97,43.5 10,37.98 V 50 c 0.02,6.62 7.14,12 16,12 8.81,0 15.97,-5.38 16,-12 L 41.97,37.98 z"
-       id="path8" />
+       id="battery-missing-path8" />
     <linearGradient
-       id="gradient0"
+       id="battery-missing-gradient0"
        gradientUnits="userSpaceOnUse"
        x1="42"
        y1="32"
@@ -267,26 +267,26 @@
       <stop
          offset="0"
          stop-color="#3dae3d"
-         id="stop11" />
+         id="battery-missing-stop11" />
       <stop
          offset="0.1702"
          stop-color="#237823"
-         id="stop13" />
+         id="battery-missing-stop13" />
       <stop
          offset="0.826"
          stop-color="#50e550"
-         id="stop15" />
+         id="battery-missing-stop15" />
       <stop
          offset="1"
          stop-color="#2eaa2e"
-         id="stop17" />
+         id="battery-missing-stop17" />
     </linearGradient>
     <path
-       style="fill:url(#gradient0)"
+       style="fill:url(#battery-missing-gradient0)"
        d="m 10,38 c 0.02,5.51 7.14,10 16,10 8.81,0 15.97,-4.49 16,-10 V 14 C 42,19.52 34.83,24 26,24 17.16,24 10,19.52 10,14 v 24 z"
-       id="path19" />
+       id="battery-missing-path19" />
     <linearGradient
-       id="gradient1"
+       id="battery-missing-gradient1"
        gradientUnits="userSpaceOnUse"
        x1="42"
        y1="32"
@@ -295,26 +295,26 @@
       <stop
          offset="0"
          stop-color="#ff9900"
-         id="stop22" />
+         id="battery-missing-stop22" />
       <stop
          offset="0.1702"
          stop-color="#e37d06"
-         id="stop24" />
+         id="battery-missing-stop24" />
       <stop
          offset="0.826"
          stop-color="#ffcc00"
-         id="stop26" />
+         id="battery-missing-stop26" />
       <stop
          offset="1"
          stop-color="#ff9900"
-         id="stop28" />
+         id="battery-missing-stop28" />
     </linearGradient>
     <path
-       style="fill:url(#gradient1)"
+       style="fill:url(#battery-missing-gradient1)"
        d="M 41.97,37.98 C 42,43.5 34.81,48 26,48 17.14,48 9.97,43.5 10,37.98 V 50 c 0.02,6.62 7.14,12 16,12 8.81,0 15.97,-5.38 16,-12 L 41.97,37.98 z"
-       id="path30" />
+       id="battery-missing-path30" />
     <linearGradient
-       id="gradient2"
+       id="battery-missing-gradient2"
        gradientUnits="userSpaceOnUse"
        x1="48.490002"
        y1="-28.370001"
@@ -323,18 +323,18 @@
       <stop
          offset="0"
          stop-color="#b3ffb3"
-         id="stop33" />
+         id="battery-missing-stop33" />
       <stop
          offset="1"
          stop-color="#56c856"
-         id="stop35" />
+         id="battery-missing-stop35" />
     </linearGradient>
     <path
-       style="fill:url(#gradient2)"
+       style="fill:url(#battery-missing-gradient2)"
        d="M 10,14 C 10,8.47 17.16,4 26,4 34.83,4 42,8.47 42,14 42,19.52 34.83,24 26,24 17.16,24 10,19.52 10,14 z"
-       id="path37" />
+       id="battery-missing-path37" />
     <radialGradient
-       id="gradient3"
+       id="battery-missing-gradient3"
        gradientUnits="userSpaceOnUse"
        cx="0"
        cy="0"
@@ -343,22 +343,22 @@
       <stop
          offset="1"
          stop-color="#010101"
-         id="stop40" />
+         id="battery-missing-stop40" />
       <stop
          offset="0"
          stop-color="#666666"
-         id="stop42" />
+         id="battery-missing-stop42" />
     </radialGradient>
     <path
-       style="fill:url(#gradient3)"
+       style="fill:url(#battery-missing-gradient3)"
        d="m 40,14 c 0,4.41 -6.27,8 -14,8 -7.74,0 -14,-3.59 -14,-8 0,-4.42 6.26,-8 14,-8 7.73,0 14,3.58 14,8 z"
-       id="path44" />
+       id="battery-missing-path44" />
     <path
        style="fill:none;stroke:#000100;stroke-width:4;stroke-linecap:round;stroke-linejoin:round"
        d="m 18,8 c 0,-2.21 3.58,-4 8,-4 4.41,0 8,1.79 8,4 v 4 c 0,2.2 -3.59,4 -8,4 -4.42,0 -8,-1.8 -8,-4 V 8 z"
-       id="path46" />
+       id="battery-missing-path46" />
     <linearGradient
-       id="gradient4"
+       id="battery-missing-gradient4"
        gradientUnits="userSpaceOnUse"
        x1="18"
        y1="4"
@@ -367,22 +367,22 @@
       <stop
          offset="0"
          stop-color="#999999"
-         id="stop49" />
+         id="battery-missing-stop49" />
       <stop
          offset="0.25"
          stop-color="#cccccc"
-         id="stop51" />
+         id="battery-missing-stop51" />
       <stop
          offset="1"
          stop-color="#868686"
-         id="stop53" />
+         id="battery-missing-stop53" />
     </linearGradient>
     <path
-       style="fill:url(#gradient4)"
+       style="fill:url(#battery-missing-gradient4)"
        d="m 18,8 c 0,-2.21 3.58,-4 8,-4 4.41,0 8,1.79 8,4 v 4 c 0,2.2 -3.59,4 -8,4 -4.42,0 -8,-1.8 -8,-4 V 8 z"
-       id="path55" />
+       id="battery-missing-path55" />
     <linearGradient
-       id="gradient5"
+       id="battery-missing-gradient5"
        gradientUnits="userSpaceOnUse"
        x1="47.209999"
        y1="-11.35"
@@ -391,18 +391,18 @@
       <stop
          offset="0"
          stop-color="#ffffff"
-         id="stop58" />
+         id="battery-missing-stop58" />
       <stop
          offset="1"
          stop-color="#9e9e9e"
-         id="stop60" />
+         id="battery-missing-stop60" />
     </linearGradient>
     <path
-       style="fill:url(#gradient5)"
+       style="fill:url(#battery-missing-gradient5)"
        d="m 18,8 c 0,-2.21 3.58,-4 8,-4 4.41,0 8,1.79 8,4 0,2.2 -3.59,4 -8,4 -4.42,0 -8,-1.8 -8,-4 z"
-       id="path62" />
+       id="battery-missing-path62" />
     <linearGradient
-       id="gradient6"
+       id="battery-missing-gradient6"
        gradientUnits="userSpaceOnUse"
        x1="43.869999"
        y1="-8.8500004"
@@ -411,19 +411,19 @@
       <stop
          offset="0"
          stop-color="#f3f3f3"
-         id="stop65" />
+         id="battery-missing-stop65" />
       <stop
          offset="1"
          stop-color="#c2c2c2"
-         id="stop67" />
+         id="battery-missing-stop67" />
     </linearGradient>
     <path
-       style="fill:url(#gradient6)"
+       style="fill:url(#battery-missing-gradient6)"
        d="m 18,8 c 0,-2.21 3.58,-4 8,-4 4.41,0 8,1.79 8,4 0,2.2 -3.59,4 -8,4 -4.42,0 -8,-1.8 -8,-4 z"
        transform="matrix(0.7009,0,0,0.5832,7.5429,3.1613)"
-       id="path69" />
+       id="battery-missing-path69" />
     <linearGradient
-       id="gradient7"
+       id="battery-missing-gradient7"
        gradientUnits="userSpaceOnUse"
        x1="10"
        y1="32"
@@ -432,38 +432,38 @@
       <stop
          offset="0"
          stop-color="#b8b8b8"
-         id="stop72" />
+         id="battery-missing-stop72" />
       <stop
          offset="0.25"
          stop-color="#eeeeee"
-         id="stop74" />
+         id="battery-missing-stop74" />
       <stop
          offset="1"
          stop-color="#b8b8b8"
-         id="stop76" />
+         id="battery-missing-stop76" />
     </linearGradient>
     <path
-       style="fill:url(#gradient7)"
+       style="fill:url(#battery-missing-gradient7)"
        d="m 32,31.11 c -1.27,0.39 -2.61,0.64 -4,0.78 v -3 C 27.34,28.95 26.67,29 26,29 25.32,29 24.65,28.95 24,28.89 v 3 c -1.4,-0.14 -2.74,-0.4 -4,-0.78 v 4 c 1.26,0.39 2.6,0.65 4,0.78 v 3 c 0.65,0.06 1.32,0.11 2,0.11 0.67,0 1.34,-0.05 2,-0.11 v -3 c 1.39,-0.14 2.73,-0.39 4,-0.78 v -4 z"
-       id="path78" />
+       id="battery-missing-path78" />
   </g>
   <g
-     id="g1493"
+     id="battery-missing-g1493"
      inkscape:label="Shadow"
      transform="matrix(0.50181,0,0,0.50181,77.694356,35.056814)" />
   <g
      style="color-interpolation:linearRGB"
-     id="g4270"
+     id="battery-missing-g4270"
      transform="matrix(0.7789693,0,0,0.7789693,32.035694,13.590795)">
     <g
-       id="g4213">
+       id="battery-missing-g4213">
       <path
-         id="path4215"
+         id="battery-missing-path4215"
          d="m 55,64 8,-8 -8,-4 -15,2 -4,4 4,4 15,2 z M 28,52 c -6.63,0 -12,2.68 -12,6 0,3.31 5.37,6 12,6 6.62,0 12,-2.69 12,-6 0,-3.32 -5.38,-6 -12,-6 z"
          style="fill:#010101;fill-opacity:0.46660001"
          inkscape:connector-curvature="0" />
       <path
-         id="path4217"
+         id="battery-missing-path4217"
          d="m 24,40 c -5.53,0 -10,4.47 -10,10 0,5.52 4.47,10 10,10 5.52,0 10,-4.48 10,-10 0,-5.53 -4.48,-10 -10,-10 z"
          style="fill:none;stroke:#000000;stroke-width:4"
          inkscape:connector-curvature="0" />
@@ -473,28 +473,28 @@
          cy="0"
          cx="0"
          gradientUnits="userSpaceOnUse"
-         id="gradient0-1">
+         id="battery-missing-gradient0-1">
         <stop
-           id="stop4220"
+           id="battery-missing-stop4220"
            stop-color="#ffffff"
            offset="0" />
         <stop
-           id="stop4222"
+           id="battery-missing-stop4222"
            stop-color="#ff3930"
            offset="0.25" />
         <stop
-           id="stop4224"
+           id="battery-missing-stop4224"
            stop-color="#bf0000"
            offset="1" />
         <stop
-           id="stop4226"
+           id="battery-missing-stop4226"
            stop-color="#800000"
            offset="0.8152" />
       </radialGradient>
       <path
-         id="path4228"
+         id="battery-missing-path4228"
          d="m 24,40 c -5.53,0 -10,4.47 -10,10 0.01,5.52 4.47,10 10,10 5.52,0 10,-4.48 10,-10 -2,2 -8,-1 -12,-3 0,0 0,-3 2,-7 z"
-         style="fill:url(#gradient0-1)"
+         style="fill:url(#battery-missing-gradient0-1)"
          inkscape:connector-curvature="0" />
       <radialGradient
          gradientTransform="matrix(0.2281,0,0,0.2281,20.7999,47)"
@@ -502,31 +502,31 @@
          cy="0"
          cx="0"
          gradientUnits="userSpaceOnUse"
-         id="gradient1-3">
+         id="battery-missing-gradient1-3">
         <stop
-           id="stop4231"
+           id="battery-missing-stop4231"
            stop-color="#ff756e"
            offset="0" />
         <stop
-           id="stop4233"
+           id="battery-missing-stop4233"
            stop-color="#d50f05"
            offset="0.3007" />
         <stop
-           id="stop4235"
+           id="battery-missing-stop4235"
            stop-color="#bf0000"
            offset="1" />
         <stop
-           id="stop4237"
+           id="battery-missing-stop4237"
            stop-color="#800000"
            offset="0.8152" />
       </radialGradient>
       <path
-         id="path4239"
+         id="battery-missing-path4239"
          d="m 24,40 c -2,4 -2,7 -2,7 4,2 10,5 12,3 0,-5.53 -4.48,-10 -10,-10 z"
-         style="fill:url(#gradient1-3)"
+         style="fill:url(#battery-missing-gradient1-3)"
          inkscape:connector-curvature="0" />
       <path
-         id="path4241"
+         id="battery-missing-path4241"
          d="M 21,2 10,8 21,43 29,35 38,6 21,2 Z"
          style="fill:none;stroke:#000000;stroke-width:4"
          inkscape:connector-curvature="0" />
@@ -536,20 +536,20 @@
          y1="-28.459999"
          x1="60.240002"
          gradientUnits="userSpaceOnUse"
-         id="gradient2-0">
+         id="battery-missing-gradient2-0">
         <stop
-           id="stop4244"
+           id="battery-missing-stop4244"
            stop-color="#ff6159"
            offset="0" />
         <stop
-           id="stop4246"
+           id="battery-missing-stop4246"
            stop-color="#e40000"
            offset="1" />
       </linearGradient>
       <path
-         id="path4248"
+         id="battery-missing-path4248"
          d="M 10,8 21,43 28,13 10,8 Z"
-         style="fill:url(#gradient2-0)"
+         style="fill:url(#battery-missing-gradient2-0)"
          inkscape:connector-curvature="0" />
       <linearGradient
          y2="-20.34"
@@ -557,20 +557,20 @@
          y1="-23.389999"
          x1="50.369999"
          gradientUnits="userSpaceOnUse"
-         id="gradient3-9">
+         id="battery-missing-gradient3-9">
         <stop
-           id="stop4251"
+           id="battery-missing-stop4251"
            stop-color="#800000"
            offset="0" />
         <stop
-           id="stop4253"
+           id="battery-missing-stop4253"
            stop-color="#a00404"
            offset="1" />
       </linearGradient>
       <path
-         id="path4255"
+         id="battery-missing-path4255"
          d="M 28,13 21,43 29,35 38,6 28,13 Z"
-         style="fill:url(#gradient3-9)"
+         style="fill:url(#battery-missing-gradient3-9)"
          inkscape:connector-curvature="0" />
       <linearGradient
          y2="-20"
@@ -578,20 +578,20 @@
          y1="-20"
          x1="12"
          gradientUnits="userSpaceOnUse"
-         id="gradient4-4">
+         id="battery-missing-gradient4-4">
         <stop
-           id="stop4258"
+           id="battery-missing-stop4258"
            stop-color="#ffc6c0"
            offset="0" />
         <stop
-           id="stop4260"
+           id="battery-missing-stop4260"
            stop-color="#ff7575"
            offset="1" />
       </linearGradient>
       <path
-         id="path4262"
+         id="battery-missing-path4262"
          d="M 21,2 10,8 28,13 38,6 21,2 Z"
-         style="fill:url(#gradient4-4)"
+         style="fill:url(#battery-missing-gradient4-4)"
          inkscape:connector-curvature="0" />
     </g>
   </g>

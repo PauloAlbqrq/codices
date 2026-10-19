@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<svg version="1.1" width="64" height="64" color-interpolation="linearRGB"
+<svg viewBox="0 0 64 64" version="1.1" width="64" height="64" color-interpolation="linearRGB"
      xmlns:svg="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg">
  <g>
   <path style="fill:none; stroke:#000000; stroke-opacity:0.4; stroke-width:5.0001; stroke-linecap:round; stroke-linejoin:round"
@@ -15,11 +15,11 @@
   <path style="fill:none; stroke:#bf5000; stroke-width:5.0001; stroke-linecap:round; stroke-linejoin:round"
         d="M9.97 51.98L7.47 26.98H54.99L52.49 51.98H9.97z"
   />
-  <linearGradient id="gradient0" gradientUnits="userSpaceOnUse" x1="165" y1="29.48" x2="165" y2="54.48">
+  <linearGradient id="folder-new-gradient0" gradientUnits="userSpaceOnUse" x1="165" y1="29.48" x2="165" y2="54.48">
    <stop offset="0" stop-color="#ffea80"/>
    <stop offset="1" stop-color="#ffbb00"/>
   </linearGradient>
-  <path style="fill:url(#gradient0)"
+  <path style="fill:url(#folder-new-gradient0)"
         d="M9.97 51.98L7.47 26.98H54.99L52.49 51.98H9.97z"
   />
   <path style="fill:none; stroke:#000000; stroke-opacity:0.4; stroke-width:4; stroke-linecap:round; stroke-linejoin:round"
@@ -30,11 +30,11 @@
         d="M21 2C10.5 2 2 10.5 2 21C2 31.48 10.5 40 21 40C31.48 40 40 31.48 40 21C40 10.5 31.48 2 21 2z"
         transform="matrix(0.5681,0,0,0.5909,37.9998,36.9998)"
   />
-  <linearGradient id="gradient1" gradientUnits="userSpaceOnUse" x1="128" y1="1.99" x2="128" y2="40">
+  <linearGradient id="folder-new-gradient1" gradientUnits="userSpaceOnUse" x1="128" y1="1.99" x2="128" y2="40">
    <stop offset="0" stop-color="#abd5ff"/>
    <stop offset="1" stop-color="#006cd9"/>
   </linearGradient>
-  <path style="fill:url(#gradient1)"
+  <path style="fill:url(#folder-new-gradient1)"
         d="M21 2C10.5 2 2 10.5 2 21C2 31.48 10.5 40 21 40C31.48 40 40 31.48 40 21C40 10.5 31.48 2 21 2z"
         transform="matrix(0.5681,0,0,0.5909,37.9998,36.9998)"
   />

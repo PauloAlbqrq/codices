@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<svg version="1.1" width="64" height="64" color-interpolation="linearRGB"
+<svg viewBox="0 0 64 64" version="1.1" width="64" height="64" color-interpolation="linearRGB"
      xmlns:svg="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg">
  <g>
   <path style="fill:none; stroke:#000000; stroke-opacity:0.4; stroke-width:4.9083; stroke-linecap:round; stroke-linejoin:round"
@@ -8,11 +8,11 @@
   <path style="fill:none; stroke:#5e5e5e; stroke-width:4.9083; stroke-linecap:round; stroke-linejoin:round"
         d="M7.44 7.44C17.26 7.44 27.08 7.44 36.9 7.44C36.9 19.71 36.9 31.98 36.9 44.25C27.08 44.25 17.26 44.25 7.44 44.25C7.44 31.98 7.44 19.71 7.44 7.44V7.44V7.44z"
   />
-  <linearGradient id="gradient0" gradientUnits="userSpaceOnUse" x1="144.88" y1="7.44" x2="144.88" y2="44.25">
+  <linearGradient id="edit-move-gradient0" gradientUnits="userSpaceOnUse" x1="144.88" y1="7.44" x2="144.88" y2="44.25">
    <stop offset="0" stop-color="#ffffff"/>
    <stop offset="1" stop-color="#aaaaaa" stop-opacity="0.7882"/>
   </linearGradient>
-  <path style="fill:url(#gradient0)"
+  <path style="fill:url(#edit-move-gradient0)"
         d="M7.44 7.44C17.26 7.44 27.08 7.44 36.9 7.44C36.9 19.71 36.9 31.98 36.9 44.25C27.08 44.25 17.26 44.25 7.44 44.25C7.44 31.98 7.44 19.71 7.44 7.44V7.44V7.44z"
   />
   <path style="fill:#5e5e5e"
@@ -29,11 +29,11 @@
   <path style="fill:none; stroke:#000080; stroke-width:4.9083; stroke-linecap:round; stroke-linejoin:round"
         d="M24.62 17.27C34.44 17.27 44.26 17.27 54.08 17.27C54.08 29.54 54.08 41.81 54.08 54.08C44.26 54.08 34.44 54.08 24.62 54.08C24.62 41.81 24.62 29.54 24.62 17.27V17.27V17.27z"
   />
-  <linearGradient id="gradient1" gradientUnits="userSpaceOnUse" x1="162.06" y1="17.27" x2="162.06" y2="54.08">
+  <linearGradient id="edit-move-gradient1" gradientUnits="userSpaceOnUse" x1="162.06" y1="17.27" x2="162.06" y2="54.08">
    <stop offset="0" stop-color="#ffffff"/>
    <stop offset="1" stop-color="#d9d9ff"/>
   </linearGradient>
-  <path style="fill:url(#gradient1)"
+  <path style="fill:url(#edit-move-gradient1)"
         d="M24.62 17.27C34.44 17.27 44.26 17.27 54.08 17.27C54.08 29.54 54.08 41.81 54.08 54.08C44.26 54.08 34.44 54.08 24.62 54.08C24.62 41.81 24.62 29.54 24.62 17.27V17.27V17.27z"
   />
   <path style="fill:#000080"
@@ -47,11 +47,11 @@
   <path style="fill:none; stroke:#800000; stroke-width:5.5; stroke-linecap:round; stroke-linejoin:round"
         d="M14 15C14 15 8 20 12 27C14.68 31.69 31 37 31 37H20H31L23 30"
   />
-  <linearGradient id="gradient2" gradientUnits="userSpaceOnUse" x1="162.06" y1="7.43" x2="162.06" y2="54.08">
+  <linearGradient id="edit-move-gradient2" gradientUnits="userSpaceOnUse" x1="162.06" y1="7.43" x2="162.06" y2="54.08">
    <stop offset="0" stop-color="#ffabab"/>
    <stop offset="1" stop-color="#d90000"/>
   </linearGradient>
-  <path style="fill:none; stroke:url(#gradient2); stroke-width:2; stroke-linecap:round; stroke-linejoin:round"
+  <path style="fill:none; stroke:url(#edit-move-gradient2); stroke-width:2; stroke-linecap:round; stroke-linejoin:round"
         d="M14 15C14 15 8 20 12 27C14.68 31.69 31 37 31 37H20H31L23 30"
   />
  </g>

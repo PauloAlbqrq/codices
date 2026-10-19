@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <!-- Created with Inkscape (http://www.inkscape.org/) -->
-<svg
+<svg viewBox="0 0 64 64"
    xmlns:dc="http://purl.org/dc/elements/1.1/"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
@@ -11,7 +11,7 @@
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    width="48"
    height="48"
-   id="svg2"
+   id="xfce-system-exit-svg2"
    inkscape:label="Pozadí"
    sodipodi:version="0.32"
    inkscape:version="0.46"
@@ -20,18 +20,18 @@
    inkscape:output_extension="org.inkscape.output.svg.inkscape"
    sodipodi:docbase="/home/dobey/Projects/gnome-icon-theme/scalable/actions">
   <defs
-     id="defs3">
+     id="xfce-system-exit-defs3">
     <linearGradient
        inkscape:collect="always"
-       id="linearGradient3363">
+       id="xfce-system-exit-linearGradient3363">
       <stop
          style="stop-color:#ffffff;stop-opacity:1;"
          offset="0"
-         id="stop3365" />
+         id="xfce-system-exit-stop3365" />
       <stop
          style="stop-color:#ffffff;stop-opacity:0;"
          offset="1"
-         id="stop3367" />
+         id="xfce-system-exit-stop3367" />
     </linearGradient>
     <inkscape:perspective
        sodipodi:type="inkscape:persp3d"
@@ -39,23 +39,23 @@
        inkscape:vp_y="0 : 1000 : 0"
        inkscape:vp_z="48 : 24 : 1"
        inkscape:persp3d-origin="24 : 16 : 1"
-       id="perspective61" />
+       id="xfce-system-exit-perspective61" />
     <linearGradient
        inkscape:collect="always"
-       id="linearGradient5771">
+       id="xfce-system-exit-linearGradient5771">
       <stop
          style="stop-color:#000000;stop-opacity:1;"
          offset="0"
-         id="stop5773" />
+         id="xfce-system-exit-stop5773" />
       <stop
          style="stop-color:#000000;stop-opacity:0;"
          offset="1"
-         id="stop5775" />
+         id="xfce-system-exit-stop5775" />
     </linearGradient>
     <radialGradient
        inkscape:collect="always"
        xlink:href="#linearGradient5060"
-       id="radialGradient5031"
+       id="xfce-system-exit-radialGradient5031"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(-2.774389,0,0,1.969706,444.1734,-872.88106)"
        cx="605.71429"
@@ -65,20 +65,20 @@
        r="117.14286" />
     <linearGradient
        inkscape:collect="always"
-       id="linearGradient5060">
+       id="xfce-system-exit-linearGradient5060">
       <stop
          style="stop-color:black;stop-opacity:1;"
          offset="0"
-         id="stop5062" />
+         id="xfce-system-exit-stop5062" />
       <stop
          style="stop-color:black;stop-opacity:0;"
          offset="1"
-         id="stop5064" />
+         id="xfce-system-exit-stop5064" />
     </linearGradient>
     <radialGradient
        inkscape:collect="always"
        xlink:href="#linearGradient5060"
-       id="radialGradient5029"
+       id="xfce-system-exit-radialGradient5029"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(2.7182065,0,0,1.969706,-1790.093,-872.88106)"
        cx="605.71429"
@@ -87,24 +87,24 @@
        fy="486.64789"
        r="117.14286" />
     <linearGradient
-       id="linearGradient5048">
+       id="xfce-system-exit-linearGradient5048">
       <stop
          style="stop-color:black;stop-opacity:0;"
          offset="0"
-         id="stop5050" />
+         id="xfce-system-exit-stop5050" />
       <stop
-         id="stop5056"
+         id="xfce-system-exit-stop5056"
          offset="0.5"
          style="stop-color:black;stop-opacity:1;" />
       <stop
          style="stop-color:black;stop-opacity:0;"
          offset="1"
-         id="stop5052" />
+         id="xfce-system-exit-stop5052" />
     </linearGradient>
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient5048"
-       id="linearGradient5027"
+       id="xfce-system-exit-linearGradient5027"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(2.242688,0,0,1.969706,-1503.9583,-872.8854)"
        x1="302.85715"
@@ -114,7 +114,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient5060"
-       id="linearGradient4968"
+       id="xfce-system-exit-linearGradient4968"
        x1="37.331608"
        y1="14.82435"
        x2="44.830078"
@@ -124,7 +124,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#gradient4"
-       id="linearGradient5569"
+       id="xfce-system-exit-linearGradient5569"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(1.8216585,0,0,1.8541455,19.808292,-28.322168)"
        x1="-5"
@@ -134,7 +134,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#gradient1"
-       id="linearGradient5763"
+       id="xfce-system-exit-linearGradient5763"
        x1="15"
        y1="10"
        x2="20"
@@ -144,7 +144,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient5771"
-       id="linearGradient5777"
+       id="xfce-system-exit-linearGradient5777"
        x1="19"
        y1="3"
        x2="19"
@@ -152,7 +152,7 @@
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(2.4863836,0,0,1.5000001,-25.26852,-4.0000006)" />
     <inkscape:perspective
-       id="perspective2535"
+       id="xfce-system-exit-perspective2535"
        inkscape:persp3d-origin="32 : 21.333333 : 1"
        inkscape:vp_z="64 : 32 : 1"
        inkscape:vp_y="0 : 1000 : 0"
@@ -161,7 +161,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient5771"
-       id="linearGradient3361"
+       id="xfce-system-exit-linearGradient3361"
        x1="14"
        y1="23"
        x2="32"
@@ -170,7 +170,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient3363"
-       id="linearGradient3369"
+       id="xfce-system-exit-linearGradient3369"
        x1="15.000001"
        y1="23.178344"
        x2="31.046104"
@@ -178,7 +178,7 @@
        gradientUnits="userSpaceOnUse" />
   </defs>
   <sodipodi:namedview
-     id="base"
+     id="xfce-system-exit-base"
      pagecolor="#ffffff"
      bordercolor="#666666"
      borderopacity="1.0"
@@ -200,10 +200,10 @@
      showgrid="false">
     <inkscape:grid
        type="xygrid"
-       id="grid4948" />
+       id="xfce-system-exit-grid4948" />
   </sodipodi:namedview>
   <metadata
-     id="metadata6">
+     id="xfce-system-exit-metadata6">
     <rdf:RDF>
       <cc:Work
          rdf:about="">
@@ -216,36 +216,36 @@
   <g
      inkscape:label="Vrstva 1"
      inkscape:groupmode="layer"
-     id="layer1">
+     id="xfce-system-exit-layer1">
     <g
        style="display:inline"
-       id="g5022"
+       id="xfce-system-exit-g5022"
        transform="matrix(2.080446e-2,0,0,1.7667008e-2,41.56675,40.26266)" />
     <rect
-       style="opacity:1;color:#000000;fill:url(#linearGradient4968);fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;marker:none;marker-start:none;marker-mid:none;marker-end:none;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
-       id="rect4960"
+       style="opacity:1;color:#000000;fill:url(#xfce-system-exit-linearGradient4968);fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;marker:none;marker-start:none;marker-mid:none;marker-end:none;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+       id="xfce-system-exit-rect4960"
        width="27.017878"
        height="38"
        x="13.5"
        y="4.5" />
     <path
-       style="color:#000000;fill:url(#linearGradient5763);fill-opacity:1;fill-rule:nonzero;stroke:url(#linearGradient3361);stroke-width:0.99999987999999995px;stroke-linecap:butt;stroke-linejoin:miter;marker:none;marker-start:none;marker-mid:none;marker-end:none;stroke-miterlimit:4;stroke-dashoffset:0;stroke-opacity:1;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+       style="color:#000000;fill:url(#xfce-system-exit-linearGradient5763);fill-opacity:1;fill-rule:nonzero;stroke:url(#xfce-system-exit-linearGradient3361);stroke-width:0.99999987999999995px;stroke-linecap:butt;stroke-linejoin:miter;marker:none;marker-start:none;marker-mid:none;marker-end:none;stroke-miterlimit:4;stroke-dashoffset:0;stroke-opacity:1;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
        d="M 14.5,5.5000001 L 31.5,5.5000001 L 31.5,33.131579 L 14.5,40.5 L 14.5,5.5000001 z"
-       id="rect5746"
+       id="xfce-system-exit-rect5746"
        sodipodi:nodetypes="ccccc" />
     <path
-       style="opacity:1;color:#000000;fill:url(#linearGradient5569);fill-opacity:1.0;fill-rule:nonzero;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;marker:none;marker-start:none;marker-mid:none;marker-end:none;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+       style="opacity:1;color:#000000;fill:url(#xfce-system-exit-linearGradient5569);fill-opacity:1.0;fill-rule:nonzero;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;marker:none;marker-start:none;marker-mid:none;marker-end:none;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
        d="M 13.482087,14.5 L 13.482087,20.466898 L 2.5025365,20.466898 L 2.5025365,31.574563 L 13.482087,31.574563 L 13.482087,37.499999 L 26.500001,26.375127 L 13.482087,14.5 z"
-       id="rect5549"
+       id="xfce-system-exit-rect5549"
        sodipodi:nodetypes="cccccccc" />
     <path
-       style="fill:none;fill-rule:evenodd;stroke:url(#linearGradient3369);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:0.61261261000000000"
+       style="fill:none;fill-rule:evenodd;stroke:url(#xfce-system-exit-linearGradient3369);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:0.61261261000000000"
        d="M 30.546104,7.3868349 L 30.528133,32.373144 L 15.500001,38.969853"
-       id="path5765"
+       id="xfce-system-exit-path5765"
        sodipodi:nodetypes="ccc" />
     <rect
        style="opacity:1;color:#000000;fill:#555753;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;marker:none;marker-start:none;marker-mid:none;marker-end:none;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
-       id="rect5797"
+       id="xfce-system-exit-rect5797"
        width="1"
        height="1"
        x="28"
@@ -255,11 +255,11 @@
        x="29"
        height="1"
        width="1"
-       id="rect5799"
+       id="xfce-system-exit-rect5799"
        style="opacity:1;color:#000000;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;marker:none;marker-start:none;marker-mid:none;marker-end:none;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
     <rect
        style="opacity:1;color:#000000;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;marker:none;marker-start:none;marker-mid:none;marker-end:none;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
-       id="rect5805"
+       id="xfce-system-exit-rect5805"
        width="0.99999976"
        height="1"
        x="29"
@@ -269,11 +269,11 @@
        x="28"
        height="1"
        width="0.99999976"
-       id="rect5807"
+       id="xfce-system-exit-rect5807"
        style="opacity:1;color:#000000;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;marker:none;marker-start:none;marker-mid:none;marker-end:none;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
     <rect
        style="opacity:1;color:#000000;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;marker:none;marker-start:none;marker-mid:none;marker-end:none;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
-       id="rect5829"
+       id="xfce-system-exit-rect5829"
        width="0.99999976"
        height="1"
        x="27"
@@ -283,17 +283,17 @@
        x="28"
        height="1"
        width="1"
-       id="rect5831"
+       id="xfce-system-exit-rect5831"
        style="opacity:1;color:#000000;fill:#555753;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;marker:none;marker-start:none;marker-mid:none;marker-end:none;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
     <rect
        style="opacity:1;color:#000000;fill:#555753;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;marker:none;marker-start:none;marker-mid:none;marker-end:none;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
-       id="rect5833"
+       id="xfce-system-exit-rect5833"
        width="1"
        height="1"
        x="28"
        y="22" />
     <g
-       id="g2436"
+       id="xfce-system-exit-g2436"
        transform="matrix(0.3835025,0,0,0.3835025,60.667875,9.736622)">
       <linearGradient
          y2="-10.53"
@@ -301,13 +301,13 @@
          y1="-38.810001"
          x1="87.830002"
          gradientUnits="userSpaceOnUse"
-         id="gradient0">
+         id="xfce-system-exit-gradient0">
         <stop
-           id="stop2443"
+           id="xfce-system-exit-stop2443"
            stop-color="#f1c347"
            offset="0" />
         <stop
-           id="stop2445"
+           id="xfce-system-exit-stop2445"
            stop-color="#d29a05"
            offset="1" />
       </linearGradient>
@@ -317,13 +317,13 @@
          y1="-78.68"
          x1="7.5500002"
          gradientUnits="userSpaceOnUse"
-         id="gradient1">
+         id="xfce-system-exit-gradient1">
         <stop
-           id="stop2450"
+           id="xfce-system-exit-stop2450"
            stop-color="#fff0c7"
            offset="0" />
         <stop
-           id="stop2452"
+           id="xfce-system-exit-stop2452"
            stop-color="#ffd35b"
            offset="1" />
       </linearGradient>
@@ -333,13 +333,13 @@
          y1="-18.040001"
          x1="43.919998"
          gradientUnits="userSpaceOnUse"
-         id="gradient2">
+         id="xfce-system-exit-gradient2">
         <stop
-           id="stop2457"
+           id="xfce-system-exit-stop2457"
            stop-color="#896402"
            offset="0" />
         <stop
-           id="stop2459"
+           id="xfce-system-exit-stop2459"
            stop-color="#bf8c00"
            offset="1" />
       </linearGradient>
@@ -349,61 +349,61 @@
          y1="-62"
          x1="13"
          gradientUnits="userSpaceOnUse"
-         id="gradient3">
+         id="xfce-system-exit-gradient3">
         <stop
-           id="stop2464"
+           id="xfce-system-exit-stop2464"
            stop-color="#c7ba91"
            offset="0.0823" />
         <stop
-           id="stop2466"
+           id="xfce-system-exit-stop2466"
            stop-color="#9b8e60"
            offset="0.0823" />
         <stop
-           id="stop2468"
+           id="xfce-system-exit-stop2468"
            stop-color="#9b8e60"
            offset="0.2235" />
         <stop
-           id="stop2470"
+           id="xfce-system-exit-stop2470"
            stop-color="#c7ba91"
            offset="0.2274" />
         <stop
-           id="stop2472"
+           id="xfce-system-exit-stop2472"
            stop-color="#c7ba91"
            offset="0.3568" />
         <stop
-           id="stop2474"
+           id="xfce-system-exit-stop2474"
            stop-color="#9b8e60"
            offset="0.3568" />
         <stop
-           id="stop2476"
+           id="xfce-system-exit-stop2476"
            stop-color="#9b8e60"
            offset="0.4941" />
         <stop
-           id="stop2478"
+           id="xfce-system-exit-stop2478"
            stop-color="#c7ba91"
            offset="0.4941" />
         <stop
-           id="stop2480"
+           id="xfce-system-exit-stop2480"
            stop-color="#c7ba91"
            offset="0.6352" />
         <stop
-           id="stop2482"
+           id="xfce-system-exit-stop2482"
            stop-color="#9b8e60"
            offset="0.6352" />
         <stop
-           id="stop2484"
+           id="xfce-system-exit-stop2484"
            stop-color="#9b8e60"
            offset="0.7764" />
         <stop
-           id="stop2486"
+           id="xfce-system-exit-stop2486"
            stop-color="#c7ba91"
            offset="0.7764" />
         <stop
-           id="stop2488"
+           id="xfce-system-exit-stop2488"
            stop-color="#c7ba91"
            offset="0.9176" />
         <stop
-           id="stop2490"
+           id="xfce-system-exit-stop2490"
            stop-color="#9b8e60"
            offset="0.9215" />
       </linearGradient>
@@ -413,13 +413,13 @@
          y1="-37.009998"
          x1="91.290001"
          gradientUnits="userSpaceOnUse"
-         id="gradient4">
+         id="xfce-system-exit-gradient4">
         <stop
-           id="stop2495"
+           id="xfce-system-exit-stop2495"
            stop-color="#ff0606"
            offset="0" />
         <stop
-           id="stop2497"
+           id="xfce-system-exit-stop2497"
            stop-color="#c60505"
            offset="1" />
       </linearGradient>
@@ -429,13 +429,13 @@
          cy="0"
          cx="0"
          gradientUnits="userSpaceOnUse"
-         id="gradient5">
+         id="xfce-system-exit-gradient5">
         <stop
-           id="stop2506"
+           id="xfce-system-exit-stop2506"
            stop-color="#ccdae5"
            offset="0" />
         <stop
-           id="stop2508"
+           id="xfce-system-exit-stop2508"
            stop-color="#5b6b75"
            offset="1" />
       </radialGradient>
@@ -445,13 +445,13 @@
          cy="0"
          cx="0"
          gradientUnits="userSpaceOnUse"
-         id="gradient6">
+         id="xfce-system-exit-gradient6">
         <stop
-           id="stop2513"
+           id="xfce-system-exit-stop2513"
            stop-color="#f8fcff"
            offset="0" />
         <stop
-           id="stop2515"
+           id="xfce-system-exit-stop2515"
            stop-color="#849199"
            offset="1" />
       </radialGradient>
@@ -461,13 +461,13 @@
          cy="0"
          cx="0"
          gradientUnits="userSpaceOnUse"
-         id="gradient7">
+         id="xfce-system-exit-gradient7">
         <stop
-           id="stop2522"
+           id="xfce-system-exit-stop2522"
            stop-color="#ffdcac"
            offset="0" />
         <stop
-           id="stop2524"
+           id="xfce-system-exit-stop2524"
            stop-color="#784803"
            offset="1" />
       </radialGradient>

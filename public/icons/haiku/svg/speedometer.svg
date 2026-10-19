@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<svg version="1.1" width="64" height="64" color-interpolation="linearRGB"
+<svg viewBox="0 0 64 64" version="1.1" width="64" height="64" color-interpolation="linearRGB"
      xmlns:svg="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg">
  <g>
   <path style="fill:#010101; fill-opacity:0.3843"
@@ -53,11 +53,11 @@
   <path style="fill:none; stroke:#d2d7cf; stroke-width:3.3289; stroke-linecap:square"
         d="M32.35 8.62C45.41 8.62 55.65 18.88 55.65 31.93C55.65 44.97 45.41 55.23 32.35 55.23C19.3 55.23 9.05 44.97 9.05 31.93C9.05 18.88 19.3 8.62 32.35 8.62z"
   />
-  <linearGradient id="gradient0" gradientUnits="userSpaceOnUse" x1="106.78" y1="-13.66" x2="106.78" y2="56.63">
+  <linearGradient id="speedometer-gradient0" gradientUnits="userSpaceOnUse" x1="106.78" y1="-13.66" x2="106.78" y2="56.63">
    <stop offset="0" stop-color="#80ff80"/>
    <stop offset="1" stop-color="#00b200"/>
   </linearGradient>
-  <path style="fill:url(#gradient0)"
+  <path style="fill:url(#speedometer-gradient0)"
         d="M29.02 28.6L47.33 16.94L35.69 35.25L27.36 36.92L29.02 28.6z"
   />
   <path style="fill:none; stroke:#005900; stroke-width:3.3691; stroke-linecap:square"

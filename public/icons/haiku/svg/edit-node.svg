@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<svg version="1.1" width="64" height="64" color-interpolation="linearRGB"
+<svg viewBox="0 0 64 64" version="1.1" width="64" height="64" color-interpolation="linearRGB"
      xmlns:svg="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg">
  <g>
   <path style="fill:none; stroke:#005900; stroke-width:5; stroke-linecap:round; stroke-linejoin:round"
@@ -37,11 +37,11 @@
         d="M54.09 50.04C54.09 50.04 54.09 34.96 54.09 30.99C54.09 27.82 49.34 22.14 47.95 22.33C45.5 22.59 50.55 28.43 48.75 28.43C46.98 28.43 43.41 18.87 39.89 18.87C36.35 18.87 41.68 26.45 39.91 26.45C38.14 26.45 33.04 18.87 29.53 18.87C26.46 18.87 32.81 27.53 31.07 27.53C30.09 27.53 25.75 25.67 22.2 19.91C19.72 15.84 16.27 8.48 12.36 8.48C8.59 8.48 13.45 17 15.82 21.38C18.19 25.8 28 43.12 28 43.12C28 43.12 16.18 36.19 12.64 36.19C10.86 36.19 8.04 36.95 8.04 38.94C8.04 41.38 11.11 41.15 13.35 42.43C16.88 44.42 24.93 46.57 29.53 55.23"
         transform="matrix(0.665,0,0,0.6831,21.5973,20.6498)"
   />
-  <radialGradient id="gradient0" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="64" gradientTransform="matrix(0.3854,0.6892,-0.5183,0.2898,21.1069,25.2405)">
+  <radialGradient id="edit-node-gradient0" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="64" gradientTransform="matrix(0.3854,0.6892,-0.5183,0.2898,21.1069,25.2405)">
    <stop offset="0" stop-color="#fff2d9"/>
    <stop offset="1" stop-color="#ffd499"/>
   </radialGradient>
-  <path style="fill:url(#gradient0)"
+  <path style="fill:url(#edit-node-gradient0)"
         d="M15.82 21.38C18.19 25.8 28 43.12 28 43.12C28 43.12 16.18 36.19 12.64 36.19C10.86 36.19 8.04 36.95 8.04 38.94C8.04 41.38 11.11 41.15 13.35 42.43C16.88 44.42 24.93 46.57 29.53 55.23C29.53 55.23 38.74 56.97 43.35 55.23C49.93 52.72 54.09 50.04 54.09 50.04C54.09 50.04 54.09 34.96 54.09 30.99C54.09 27.82 49.34 22.14 47.95 22.33C45.5 22.59 50.55 28.43 48.75 28.43C46.98 28.43 43.41 18.87 39.89 18.87C36.35 18.87 41.68 26.45 39.91 26.45C38.14 26.45 33.04 18.87 29.53 18.87C26.46 18.87 32.81 27.53 31.07 27.53C30.09 27.53 25.75 25.67 22.2 19.91C19.72 15.84 16.27 8.48 12.36 8.48C8.59 8.48 13.45 17 15.82 21.38V21.38V21.38z"
         transform="matrix(0.665,0,0,0.6831,21.5973,20.6498)"
   />

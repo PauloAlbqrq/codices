@@ -1,24 +1,24 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<svg version="1.1" width="64" height="64" color-interpolation="linearRGB"
+<svg viewBox="0 0 64 64" version="1.1" width="64" height="64" color-interpolation="linearRGB"
      xmlns:svg="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg">
  <g>
   <path style="fill:none; stroke:#000000; stroke-width:4"
         d="M16 12C16 18 16 24 16 30C21.33 32.33 26.66 34.66 32 37C36 34 40 31 44 28C44 22 44 16 44 10C38.66 8.33 33.33 6.66 28 5C24 7.33 20 9.66 16 12V12V12z"
         transform="matrix(0.9062,0,0,0.9177,-6.6875,19.2326)"
   />
-  <linearGradient id="gradient0" gradientUnits="userSpaceOnUse" x1="10.76" y1="-18.89" x2="43.62" y2="2.89">
+  <linearGradient id="q4wine-gradient0" gradientUnits="userSpaceOnUse" x1="10.76" y1="-18.89" x2="43.62" y2="2.89">
    <stop offset="0" stop-color="#c6d7f5"/>
    <stop offset="1" stop-color="#6b94dd"/>
   </linearGradient>
-  <path style="fill:url(#gradient0)"
+  <path style="fill:url(#q4wine-gradient0)"
         d="M16 12C16 18 16 24 16 30C21.33 32.33 26.66 34.66 32 37C32 30.66 32 24.33 32 18C26.66 16 21.33 14 16 12V12V12z"
         transform="matrix(0.9062,0,0,0.9177,-6.6875,19.2326)"
   />
-  <linearGradient id="gradient1" gradientUnits="userSpaceOnUse" x1="12.93" y1="-1.93" x2="52.06" y2="14.44">
+  <linearGradient id="q4wine-gradient1" gradientUnits="userSpaceOnUse" x1="12.93" y1="-1.93" x2="52.06" y2="14.44">
    <stop offset="0" stop-color="#a9c2f1"/>
    <stop offset="1" stop-color="#9ec2ff"/>
   </linearGradient>
-  <path style="fill:url(#gradient1)"
+  <path style="fill:url(#q4wine-gradient1)"
         d="M16 12C21.33 14 26.66 16 32 18C36 15.33 40 12.66 44 10C38.66 8.33 33.33 6.66 28 5C24 7.33 20 9.66 16 12V12V12z"
         transform="matrix(0.9062,0,0,0.9177,-6.6875,19.2326)"
   />
@@ -30,19 +30,19 @@
         d="M16 12C16 18 16 24 16 30C21.33 32.33 26.66 34.66 32 37C36 34 40 31 44 28C44 22 44 16 44 10C38.66 8.33 33.33 6.66 28 5C24 7.33 20 9.66 16 12V12V12z"
         transform="matrix(0.9062,0,0,0.9177,14.3125,28.2326)"
   />
-  <linearGradient id="gradient2" gradientUnits="userSpaceOnUse" x1="10.76" y1="-18.89" x2="43.62" y2="2.89">
+  <linearGradient id="q4wine-gradient2" gradientUnits="userSpaceOnUse" x1="10.76" y1="-18.89" x2="43.62" y2="2.89">
    <stop offset="0" stop-color="#c6d7f5"/>
    <stop offset="1" stop-color="#6b94dd"/>
   </linearGradient>
-  <path style="fill:url(#gradient2)"
+  <path style="fill:url(#q4wine-gradient2)"
         d="M16 12C16 18 16 24 16 30C21.33 32.33 26.66 34.66 32 37C32 30.66 32 24.33 32 18C26.66 16 21.33 14 16 12V12V12z"
         transform="matrix(0.9062,0,0,0.9177,14.3125,28.2326)"
   />
-  <linearGradient id="gradient3" gradientUnits="userSpaceOnUse" x1="12.93" y1="-1.93" x2="52.06" y2="14.44">
+  <linearGradient id="q4wine-gradient3" gradientUnits="userSpaceOnUse" x1="12.93" y1="-1.93" x2="52.06" y2="14.44">
    <stop offset="0" stop-color="#a9c2f1"/>
    <stop offset="1" stop-color="#9ec2ff"/>
   </linearGradient>
-  <path style="fill:url(#gradient3)"
+  <path style="fill:url(#q4wine-gradient3)"
         d="M16 12C21.33 14 26.66 16 32 18C36 15.33 40 12.66 44 10C38.66 8.33 33.33 6.66 28 5C24 7.33 20 9.66 16 12V12V12z"
         transform="matrix(0.9062,0,0,0.9177,14.3125,28.2326)"
   />
@@ -54,19 +54,19 @@
         d="M16 12C16 18 16 24 16 30C21.33 32.33 26.66 34.66 32 37C36 34 40 31 44 28C44 22 44 16 44 10C38.66 8.33 33.33 6.66 28 5C24 7.33 20 9.66 16 12V12V12z"
         transform="matrix(0.875,0,0,0.8354,-6.25,-0.5347)"
   />
-  <linearGradient id="gradient4" gradientUnits="userSpaceOnUse" x1="10.76" y1="-18.89" x2="43.62" y2="2.89">
+  <linearGradient id="q4wine-gradient4" gradientUnits="userSpaceOnUse" x1="10.76" y1="-18.89" x2="43.62" y2="2.89">
    <stop offset="0" stop-color="#c6d7f5"/>
    <stop offset="1" stop-color="#6b94dd"/>
   </linearGradient>
-  <path style="fill:url(#gradient4)"
+  <path style="fill:url(#q4wine-gradient4)"
         d="M16 12C16 18 16 24 16 30C21.33 32.33 26.66 34.66 32 37C32 30.66 32 24.33 32 18C26.66 16 21.33 14 16 12V12V12z"
         transform="matrix(0.875,0,0,0.8354,-6.25,-0.5347)"
   />
-  <linearGradient id="gradient5" gradientUnits="userSpaceOnUse" x1="12.93" y1="-1.93" x2="52.06" y2="14.44">
+  <linearGradient id="q4wine-gradient5" gradientUnits="userSpaceOnUse" x1="12.93" y1="-1.93" x2="52.06" y2="14.44">
    <stop offset="0" stop-color="#a9c2f1"/>
    <stop offset="1" stop-color="#9ec2ff"/>
   </linearGradient>
-  <path style="fill:url(#gradient5)"
+  <path style="fill:url(#q4wine-gradient5)"
         d="M16 12C21.33 14 26.66 16 32 18C36 15.33 40 12.66 44 10C38.66 8.33 33.33 6.66 28 5C24 7.33 20 9.66 16 12V12V12z"
         transform="matrix(0.875,0,0,0.8354,-6.25,-0.5347)"
   />
@@ -78,19 +78,19 @@
         d="M16 12C16 18 16 24 16 30C21.33 32.33 26.66 34.66 32 37C36 34 40 31 44 28C44 22 44 16 44 10C38.66 8.33 33.33 6.66 28 5C24 7.33 20 9.66 16 12V12V12z"
         transform="matrix(0.9062,0,0,0.8903,14.3125,6.3101)"
   />
-  <linearGradient id="gradient6" gradientUnits="userSpaceOnUse" x1="10.76" y1="-18.89" x2="43.62" y2="2.89">
+  <linearGradient id="q4wine-gradient6" gradientUnits="userSpaceOnUse" x1="10.76" y1="-18.89" x2="43.62" y2="2.89">
    <stop offset="0" stop-color="#c6d7f5"/>
    <stop offset="1" stop-color="#6b94dd"/>
   </linearGradient>
-  <path style="fill:url(#gradient6)"
+  <path style="fill:url(#q4wine-gradient6)"
         d="M16 12C16 18 16 24 16 30C21.33 32.33 26.66 34.66 32 37C32 30.66 32 24.33 32 18C26.66 16 21.33 14 16 12V12V12z"
         transform="matrix(0.9062,0,0,0.8903,14.3125,6.3101)"
   />
-  <linearGradient id="gradient7" gradientUnits="userSpaceOnUse" x1="12.93" y1="-1.93" x2="52.06" y2="14.44">
+  <linearGradient id="q4wine-gradient7" gradientUnits="userSpaceOnUse" x1="12.93" y1="-1.93" x2="52.06" y2="14.44">
    <stop offset="0" stop-color="#a9c2f1"/>
    <stop offset="1" stop-color="#9ec2ff"/>
   </linearGradient>
-  <path style="fill:url(#gradient7)"
+  <path style="fill:url(#q4wine-gradient7)"
         d="M16 12C21.33 14 26.66 16 32 18C36 15.33 40 12.66 44 10C38.66 8.33 33.33 6.66 28 5C24 7.33 20 9.66 16 12V12V12z"
         transform="matrix(0.9062,0,0,0.8903,14.3125,6.3101)"
   />

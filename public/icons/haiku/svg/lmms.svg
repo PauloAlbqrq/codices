@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<svg version="1.1" width="64" height="64" color-interpolation="linearRGB"
+<svg viewBox="0 0 64 64" version="1.1" width="64" height="64" color-interpolation="linearRGB"
      xmlns:svg="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg">
  <g>
   <path style="fill:none; stroke:#000000; stroke-width:4"
         d="M4.92 4.92H60.05V60.05H4.92V4.92z"
         transform="matrix(1,0,0,1,-1,-1)"
   />
-  <linearGradient id="gradient0" gradientUnits="userSpaceOnUse" x1="35.15" y1="40.39" x2="56.09" y2="40.39">
+  <linearGradient id="lmms-gradient0" gradientUnits="userSpaceOnUse" x1="35.15" y1="40.39" x2="56.09" y2="40.39">
    <stop offset="0" stop-color="#27ab5f"/>
    <stop offset="1" stop-color="#249a56"/>
   </linearGradient>
-  <path style="fill:url(#gradient0)"
+  <path style="fill:url(#lmms-gradient0)"
         d="M6.14 6.14H59.31V59.31H6.14V6.14z"
         transform="matrix(1.0188,0,0,1.0188,-2.1157,-2.1157)"
   />

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<svg
+<svg viewBox="0 0 64 64"
    xmlns:dc="http://purl.org/dc/elements/1.1/"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
@@ -11,13 +11,13 @@
    width="64"
    height="64"
    color-interpolation="linearRGB"
-   id="svg2"
+   id="down-svg2"
    sodipodi:version="0.32"
    inkscape:version="0.46"
    sodipodi:docname="go-up.svg"
    inkscape:output_extension="org.inkscape.output.svg.inkscape">
   <metadata
-     id="metadata33">
+     id="down-metadata33">
     <rdf:RDF>
       <cc:Work
          rdf:about="">
@@ -28,14 +28,14 @@
     </rdf:RDF>
   </metadata>
   <defs
-     id="defs31">
+     id="down-defs31">
     <inkscape:perspective
        sodipodi:type="inkscape:persp3d"
        inkscape:vp_x="0 : 32 : 1"
        inkscape:vp_y="0 : 1000 : 0"
        inkscape:vp_z="64 : 32 : 1"
        inkscape:persp3d-origin="32 : 21.333333 : 1"
-       id="perspective35" />
+       id="down-perspective35" />
   </defs>
   <sodipodi:namedview
      inkscape:window-height="667"
@@ -48,7 +48,7 @@
      borderopacity="1.0"
      bordercolor="#666666"
      pagecolor="#ffffff"
-     id="base"
+     id="down-base"
      showgrid="false"
      inkscape:zoom="7.28125"
      inkscape:cx="32"
@@ -57,34 +57,34 @@
      inkscape:window-y="26"
      inkscape:current-layer="svg2" />
   <g
-     id="g4"
+     id="down-g4"
      transform="matrix(1,0,0,-1,0,56.99)">
     <path
        style="fill:#010101;fill-opacity:0.29010004"
        d="M 30.99,13 L 45,27.99 L 38,27.99 L 38,43.99 L 24,43.99 L 24,27.99 L 17,27.99 L 30.99,13 z"
        transform="translate(3,1)"
-       id="path6" />
+       id="down-path6" />
     <path
        style="fill:#010101;fill-opacity:0.29010004"
        d="M 30.99,13 L 45,27.99 L 38,27.99 L 38,43.99 L 24,43.99 L 24,27.99 L 17,27.99 L 30.99,13 z"
        transform="translate(3,1)"
-       id="path8" />
+       id="down-path8" />
     <path
        style="fill:#010101;fill-opacity:0.29010004"
        d="M 30.99,13 L 45,27.99 L 38,27.99 L 38,43.99 L 24,43.99 L 24,27.99 L 17,27.99 L 30.99,13 z"
        transform="translate(3,1)"
-       id="path10" />
+       id="down-path10" />
     <path
        style="fill:#010101;fill-opacity:0.29010004"
        d="M 30.99,13 L 45,27.99 L 38,27.99 L 38,43.99 L 24,43.99 L 24,27.99 L 17,27.99 L 30.99,13 z"
        transform="translate(3,1)"
-       id="path12" />
+       id="down-path12" />
     <path
        style="fill:none;stroke:#000000;stroke-width:4"
        d="M 30.99,13 L 45,27.99 L 38,27.99 L 38,43.99 L 24,43.99 L 24,27.99 L 17,27.99 L 30.99,13 z"
-       id="path14" />
+       id="down-path14" />
     <linearGradient
-       id="gradient0"
+       id="down-gradient0"
        gradientUnits="userSpaceOnUse"
        x1="38.700001"
        y1="-24.700001"
@@ -93,18 +93,18 @@
       <stop
          offset="0"
          stop-color="#ffd789"
-         id="stop17" />
+         id="down-stop17" />
       <stop
          offset="1"
          stop-color="#e08606"
-         id="stop19" />
+         id="down-stop19" />
     </linearGradient>
     <path
-       style="fill:url(#gradient0)"
+       style="fill:url(#down-gradient0)"
        d="M 30.99,13 L 45,27.99 L 38,27.99 L 38,43.99 L 24,43.99 L 24,27.99 L 17,27.99 L 30.99,13 z"
-       id="path21" />
+       id="down-path21" />
     <linearGradient
-       id="gradient1"
+       id="down-gradient1"
        gradientUnits="userSpaceOnUse"
        x1="59.509998"
        y1="-20.74"
@@ -113,15 +113,15 @@
       <stop
          offset="0"
          stop-color="#ffbf44"
-         id="stop24" />
+         id="down-stop24" />
       <stop
          offset="1"
          stop-color="#ff9806"
-         id="stop26" />
+         id="down-stop26" />
     </linearGradient>
     <path
-       style="fill:url(#gradient1)"
+       style="fill:url(#down-gradient1)"
        d="M 30.99,13 L 45,27.99 L 38,27.99 L 38,43.99 L 24,43.99 L 24,27.99 L 17,27.99 L 30.99,13 z"
-       id="path28" />
+       id="down-path28" />
   </g>
 </svg>

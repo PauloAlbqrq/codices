@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<svg version="1.1" width="64" height="64" color-interpolation="linearRGB"
+<svg viewBox="0 0 64 64" version="1.1" width="64" height="64" color-interpolation="linearRGB"
      xmlns:svg="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg">
  <g>
   <path style="fill:#000000"
@@ -14,11 +14,11 @@
         d="M2.05 49.53L7.2 47.55V13.51L2.05 15.5V49.53z"
         transform="matrix(0.9694,0,0,0.9844,0.0025,0.0024)"
   />
-  <linearGradient id="gradient0" gradientUnits="userSpaceOnUse" x1="27.22" y1="9.54" x2="13.82" y2="14.97">
+  <linearGradient id="calibre-viewer-gradient0" gradientUnits="userSpaceOnUse" x1="27.22" y1="9.54" x2="13.82" y2="14.97">
    <stop offset="0" stop-color="#ffffdc"/>
    <stop offset="1" stop-color="#f2f2da"/>
   </linearGradient>
-  <path style="fill:url(#gradient0)"
+  <path style="fill:url(#calibre-viewer-gradient0)"
         d="M22.92 11.32C24.61 12.03 27.31 12.3 27.31 12.3L9.26 19.36C5.28 19.21 3.88 18.42 2.74 16.63L20.77 9.57C20.77 9.57 21.37 10.68 22.92 11.32z"
         transform="matrix(0.9694,0,0,0.9844,0.0025,0.0024)"
   />
@@ -34,11 +34,11 @@
         d="M9.53 52.63L10.8 52.14C10.8 52.14 10.8 51.85 11.11 51.73C11.38 51.63 12 51.69 12 51.69L14.67 50.66V16.61L9.53 18.59V52.63V52.63z"
         transform="matrix(0.9694,0,0,0.9844,0.0025,0.0024)"
   />
-  <linearGradient id="gradient1" gradientUnits="userSpaceOnUse" x1="10.69" y1="34.9" x2="12.08" y2="34.9">
+  <linearGradient id="calibre-viewer-gradient1" gradientUnits="userSpaceOnUse" x1="10.69" y1="34.9" x2="12.08" y2="34.9">
    <stop offset="0" stop-color="#8b1e00"/>
    <stop offset="1" stop-color="#e63d28"/>
   </linearGradient>
-  <path style="fill:url(#gradient1)"
+  <path style="fill:url(#calibre-viewer-gradient1)"
         d="M10.8 52.14C10.8 52.14 10.78 51.82 11.07 51.71C11.37 51.59 12 51.69 12 51.69V17.64C12 17.64 11.44 17.67 11.12 17.78C10.86 17.89 10.8 18.1 10.8 18.1V52.14z"
         transform="matrix(0.9694,0,0,0.9844,0.0025,0.0024)"
   />
@@ -70,11 +70,11 @@
         d="M6.36 18.85L24.38 11.79"
         transform="matrix(0.9694,0,0,0.9844,0.0025,0.0024)"
   />
-  <linearGradient id="gradient2" gradientUnits="userSpaceOnUse" x1="9.29" y1="33.92" x2="3.48" y2="33.81">
+  <linearGradient id="calibre-viewer-gradient2" gradientUnits="userSpaceOnUse" x1="9.29" y1="33.92" x2="3.48" y2="33.81">
    <stop offset="0" stop-color="#8b1e00"/>
    <stop offset="1" stop-color="#e63d28"/>
   </linearGradient>
-  <path style="fill:url(#gradient2)"
+  <path style="fill:url(#calibre-viewer-gradient2)"
         d="M1.55 49.08C2.6 51.9 6.04 52.96 9.53 52.63V18.59C5.46 18.82 2.66 17.58 1.55 15.05V49.08z"
         transform="matrix(0.9694,0,0,0.9844,0.0025,0.0024)"
   />
@@ -94,11 +94,11 @@
         d="M33.49 61.83L33.62 63.3L63.52 56.41V44.97L55.3 39.9L54.82 46.69L33.49 61.83z"
         transform="matrix(0.9694,0,0,0.9844,1.9414,0.9868)"
   />
-  <linearGradient id="gradient3" gradientUnits="userSpaceOnUse" x1="44.52" y1="4.04" x2="27.68" y2="10.85">
+  <linearGradient id="calibre-viewer-gradient3" gradientUnits="userSpaceOnUse" x1="44.52" y1="4.04" x2="27.68" y2="10.85">
    <stop offset="0" stop-color="#ffffdc"/>
    <stop offset="1" stop-color="#f2f2da"/>
   </linearGradient>
-  <path style="fill:url(#gradient3)"
+  <path style="fill:url(#calibre-viewer-gradient3)"
         d="M39.12 6.27C41.24 7.17 44.62 7.5 44.62 7.5L21.98 16.37C16.97 16.17 15.19 15.19 13.78 12.95L36.43 4.08C36.43 4.08 37.16 5.46 39.12 6.27z"
         transform="matrix(0.9694,0,0,0.9844,0.0025,0.0024)"
   />
@@ -114,11 +114,11 @@
         d="M22.29 58.16L23.9 57.54C23.9 57.54 23.88 57.19 24.27 57.02C24.61 56.91 25.38 56.99 25.38 56.99L28.75 55.69V12.93L22.29 15.41V58.16z"
         transform="matrix(0.9694,0,0,0.9844,0.0025,0.0024)"
   />
-  <linearGradient id="gradient4" gradientUnits="userSpaceOnUse" x1="21.68" y1="35.9" x2="26" y2="35.9">
+  <linearGradient id="calibre-viewer-gradient4" gradientUnits="userSpaceOnUse" x1="21.68" y1="35.9" x2="26" y2="35.9">
    <stop offset="0" stop-color="#0c3950"/>
    <stop offset="1" stop-color="#02668c"/>
   </linearGradient>
-  <path style="fill:url(#gradient4)"
+  <path style="fill:url(#calibre-viewer-gradient4)"
         d="M23.9 57.54C23.9 57.54 23.86 57.15 24.24 57C24.6 56.88 25.39 57 25.39 57V14.23C25.39 14.23 24.7 14.25 24.31 14.41C23.97 14.53 23.9 14.8 23.9 14.8V57.54z"
         transform="matrix(0.9694,0,0,0.9844,0.0025,0.0024)"
   />
@@ -150,11 +150,11 @@
         d="M18.31 15.73L40.97 6.87"
         transform="matrix(0.9694,0,0,0.9844,0.0025,0.0024)"
   />
-  <linearGradient id="gradient5" gradientUnits="userSpaceOnUse" x1="22" y1="34.67" x2="14.69" y2="34.52">
+  <linearGradient id="calibre-viewer-gradient5" gradientUnits="userSpaceOnUse" x1="22" y1="34.67" x2="14.69" y2="34.52">
    <stop offset="0" stop-color="#0c3950"/>
    <stop offset="1" stop-color="#02668c"/>
   </linearGradient>
-  <path style="fill:url(#gradient5)"
+  <path style="fill:url(#calibre-viewer-gradient5)"
         d="M12.26 53.72C13.59 57.24 17.91 58.57 22.29 58.16V15.41C17.17 15.68 13.66 14.13 12.26 10.97V53.72z"
         transform="matrix(0.9694,0,0,0.9844,0.0025,0.0024)"
   />
@@ -170,11 +170,11 @@
         d="M26.64 58.66L32.74 56.31V15.93L26.64 18.27V58.66z"
         transform="matrix(0.9694,0,0,0.9844,0.0025,0.0024)"
   />
-  <linearGradient id="gradient6" gradientUnits="userSpaceOnUse" x1="54.63" y1="11.31" x2="39.66" y2="17.37">
+  <linearGradient id="calibre-viewer-gradient6" gradientUnits="userSpaceOnUse" x1="54.63" y1="11.31" x2="39.66" y2="17.37">
    <stop offset="0" stop-color="#ffffdc"/>
    <stop offset="1" stop-color="#f2f2da"/>
   </linearGradient>
-  <path style="fill:url(#gradient6)"
+  <path style="fill:url(#calibre-viewer-gradient6)"
         d="M51.4 13.32C53.42 14.17 54.55 14 54.55 14L33.17 22.37C28.45 22.19 28.82 21.74 27.47 19.62L48.85 11.25C48.85 11.25 49.54 12.55 51.4 13.32z"
         transform="matrix(0.9694,0,0,0.9844,0.0025,0.0024)"
   />
@@ -190,11 +190,11 @@
         d="M33.49 61.83L35 61.25C35 61.25 34.99 60.92 35.35 60.76C35.67 60.64 36.4 60.72 36.4 60.72L39.56 59.5V19.11L33.49 21.46V61.83z"
         transform="matrix(0.9694,0,0,0.9844,0.0025,0.0024)"
   />
-  <linearGradient id="gradient7" gradientUnits="userSpaceOnUse" x1="32.89" y1="40.81" x2="36.98" y2="40.81">
+  <linearGradient id="calibre-viewer-gradient7" gradientUnits="userSpaceOnUse" x1="32.89" y1="40.81" x2="36.98" y2="40.81">
    <stop offset="0" stop-color="#0c5344"/>
    <stop offset="1" stop-color="#028668"/>
   </linearGradient>
-  <path style="fill:url(#gradient7)"
+  <path style="fill:url(#calibre-viewer-gradient7)"
         d="M35 61.25C35 61.25 34.96 60.88 35.31 60.74C35.65 60.62 36.4 60.73 36.4 60.73V20.35C36.4 20.35 35.74 20.37 35.38 20.5C35.04 20.63 35 20.87 35 20.87V61.25V61.25z"
         transform="matrix(0.9694,0,0,0.9844,0.0025,0.0024)"
   />
@@ -218,11 +218,11 @@
         d="M30.83 21.41L51.4 13.36"
         transform="matrix(0.9694,0,0,0.9844,0.0025,0.0024)"
   />
-  <linearGradient id="gradient8" gradientUnits="userSpaceOnUse" x1="33.3" y1="39.87" x2="27.82" y2="39.76">
+  <linearGradient id="calibre-viewer-gradient8" gradientUnits="userSpaceOnUse" x1="33.3" y1="39.87" x2="27.82" y2="39.76">
    <stop offset="0" stop-color="#0c5344"/>
    <stop offset="1" stop-color="#028668"/>
   </linearGradient>
-  <path style="fill:url(#gradient8)"
+  <path style="fill:url(#calibre-viewer-gradient8)"
         d="M26.03 58.13C27.28 61.46 29.35 62.23 33.49 61.83V21.46C28.64 21.73 27.36 20.74 26.03 17.74V58.13z"
         transform="matrix(0.9694,0,0,0.9844,0.0025,0.0024)"
   />

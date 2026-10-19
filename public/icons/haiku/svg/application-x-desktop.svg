@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<svg
+<svg viewBox="0 0 64 64"
    xmlns:a="http://ns.adobe.com/AdobeSVGViewerExtensions/3.0/"
    xmlns:dc="http://purl.org/dc/elements/1.1/"
    xmlns:cc="http://creativecommons.org/ns#"
@@ -13,13 +13,13 @@
    width="64"
    height="64"
    color-interpolation="linearRGB"
-   id="svg2"
+   id="application-x-desktop-svg2"
    sodipodi:version="0.32"
    inkscape:version="0.48.3.1 r9886"
    sodipodi:docname="desktop-file.svg"
    inkscape:output_extension="org.inkscape.output.svg.inkscape">
   <metadata
-     id="metadata31">
+     id="application-x-desktop-metadata31">
     <rdf:RDF>
       <cc:Work
          rdf:about="">
@@ -31,30 +31,30 @@
     </rdf:RDF>
   </metadata>
   <defs
-     id="defs29">
+     id="application-x-desktop-defs29">
     <inkscape:perspective
        sodipodi:type="inkscape:persp3d"
        inkscape:vp_x="0 : 32 : 1"
        inkscape:vp_y="0 : 1000 : 0"
        inkscape:vp_z="64 : 32 : 1"
        inkscape:persp3d-origin="32 : 21.333333 : 1"
-       id="perspective33" />
+       id="application-x-desktop-perspective33" />
     <inkscape:perspective
-       id="perspective35"
+       id="application-x-desktop-perspective35"
        inkscape:persp3d-origin="32 : 21.333333 : 1"
        inkscape:vp_z="64 : 32 : 1"
        inkscape:vp_y="0 : 1000 : 0"
        inkscape:vp_x="0 : 32 : 1"
        sodipodi:type="inkscape:persp3d" />
     <inkscape:perspective
-       id="perspective3281"
+       id="application-x-desktop-perspective3281"
        inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
        inkscape:vp_z="1 : 0.5 : 1"
        inkscape:vp_y="0 : 1000 : 0"
        inkscape:vp_x="0 : 0.5 : 1"
        sodipodi:type="inkscape:persp3d" />
     <linearGradient
-       id="aigrd5"
+       id="application-x-desktop-aigrd5"
        gradientUnits="userSpaceOnUse"
        x1="23.252001"
        y1="16.747601"
@@ -63,16 +63,16 @@
       <stop
          offset="0"
          style="stop-color:#D2D2D2"
-         id="stop47" />
+         id="application-x-desktop-stop47" />
       <stop
          offset="1"
          style="stop-color:#EDEDED"
-         id="stop49" />
+         id="application-x-desktop-stop49" />
     </linearGradient>
     <linearGradient
        inkscape:collect="always"
        xlink:href="#aigrd5"
-       id="linearGradient3373"
+       id="application-x-desktop-linearGradient3373"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(1.25,0,0,1.25,-9.3421592,-18.152026)"
        x1="23.252001"
@@ -82,7 +82,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#aigrd5"
-       id="linearGradient3963"
+       id="application-x-desktop-linearGradient3963"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(1.25,0,0,1.25,3.4999998,-17.625)"
        x1="23.252001"
@@ -90,7 +90,7 @@
        x2="39.501301"
        y2="44.9753" />
     <inkscape:perspective
-       id="perspective4906"
+       id="application-x-desktop-perspective4906"
        inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
        inkscape:vp_z="1 : 0.5 : 1"
        inkscape:vp_y="0 : 1000 : 0"
@@ -100,7 +100,7 @@
        gradientTransform="matrix(1.318488,0,0,1.318488,-22.1264,-6.241691)"
        gradientUnits="userSpaceOnUse"
        xlink:href="#linearGradient6468"
-       id="radialGradient4363"
+       id="application-x-desktop-radialGradient4363"
        fy="19.597878"
        fx="69.473244"
        r="3.5153139"
@@ -110,7 +110,7 @@
        gradientTransform="matrix(1.77275,0,0,1.29668,-16.3404,-6.615959)"
        gradientUnits="userSpaceOnUse"
        xlink:href="#linearGradient6500"
-       id="radialGradient4354"
+       id="application-x-desktop-radialGradient4354"
        fy="22.300018"
        fx="18.557627"
        r="19.2292"
@@ -120,7 +120,7 @@
        gradientTransform="translate(-3.836549,0.345971)"
        gradientUnits="userSpaceOnUse"
        xlink:href="#linearGradient6482"
-       id="linearGradient4351"
+       id="application-x-desktop-linearGradient4351"
        y2="30.293064"
        x2="21.213203"
        y1="28.083355"
@@ -128,7 +128,7 @@
     <linearGradient
        gradientUnits="userSpaceOnUse"
        xlink:href="#linearGradient8534"
-       id="linearGradient4330"
+       id="application-x-desktop-linearGradient4330"
        y2="30.985245"
        x2="24.328892"
        y1="30.543303"
@@ -137,7 +137,7 @@
        gradientTransform="matrix(0.916159,0.09318684,-0.108765,1.069309,3.253668,-3.029272)"
        gradientUnits="userSpaceOnUse"
        xlink:href="#linearGradient8542"
-       id="radialGradient8548"
+       id="application-x-desktop-radialGradient8548"
        fy="25.271027"
        fx="6.0242186"
        r="4.8310289"
@@ -146,7 +146,7 @@
     <linearGradient
        gradientUnits="userSpaceOnUse"
        xlink:href="#linearGradient8524"
-       id="linearGradient8530"
+       id="application-x-desktop-linearGradient8530"
        y2="46.98568"
        x2="39.524544"
        y1="19.110678"
@@ -155,7 +155,7 @@
        gradientTransform="matrix(1,0,0,0.284247,0,24.29088)"
        gradientUnits="userSpaceOnUse"
        xlink:href="#linearGradient6492"
-       id="radialGradient6498"
+       id="application-x-desktop-radialGradient6498"
        fy="33.9375"
        fx="23"
        r="18.25"
@@ -165,7 +165,7 @@
        gradientTransform="matrix(1.318488,0,0,1.318488,-22.1264,-6.241691)"
        gradientUnits="userSpaceOnUse"
        xlink:href="#linearGradient6468"
-       id="radialGradient6474"
+       id="application-x-desktop-radialGradient6474"
        fy="19.597878"
        fx="69.473244"
        r="3.5153139"
@@ -174,63 +174,63 @@
     <linearGradient
        gradientUnits="userSpaceOnUse"
        xlink:href="#linearGradient6452"
-       id="linearGradient6458"
+       id="application-x-desktop-linearGradient6458"
        y2="31.57"
        x2="5.9846287"
        y1="23.362427"
        x1="6.3051529" />
     <linearGradient
-       id="linearGradient6452">
+       id="application-x-desktop-linearGradient6452">
       <stop
-         id="stop6454"
+         id="application-x-desktop-stop6454"
          offset="0"
          style="stop-color:white;stop-opacity:1" />
       <stop
-         id="stop6456"
+         id="application-x-desktop-stop6456"
          offset="1"
          style="stop-color:white;stop-opacity:0" />
     </linearGradient>
     <linearGradient
-       id="linearGradient6468">
+       id="application-x-desktop-linearGradient6468">
       <stop
-         id="stop6470"
+         id="application-x-desktop-stop6470"
          offset="0"
          style="stop-color:white;stop-opacity:1" />
       <stop
-         id="stop6472"
+         id="application-x-desktop-stop6472"
          offset="1"
          style="stop-color:#b9b9b0;stop-opacity:1" />
     </linearGradient>
     <linearGradient
-       id="linearGradient6482">
+       id="application-x-desktop-linearGradient6482">
       <stop
-         id="stop6484"
+         id="application-x-desktop-stop6484"
          offset="0"
          style="stop-color:black;stop-opacity:1" />
       <stop
-         id="stop6486"
+         id="application-x-desktop-stop6486"
          offset="1"
          style="stop-color:black;stop-opacity:0" />
     </linearGradient>
     <linearGradient
-       id="linearGradient6492">
+       id="application-x-desktop-linearGradient6492">
       <stop
-         id="stop6494"
+         id="application-x-desktop-stop6494"
          offset="0"
          style="stop-color:black;stop-opacity:1" />
       <stop
-         id="stop6496"
+         id="application-x-desktop-stop6496"
          offset="1"
          style="stop-color:black;stop-opacity:0" />
     </linearGradient>
     <linearGradient
-       id="linearGradient6500">
+       id="application-x-desktop-linearGradient6500">
       <stop
-         id="stop6502"
+         id="application-x-desktop-stop6502"
          offset="0"
          style="stop-color:#857c63;stop-opacity:1" />
       <stop
-         id="stop6504"
+         id="application-x-desktop-stop6504"
          offset="1"
          style="stop-color:#221f19;stop-opacity:1" />
     </linearGradient>
@@ -238,27 +238,27 @@
        gradientTransform="translate(-49.30496,1.877723)"
        gradientUnits="userSpaceOnUse"
        xlink:href="#linearGradient6951"
-       id="linearGradient6957"
+       id="application-x-desktop-linearGradient6957"
        y2="11.182488"
        x2="27.753893"
        y1="19.239889"
        x1="37.017639" />
     <linearGradient
-       id="linearGradient6951">
+       id="application-x-desktop-linearGradient6951">
       <stop
-         id="stop6953"
+         id="application-x-desktop-stop6953"
          offset="0"
          style="stop-color:#6e3d09;stop-opacity:1" />
       <stop
-         id="stop6959"
+         id="application-x-desktop-stop6959"
          offset="0.24242425"
          style="stop-color:#ea8113;stop-opacity:1" />
       <stop
-         id="stop6961"
+         id="application-x-desktop-stop6961"
          offset="0.62121212"
          style="stop-color:#5c3307;stop-opacity:1" />
       <stop
-         id="stop6955"
+         id="application-x-desktop-stop6955"
          offset="1"
          style="stop-color:#e07c12;stop-opacity:1" />
     </linearGradient>
@@ -266,27 +266,27 @@
        gradientTransform="translate(-46.40695,-1.802856)"
        gradientUnits="userSpaceOnUse"
        xlink:href="#linearGradient6939"
-       id="linearGradient6945"
+       id="application-x-desktop-linearGradient6945"
        y2="33.438831"
        x2="23.109331"
        y1="30.001331"
        x1="19.394735" />
     <linearGradient
-       id="linearGradient6939">
+       id="application-x-desktop-linearGradient6939">
       <stop
-         id="stop6941"
+         id="application-x-desktop-stop6941"
          offset="0"
          style="stop-color:#bdbdbd;stop-opacity:1" />
       <stop
-         id="stop6947"
+         id="application-x-desktop-stop6947"
          offset="0.33333334"
          style="stop-color:#e2e2e2;stop-opacity:1" />
       <stop
-         id="stop6949"
+         id="application-x-desktop-stop6949"
          offset="0.66666669"
          style="stop-color:#a3a3a3;stop-opacity:1" />
       <stop
-         id="stop6943"
+         id="application-x-desktop-stop6943"
          offset="1"
          style="stop-color:#ddd;stop-opacity:1" />
     </linearGradient>
@@ -294,20 +294,20 @@
        gradientTransform="matrix(1.572694,0,0,1.532639,-55.36682,-21.35823)"
        gradientUnits="userSpaceOnUse"
        xlink:href="#linearGradient6963"
-       id="radialGradient6969"
+       id="application-x-desktop-radialGradient6969"
        fy="35.356506"
        fx="15.415101"
        r="7.5791559"
        cy="35.356506"
        cx="15.415101" />
     <linearGradient
-       id="linearGradient6963">
+       id="application-x-desktop-linearGradient6963">
       <stop
-         id="stop6965"
+         id="application-x-desktop-stop6965"
          offset="0"
          style="stop-color:#696969;stop-opacity:1" />
       <stop
-         id="stop6967"
+         id="application-x-desktop-stop6967"
          offset="1"
          style="stop-color:black;stop-opacity:1" />
     </linearGradient>
@@ -315,64 +315,64 @@
        gradientTransform="matrix(0.755165,0.395143,-0.395143,0.755165,-25.91245,6.532586)"
        gradientUnits="userSpaceOnUse"
        xlink:href="#linearGradient2446"
-       id="linearGradient2452"
+       id="application-x-desktop-linearGradient2452"
        y2="42.282146"
        x2="7.7521091"
        y1="37.752247"
        x1="13.236155" />
     <linearGradient
-       id="linearGradient2446">
+       id="application-x-desktop-linearGradient2446">
       <stop
-         id="stop2448"
+         id="application-x-desktop-stop2448"
          offset="0"
          style="stop-color:white;stop-opacity:1" />
       <stop
-         id="stop2450"
+         id="application-x-desktop-stop2450"
          offset="1"
          style="stop-color:white;stop-opacity:0" />
     </linearGradient>
     <linearGradient
-       id="linearGradient8524">
+       id="application-x-desktop-linearGradient8524">
       <stop
-         id="stop8526"
+         id="application-x-desktop-stop8526"
          offset="0"
          style="stop-color:white;stop-opacity:1" />
       <stop
-         id="stop8528"
+         id="application-x-desktop-stop8528"
          offset="1"
          style="stop-color:white;stop-opacity:0" />
     </linearGradient>
     <linearGradient
-       id="linearGradient8534">
+       id="application-x-desktop-linearGradient8534">
       <stop
-         id="stop8536"
+         id="application-x-desktop-stop8536"
          offset="0"
          style="stop-color:black;stop-opacity:1" />
       <stop
-         id="stop8538"
+         id="application-x-desktop-stop8538"
          offset="1"
          style="stop-color:black;stop-opacity:0" />
     </linearGradient>
     <linearGradient
-       id="linearGradient8542">
+       id="application-x-desktop-linearGradient8542">
       <stop
-         id="stop8544"
+         id="application-x-desktop-stop8544"
          offset="0"
          style="stop-color:#5b676b;stop-opacity:1" />
       <stop
-         id="stop8546"
+         id="application-x-desktop-stop8546"
          offset="1"
          style="stop-color:#141718;stop-opacity:1" />
     </linearGradient>
     <inkscape:perspective
-       id="perspective5068"
+       id="application-x-desktop-perspective5068"
        inkscape:persp3d-origin="24 : 16 : 1"
        inkscape:vp_z="48 : 24 : 1"
        inkscape:vp_y="0 : 1000 : 0"
        inkscape:vp_x="0 : 24 : 1"
        sodipodi:type="inkscape:persp3d" />
     <inkscape:perspective
-       id="perspective5350"
+       id="application-x-desktop-perspective5350"
        inkscape:persp3d-origin="32.5 : 20 : 1"
        inkscape:vp_z="65 : 30 : 1"
        inkscape:vp_y="0 : 1000 : 0"
@@ -381,7 +381,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#aigrd1"
-       id="linearGradient5461"
+       id="application-x-desktop-linearGradient5461"
        gradientUnits="userSpaceOnUse"
        x1="13.2734"
        y1="6.7627001"
@@ -390,7 +390,7 @@
     <radialGradient
        inkscape:collect="always"
        xlink:href="#aigrd2"
-       id="radialGradient5463"
+       id="application-x-desktop-radialGradient5463"
        gradientUnits="userSpaceOnUse"
        cx="8.9589996"
        cy="29.7285"
@@ -400,7 +400,7 @@
     <radialGradient
        inkscape:collect="always"
        xlink:href="#aigrd3"
-       id="radialGradient5465"
+       id="application-x-desktop-radialGradient5465"
        gradientUnits="userSpaceOnUse"
        cx="8.9589996"
        cy="17.871099"
@@ -410,7 +410,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#aigrd4"
-       id="linearGradient5467"
+       id="application-x-desktop-linearGradient5467"
        gradientUnits="userSpaceOnUse"
        x1="11.1548"
        y1="6.5537"
@@ -424,7 +424,7 @@
        cy="135.49699"
        cx="90.745598"
        gradientUnits="userSpaceOnUse"
-       id="radialGradient3828"
+       id="application-x-desktop-radialGradient3828"
        xlink:href="#XMLID_3_"
        inkscape:collect="always" />
     <radialGradient
@@ -435,7 +435,7 @@
        cy="135.49699"
        cx="36.6133"
        gradientUnits="userSpaceOnUse"
-       id="radialGradient3825"
+       id="application-x-desktop-radialGradient3825"
        xlink:href="#XMLID_4_"
        inkscape:collect="always" />
     <linearGradient
@@ -445,7 +445,7 @@
        y1="13.7202"
        x1="86.518997"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient3822"
+       id="application-x-desktop-linearGradient3822"
        xlink:href="#XMLID_5_"
        inkscape:collect="always" />
     <linearGradient
@@ -455,11 +455,11 @@
        y1="-5.8379002"
        x1="34.505901"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient3819"
+       id="application-x-desktop-linearGradient3819"
        xlink:href="#XMLID_6_"
        inkscape:collect="always" />
     <linearGradient
-       id="XMLID_6_"
+       id="application-x-desktop-XMLID_6_"
        gradientUnits="userSpaceOnUse"
        x1="34.505901"
        y1="-5.8379002"
@@ -468,14 +468,14 @@
       <stop
          offset="0%"
          style="stop-color:rgb(255,255,255)"
-         id="stop662" />
+         id="application-x-desktop-stop662" />
       <stop
          offset="100%"
          style="stop-opacity:0;stop-color:rgb(255,255,255)"
-         id="stop663" />
+         id="application-x-desktop-stop663" />
     </linearGradient>
     <linearGradient
-       id="XMLID_5_"
+       id="application-x-desktop-XMLID_5_"
        gradientUnits="userSpaceOnUse"
        x1="86.518997"
        y1="13.7202"
@@ -484,14 +484,14 @@
       <stop
          offset="9.1954%"
          style="stop-color:rgb(255,255,255)"
-         id="stop658" />
+         id="application-x-desktop-stop658" />
       <stop
          offset="100%"
          style="stop-opacity:0;stop-color:rgb(255,255,255)"
-         id="stop659" />
+         id="application-x-desktop-stop659" />
     </linearGradient>
     <radialGradient
-       id="XMLID_4_"
+       id="application-x-desktop-XMLID_4_"
        cx="36.6133"
        cy="135.49699"
        r="49.497002"
@@ -501,26 +501,26 @@
       <stop
          offset="0"
          style="stop-color:rgb(255,255,255)"
-         id="stop651" />
+         id="application-x-desktop-stop651" />
       <stop
          offset="1"
          style="stop-color:rgb(224,0,0)"
-         id="stop652" />
+         id="application-x-desktop-stop652" />
       <midPointStop
          offset="0"
          style="stop-color:#FFFFFF"
-         id="midPointStop653" />
+         id="application-x-desktop-midPointStop653" />
       <midPointStop
          offset="0.5"
          style="stop-color:#FFFFFF"
-         id="midPointStop654" />
+         id="application-x-desktop-midPointStop654" />
       <midPointStop
          offset="1"
          style="stop-color:#E00000"
-         id="midPointStop655" />
+         id="application-x-desktop-midPointStop655" />
     </radialGradient>
     <radialGradient
-       id="XMLID_3_"
+       id="application-x-desktop-XMLID_3_"
        cx="90.745598"
        cy="135.49699"
        r="49.494999"
@@ -530,26 +530,26 @@
       <stop
          offset="0"
          style="stop-color:rgb(255,255,255)"
-         id="stop644" />
+         id="application-x-desktop-stop644" />
       <stop
          offset="1"
          style="stop-color:rgb(224,0,0)"
-         id="stop645" />
+         id="application-x-desktop-stop645" />
       <midPointStop
          offset="0"
          style="stop-color:#FFFFFF"
-         id="midPointStop646" />
+         id="application-x-desktop-midPointStop646" />
       <midPointStop
          offset="0.5"
          style="stop-color:#FFFFFF"
-         id="midPointStop647" />
+         id="application-x-desktop-midPointStop647" />
       <midPointStop
          offset="1"
          style="stop-color:#E00000"
-         id="midPointStop648" />
+         id="application-x-desktop-midPointStop648" />
     </radialGradient>
     <radialGradient
-       id="XMLID_2_"
+       id="application-x-desktop-XMLID_2_"
        cx="34.226601"
        cy="118.243"
        r="56.108299"
@@ -559,26 +559,26 @@
       <stop
          offset="0"
          style="stop-color:rgb(242,0,0)"
-         id="stop637" />
+         id="application-x-desktop-stop637" />
       <stop
          offset="1"
          style="stop-color:rgb(141,0,0)"
-         id="stop638" />
+         id="application-x-desktop-stop638" />
       <midPointStop
          offset="0"
          style="stop-color:#F20000"
-         id="midPointStop639" />
+         id="application-x-desktop-midPointStop639" />
       <midPointStop
          offset="0.5"
          style="stop-color:#F20000"
-         id="midPointStop640" />
+         id="application-x-desktop-midPointStop640" />
       <midPointStop
          offset="1"
          style="stop-color:#8D0000"
-         id="midPointStop641" />
+         id="application-x-desktop-midPointStop641" />
     </radialGradient>
     <radialGradient
-       id="XMLID_1_"
+       id="application-x-desktop-XMLID_1_"
        cx="88.666496"
        cy="118.243"
        r="56.1092"
@@ -588,23 +588,23 @@
       <stop
          offset="0"
          style="stop-color:rgb(242,0,0)"
-         id="stop630" />
+         id="application-x-desktop-stop630" />
       <stop
          offset="1"
          style="stop-color:rgb(141,0,0)"
-         id="stop631" />
+         id="application-x-desktop-stop631" />
       <midPointStop
          offset="0"
          style="stop-color:#F20000"
-         id="midPointStop632" />
+         id="application-x-desktop-midPointStop632" />
       <midPointStop
          offset="0.5"
          style="stop-color:#F20000"
-         id="midPointStop633" />
+         id="application-x-desktop-midPointStop633" />
       <midPointStop
          offset="1"
          style="stop-color:#8D0000"
-         id="midPointStop634" />
+         id="application-x-desktop-midPointStop634" />
     </radialGradient>
     <linearGradient
        y2="40.414001"
@@ -612,7 +612,7 @@
        y1="-5.8379002"
        x1="34.505901"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient3786"
+       id="application-x-desktop-linearGradient3786"
        xlink:href="#XMLID_6_"
        inkscape:collect="always" />
     <linearGradient
@@ -621,7 +621,7 @@
        y1="13.7202"
        x1="86.518997"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient3784"
+       id="application-x-desktop-linearGradient3784"
        xlink:href="#XMLID_5_"
        inkscape:collect="always" />
     <radialGradient
@@ -631,7 +631,7 @@
        cy="135.49699"
        cx="36.6133"
        gradientUnits="userSpaceOnUse"
-       id="radialGradient3782"
+       id="application-x-desktop-radialGradient3782"
        xlink:href="#XMLID_4_"
        inkscape:collect="always" />
     <radialGradient
@@ -641,7 +641,7 @@
        cy="135.49699"
        cx="90.745598"
        gradientUnits="userSpaceOnUse"
-       id="radialGradient3780"
+       id="application-x-desktop-radialGradient3780"
        xlink:href="#XMLID_3_"
        inkscape:collect="always" />
     <radialGradient
@@ -651,7 +651,7 @@
        cy="118.243"
        cx="34.226601"
        gradientUnits="userSpaceOnUse"
-       id="radialGradient3778"
+       id="application-x-desktop-radialGradient3778"
        xlink:href="#XMLID_2_"
        inkscape:collect="always" />
     <radialGradient
@@ -661,7 +661,7 @@
        cy="118.243"
        cx="88.666496"
        gradientUnits="userSpaceOnUse"
-       id="radialGradient3776"
+       id="application-x-desktop-radialGradient3776"
        xlink:href="#XMLID_1_"
        inkscape:collect="always" />
     <linearGradient
@@ -670,7 +670,7 @@
        y1="-5.8379002"
        x1="34.505901"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient2965"
+       id="application-x-desktop-linearGradient2965"
        xlink:href="#XMLID_6_"
        inkscape:collect="always" />
     <linearGradient
@@ -679,7 +679,7 @@
        y1="13.7202"
        x1="86.518997"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient2963"
+       id="application-x-desktop-linearGradient2963"
        xlink:href="#XMLID_5_"
        inkscape:collect="always" />
     <radialGradient
@@ -689,7 +689,7 @@
        cy="135.49699"
        cx="36.6133"
        gradientUnits="userSpaceOnUse"
-       id="radialGradient2961"
+       id="application-x-desktop-radialGradient2961"
        xlink:href="#XMLID_4_"
        inkscape:collect="always" />
     <radialGradient
@@ -699,7 +699,7 @@
        cy="135.49699"
        cx="90.745598"
        gradientUnits="userSpaceOnUse"
-       id="radialGradient2959"
+       id="application-x-desktop-radialGradient2959"
        xlink:href="#XMLID_3_"
        inkscape:collect="always" />
     <radialGradient
@@ -709,7 +709,7 @@
        cy="118.243"
        cx="34.226601"
        gradientUnits="userSpaceOnUse"
-       id="radialGradient2957"
+       id="application-x-desktop-radialGradient2957"
        xlink:href="#XMLID_2_"
        inkscape:collect="always" />
     <radialGradient
@@ -719,7 +719,7 @@
        cy="118.243"
        cx="88.666496"
        gradientUnits="userSpaceOnUse"
-       id="radialGradient2955"
+       id="application-x-desktop-radialGradient2955"
        xlink:href="#XMLID_1_"
        inkscape:collect="always" />
     <linearGradient
@@ -728,62 +728,62 @@
        y1="28.735399"
        x1="16.387199"
        gradientUnits="userSpaceOnUse"
-       id="aigrd5-1">
+       id="application-x-desktop-aigrd5-1">
       <stop
-         id="stop1408"
+         id="application-x-desktop-stop1408"
          style="stop-color:#F6EDC8"
          offset="0" />
       <stop
-         id="stop1410"
+         id="application-x-desktop-stop1410"
          style="stop-color:#F3EAC0"
          offset="1.444304e-002" />
       <stop
-         id="stop1412"
+         id="application-x-desktop-stop1412"
          style="stop-color:#E8DEA3"
          offset="7.716820e-002" />
       <stop
-         id="stop1414"
+         id="application-x-desktop-stop1414"
          style="stop-color:#E1D48F"
          offset="0.1471" />
       <stop
-         id="stop1416"
+         id="application-x-desktop-stop1416"
          style="stop-color:#DACD81"
          offset="0.2271" />
       <stop
-         id="stop1418"
+         id="application-x-desktop-stop1418"
          style="stop-color:#D7CA78"
          offset="0.3259" />
       <stop
-         id="stop1420"
+         id="application-x-desktop-stop1420"
          style="stop-color:#D6C876"
          offset="0.5" />
       <stop
-         id="stop1422"
+         id="application-x-desktop-stop1422"
          style="stop-color:#D3C575"
          offset="0.7061" />
       <stop
-         id="stop1424"
+         id="application-x-desktop-stop1424"
          style="stop-color:#CABE70"
          offset="0.7987" />
       <stop
-         id="stop1426"
+         id="application-x-desktop-stop1426"
          style="stop-color:#BAAF67"
          offset="0.8686" />
       <stop
-         id="stop1428"
+         id="application-x-desktop-stop1428"
          style="stop-color:#A49B5C"
          offset="0.9271" />
       <stop
-         id="stop1430"
+         id="application-x-desktop-stop1430"
          style="stop-color:#8A844E"
          offset="0.9779" />
       <stop
-         id="stop1432"
+         id="application-x-desktop-stop1432"
          style="stop-color:#7D7746"
          offset="1" />
     </linearGradient>
     <inkscape:perspective
-       id="perspective90"
+       id="application-x-desktop-perspective90"
        inkscape:persp3d-origin="30 : 20 : 1"
        inkscape:vp_z="60 : 30 : 1"
        inkscape:vp_y="0 : 1000 : 0"
@@ -792,7 +792,7 @@
     <radialGradient
        inkscape:collect="always"
        xlink:href="#XMLID_3_"
-       id="radialGradient5623"
+       id="application-x-desktop-radialGradient5623"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(0.461716,0,0,0.458175,1.629516,1.778104)"
        cx="90.745598"
@@ -803,7 +803,7 @@
     <radialGradient
        inkscape:collect="always"
        xlink:href="#XMLID_4_"
-       id="radialGradient5625"
+       id="application-x-desktop-radialGradient5625"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(0.461716,0,0,0.458175,1.629516,1.778104)"
        cx="36.6133"
@@ -814,7 +814,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_5_"
-       id="linearGradient5627"
+       id="application-x-desktop-linearGradient5627"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(0.461716,0,0,0.458175,1.629516,1.778104)"
        x1="86.518997"
@@ -824,7 +824,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_6_"
-       id="linearGradient5629"
+       id="application-x-desktop-linearGradient5629"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(0.461716,0,0,0.458175,1.629516,1.778104)"
        x1="34.505901"
@@ -834,7 +834,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_6_"
-       id="linearGradient5632"
+       id="application-x-desktop-linearGradient5632"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(0.13707803,0,0,0.13602675,34.204859,12.344126)"
        x1="34.505901"
@@ -844,7 +844,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_5_"
-       id="linearGradient5635"
+       id="application-x-desktop-linearGradient5635"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(0.13707803,0,0,0.13602675,34.204859,12.344126)"
        x1="86.518997"
@@ -854,7 +854,7 @@
     <radialGradient
        inkscape:collect="always"
        xlink:href="#XMLID_4_"
-       id="radialGradient5638"
+       id="application-x-desktop-radialGradient5638"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(0.13707803,0,0,0.13602675,34.204859,12.344126)"
        cx="36.6133"
@@ -865,7 +865,7 @@
     <radialGradient
        inkscape:collect="always"
        xlink:href="#XMLID_3_"
-       id="radialGradient5641"
+       id="application-x-desktop-radialGradient5641"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(0.13707803,0,0,0.13602675,34.204859,12.344126)"
        cx="90.745598"
@@ -874,7 +874,7 @@
        fy="135.49699"
        r="49.494999" />
     <inkscape:perspective
-       id="perspective5907"
+       id="application-x-desktop-perspective5907"
        inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
        inkscape:vp_z="1 : 0.5 : 1"
        inkscape:vp_y="0 : 1000 : 0"
@@ -883,7 +883,7 @@
     <radialGradient
        inkscape:collect="always"
        xlink:href="#aigrd5-15"
-       id="radialGradient5890"
+       id="application-x-desktop-radialGradient5890"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(1.49089,0,0,1.49089,5.9761583,-3.6521102)"
        cx="18.585899"
@@ -893,7 +893,7 @@
        r="20.5907" />
     <radialGradient
        gradientTransform="matrix(1.1927121,0,0,1.1927121,-2.4007012,-1.6363185)"
-       id="aigrd5-15"
+       id="application-x-desktop-aigrd5-15"
        cx="18.585899"
        cy="12.9375"
        r="20.5907"
@@ -903,20 +903,20 @@
       <stop
          offset="0"
          style="stop-color:#00ffff;stop-opacity:1;"
-         id="stop50" />
+         id="application-x-desktop-stop50" />
       <stop
-         id="stop3159"
+         id="application-x-desktop-stop3159"
          style="stop-color:#ffff00;stop-opacity:1;"
          offset="0.5" />
       <stop
          offset="1"
          style="stop-color:#ff0000;stop-opacity:1;"
-         id="stop52" />
+         id="application-x-desktop-stop52" />
     </radialGradient>
     <radialGradient
        inkscape:collect="always"
        xlink:href="#aigrd5-15"
-       id="radialGradient5951"
+       id="application-x-desktop-radialGradient5951"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(1.49089,0,0,1.49089,5.9761583,-3.6521102)"
        cx="18.585899"
@@ -925,21 +925,21 @@
        fy="12.9375"
        r="20.5907" />
     <inkscape:perspective
-       id="perspective6122"
+       id="application-x-desktop-perspective6122"
        inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
        inkscape:vp_z="1 : 0.5 : 1"
        inkscape:vp_y="0 : 1000 : 0"
        inkscape:vp_x="0 : 0.5 : 1"
        sodipodi:type="inkscape:persp3d" />
     <inkscape:perspective
-       id="perspective8157"
+       id="application-x-desktop-perspective8157"
        inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
        inkscape:vp_z="1 : 0.5 : 1"
        inkscape:vp_y="0 : 1000 : 0"
        inkscape:vp_x="0 : 0.5 : 1"
        sodipodi:type="inkscape:persp3d" />
     <linearGradient
-       id="XMLID_1_-3"
+       id="application-x-desktop-XMLID_1_-3"
        gradientUnits="userSpaceOnUse"
        x1="61.318401"
        y1="35.442902"
@@ -948,38 +948,38 @@
       <stop
          offset="0"
          style="stop-color:rgb(255,167,0)"
-         id="stop14" />
+         id="application-x-desktop-stop14" />
       <stop
          offset="0.691"
          style="stop-color:rgb(255,255,0)"
-         id="stop16" />
+         id="application-x-desktop-stop16" />
       <stop
          offset="0.792"
          style="stop-color:rgb(255,252,0)"
-         id="stop18" />
+         id="application-x-desktop-stop18" />
       <stop
          offset="0.8546"
          style="stop-color:rgb(255,244,0)"
-         id="stop20-5" />
+         id="application-x-desktop-stop20-5" />
       <stop
          offset="0.9067"
          style="stop-color:rgb(255,229,0)"
-         id="stop22-5" />
+         id="application-x-desktop-stop22-5" />
       <stop
          offset="0.953"
          style="stop-color:rgb(255,209,0)"
-         id="stop1478" />
+         id="application-x-desktop-stop1478" />
       <stop
          offset="0.9952"
          style="stop-color:rgb(255,183,0)"
-         id="stop1480" />
+         id="application-x-desktop-stop1480" />
       <stop
          offset="1"
          style="stop-color:rgb(255,179,0)"
-         id="stop28" />
+         id="application-x-desktop-stop28" />
     </linearGradient>
     <radialGradient
-       id="XMLID_2_-4"
+       id="application-x-desktop-XMLID_2_-4"
        cx="58.745602"
        cy="111.291"
        r="87.855499"
@@ -989,34 +989,34 @@
       <stop
          offset="0"
          style="stop-color:rgb(255,255,0)"
-         id="stop1486" />
+         id="application-x-desktop-stop1486" />
       <stop
          offset="0.1643"
          style="stop-color:rgb(255,241,0)"
-         id="stop1488" />
+         id="application-x-desktop-stop1488" />
       <stop
          offset="0.7192"
          style="stop-color:rgb(255,196,0)"
-         id="stop37" />
+         id="application-x-desktop-stop37" />
       <stop
          offset="1"
          style="stop-color:rgb(255,179,0)"
-         id="stop39" />
+         id="application-x-desktop-stop39" />
       <a:midPointStop
          offset="0"
          style="stop-color:#FFFF00"
-         id="midPointStop41" />
+         id="application-x-desktop-midPointStop41" />
       <a:midPointStop
          offset="0.4463"
          style="stop-color:#FFFF00"
-         id="midPointStop43" />
+         id="application-x-desktop-midPointStop43" />
       <a:midPointStop
          offset="1"
          style="stop-color:#FFB300"
-         id="midPointStop45" />
+         id="application-x-desktop-midPointStop45" />
     </radialGradient>
     <linearGradient
-       id="XMLID_3_-2"
+       id="application-x-desktop-XMLID_3_-2"
        gradientUnits="userSpaceOnUse"
        x1="61.318401"
        y1="10.4624"
@@ -1025,14 +1025,14 @@
       <stop
          offset="14.9425%"
          style="stop-color:rgb(255,255,255)"
-         id="stop76" />
+         id="application-x-desktop-stop76" />
       <stop
          offset="100%"
          style="stop-opacity:0;stop-color:rgb(255,255,255)"
-         id="stop78" />
+         id="application-x-desktop-stop78" />
     </linearGradient>
     <linearGradient
-       id="XMLID_4_-4"
+       id="application-x-desktop-XMLID_4_-4"
        gradientUnits="userSpaceOnUse"
        x1="-232.97169"
        y1="426.58789"
@@ -1042,22 +1042,22 @@
       <stop
          offset="0"
          style="stop-color:#F8FAED"
-         id="stop198" />
+         id="application-x-desktop-stop198" />
       <stop
          offset="0.2005"
          style="stop-color:#E3E9F0"
-         id="stop199" />
+         id="application-x-desktop-stop199" />
       <stop
          offset="0.6106"
          style="stop-color:#AFBEF7"
-         id="stop200" />
+         id="application-x-desktop-stop200" />
       <stop
          offset="1"
          style="stop-color:#7790FF"
-         id="stop201" />
+         id="application-x-desktop-stop201" />
     </linearGradient>
     <linearGradient
-       id="XMLID_5_-0"
+       id="application-x-desktop-XMLID_5_-0"
        gradientUnits="userSpaceOnUse"
        x1="-217.9888"
        y1="408.74509"
@@ -1067,18 +1067,18 @@
       <stop
          offset="0"
          style="stop-color:#303162"
-         id="stop212" />
+         id="application-x-desktop-stop212" />
       <stop
          offset="0.6492"
          style="stop-color:#383A74"
-         id="stop213" />
+         id="application-x-desktop-stop213" />
       <stop
          offset="1"
          style="stop-color:#3E4080"
-         id="stop214" />
+         id="application-x-desktop-stop214" />
     </linearGradient>
     <inkscape:perspective
-       id="perspective3656"
+       id="application-x-desktop-perspective3656"
        inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
        inkscape:vp_z="1 : 0.5 : 1"
        inkscape:vp_y="0 : 1000 : 0"
@@ -1090,27 +1090,27 @@
        y1="5.4429002"
        x1="19.8599"
        gradientUnits="userSpaceOnUse"
-       id="aigrd5-4">
+       id="application-x-desktop-aigrd5-4">
       <stop
-         id="stop2088"
+         id="application-x-desktop-stop2088"
          style="stop-color:#F5F682"
          offset="0" />
       <stop
-         id="stop2090"
+         id="application-x-desktop-stop2090"
          style="stop-color:#000000"
          offset="1" />
     </linearGradient>
     <linearGradient
        inkscape:collect="always"
        xlink:href="#aigrd5-4"
-       id="linearGradient3763"
+       id="application-x-desktop-linearGradient3763"
        gradientUnits="userSpaceOnUse"
        x1="19.8599"
        y1="5.4429002"
        x2="20.8412"
        y2="1.8743" />
     <inkscape:perspective
-       id="perspective4780"
+       id="application-x-desktop-perspective4780"
        inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
        inkscape:vp_z="1 : 0.5 : 1"
        inkscape:vp_y="0 : 1000 : 0"
@@ -1119,14 +1119,14 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#aigrd5-10"
-       id="linearGradient4770"
+       id="application-x-desktop-linearGradient4770"
        gradientUnits="userSpaceOnUse"
        x1="16.387199"
        y1="28.735399"
        x2="32.099201"
        y2="28.735399" />
     <linearGradient
-       id="aigrd5-10"
+       id="application-x-desktop-aigrd5-10"
        gradientUnits="userSpaceOnUse"
        x1="16.387199"
        y1="28.735399"
@@ -1135,74 +1135,74 @@
       <stop
          offset="0"
          style="stop-color:#F6EDC8"
-         id="stop4603" />
+         id="application-x-desktop-stop4603" />
       <stop
          offset="1.444304e-002"
          style="stop-color:#F3EAC0"
-         id="stop4605" />
+         id="application-x-desktop-stop4605" />
       <stop
          offset="7.716820e-002"
          style="stop-color:#E8DEA3"
-         id="stop4607" />
+         id="application-x-desktop-stop4607" />
       <stop
          offset="0.1471"
          style="stop-color:#E1D48F"
-         id="stop4609" />
+         id="application-x-desktop-stop4609" />
       <stop
          offset="0.2271"
          style="stop-color:#DACD81"
-         id="stop4611" />
+         id="application-x-desktop-stop4611" />
       <stop
          offset="0.3259"
          style="stop-color:#D7CA78"
-         id="stop4613" />
+         id="application-x-desktop-stop4613" />
       <stop
          offset="0.5"
          style="stop-color:#D6C876"
-         id="stop4615" />
+         id="application-x-desktop-stop4615" />
       <stop
          offset="0.7061"
          style="stop-color:#D3C575"
-         id="stop4617" />
+         id="application-x-desktop-stop4617" />
       <stop
          offset="0.7987"
          style="stop-color:#CABE70"
-         id="stop4619" />
+         id="application-x-desktop-stop4619" />
       <stop
          offset="0.8686"
          style="stop-color:#BAAF67"
-         id="stop4621" />
+         id="application-x-desktop-stop4621" />
       <stop
          offset="0.9271"
          style="stop-color:#A49B5C"
-         id="stop4623" />
+         id="application-x-desktop-stop4623" />
       <stop
          offset="0.9779"
          style="stop-color:#8A844E"
-         id="stop4625" />
+         id="application-x-desktop-stop4625" />
       <stop
          offset="1"
          style="stop-color:#7D7746"
-         id="stop4627" />
+         id="application-x-desktop-stop4627" />
     </linearGradient>
     <linearGradient
        inkscape:collect="always"
        xlink:href="#aigrd5-10"
-       id="linearGradient4943"
+       id="application-x-desktop-linearGradient4943"
        gradientUnits="userSpaceOnUse"
        x1="16.387199"
        y1="28.735399"
        x2="32.099201"
        y2="28.735399" />
     <inkscape:perspective
-       id="perspective8268"
+       id="application-x-desktop-perspective8268"
        inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
        inkscape:vp_z="1 : 0.5 : 1"
        inkscape:vp_y="0 : 1000 : 0"
        inkscape:vp_x="0 : 0.5 : 1"
        sodipodi:type="inkscape:persp3d" />
     <inkscape:perspective
-       id="perspective9092"
+       id="application-x-desktop-perspective9092"
        inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
        inkscape:vp_z="1 : 0.5 : 1"
        inkscape:vp_y="0 : 1000 : 0"
@@ -1210,7 +1210,7 @@
        sodipodi:type="inkscape:persp3d" />
     <linearGradient
        xlink:href="#linearGradient1021"
-       id="linearGradient1024"
+       id="application-x-desktop-linearGradient1024"
        x1="46.121464"
        y1="41.514206"
        x2="-5.8125281"
@@ -1218,19 +1218,19 @@
        gradientUnits="userSpaceOnUse"
        gradientTransform="scale(1.176975,0.849636)" />
     <linearGradient
-       id="linearGradient1021">
+       id="application-x-desktop-linearGradient1021">
       <stop
          style="stop-color:#ccb37f;stop-opacity:1.0000000;"
          offset="0.0000000"
-         id="stop1022" />
+         id="application-x-desktop-stop1022" />
       <stop
          style="stop-color:#ffffff;stop-opacity:0.0000000;"
          offset="1.0000000"
-         id="stop1023" />
+         id="application-x-desktop-stop1023" />
     </linearGradient>
     <linearGradient
        xlink:href="#linearGradient903"
-       id="linearGradient902"
+       id="application-x-desktop-linearGradient902"
        x1="47.543087"
        y1="25.098555"
        x2="28.666546"
@@ -1238,18 +1238,18 @@
        gradientUnits="userSpaceOnUse"
        gradientTransform="scale(0.895726,1.116412)" />
     <linearGradient
-       id="linearGradient903">
+       id="application-x-desktop-linearGradient903">
       <stop
          style="stop-color:#f7f9f7;stop-opacity:1.0000000;"
          offset="0.0000000"
-         id="stop904" />
+         id="application-x-desktop-stop904" />
       <stop
          style="stop-color:#e3e1e1;stop-opacity:1.0000000;"
          offset="1.0000000"
-         id="stop905" />
+         id="application-x-desktop-stop905" />
     </linearGradient>
     <linearGradient
-       id="XMLID_7_"
+       id="application-x-desktop-XMLID_7_"
        gradientUnits="userSpaceOnUse"
        x1="-205.50391"
        y1="384.91309"
@@ -1259,11 +1259,11 @@
       <stop
          offset="0"
          style="stop-color:#D8DAA1"
-         id="stop195" />
+         id="application-x-desktop-stop195" />
       <stop
          offset="1"
          style="stop-color:#5C5C3A"
-         id="stop196" />
+         id="application-x-desktop-stop196" />
     </linearGradient>
     <linearGradient
        gradientTransform="matrix(1,0,0,-1,232.9102,407.9512)"
@@ -1272,13 +1272,13 @@
        y1="383.4541"
        x1="-209.79539"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_10_">
+       id="application-x-desktop-XMLID_10_">
       <stop
-         id="stop224"
+         id="application-x-desktop-stop224"
          style="stop-color:#FFFFFA"
          offset="0" />
       <stop
-         id="stop225"
+         id="application-x-desktop-stop225"
          style="stop-color:#F49333"
          offset="1" />
     </linearGradient>
@@ -1289,13 +1289,13 @@
        y1="393.5264"
        x1="-202.1787"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_11_">
+       id="application-x-desktop-XMLID_11_">
       <stop
-         id="stop235"
+         id="application-x-desktop-stop235"
          style="stop-color:#ECEB23"
          offset="0" />
       <stop
-         id="stop236"
+         id="application-x-desktop-stop236"
          style="stop-color:#F49333"
          offset="1" />
     </linearGradient>
@@ -1306,13 +1306,13 @@
        y1="390.5498"
        x1="-200.11819"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_12_">
+       id="application-x-desktop-XMLID_12_">
       <stop
-         id="stop243"
+         id="application-x-desktop-stop243"
          style="stop-color:#ECEB23"
          offset="0" />
       <stop
-         id="stop244"
+         id="application-x-desktop-stop244"
          style="stop-color:#FFFCF7"
          offset="1" />
     </linearGradient>
@@ -1323,49 +1323,49 @@
        y1="405.5527"
        x1="-193.3008"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_13_">
+       id="application-x-desktop-XMLID_13_">
       <stop
-         id="stop252"
+         id="application-x-desktop-stop252"
          style="stop-color:#FF9999"
          offset="0.0279" />
       <stop
-         id="stop253"
+         id="application-x-desktop-stop253"
          style="stop-color:#FF9F9F"
          offset="0.1116" />
       <stop
-         id="stop254"
+         id="application-x-desktop-stop254"
          style="stop-color:#FFB0B0"
          offset="0.2238" />
       <stop
-         id="stop255"
+         id="application-x-desktop-stop255"
          style="stop-color:#FFCCCC"
          offset="0.3523" />
       <stop
-         id="stop256"
+         id="application-x-desktop-stop256"
          style="stop-color:#FFF3F3"
          offset="0.4918" />
       <stop
-         id="stop257"
+         id="application-x-desktop-stop257"
          style="stop-color:#FFFFFF"
          offset="0.5307" />
       <stop
-         id="stop258"
+         id="application-x-desktop-stop258"
          style="stop-color:#FFE6E6"
          offset="0.6016" />
       <stop
-         id="stop259"
+         id="application-x-desktop-stop259"
          style="stop-color:#FFC5C5"
          offset="0.7129" />
       <stop
-         id="stop260"
+         id="application-x-desktop-stop260"
          style="stop-color:#FFACAC"
          offset="0.8192" />
       <stop
-         id="stop261"
+         id="application-x-desktop-stop261"
          style="stop-color:#FF9E9E"
          offset="0.9175" />
       <stop
-         id="stop262"
+         id="application-x-desktop-stop262"
          style="stop-color:#FF9999"
          offset="1" />
     </linearGradient>
@@ -1376,26 +1376,26 @@
        y1="403.82809"
        x1="-190.4854"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_15_">
+       id="application-x-desktop-XMLID_15_">
       <stop
-         id="stop296"
+         id="application-x-desktop-stop296"
          style="stop-color:#FFFFFF"
          offset="0" />
       <stop
-         id="stop297"
+         id="application-x-desktop-stop297"
          style="stop-color:#FFEFEF"
          offset="0.2071" />
       <stop
-         id="stop298"
+         id="application-x-desktop-stop298"
          style="stop-color:#FFC7C7"
          offset="0.6077" />
       <stop
-         id="stop299"
+         id="application-x-desktop-stop299"
          style="stop-color:#FF9999"
          offset="1" />
     </linearGradient>
     <linearGradient
-       id="aigrd1"
+       id="application-x-desktop-aigrd1"
        gradientUnits="userSpaceOnUse"
        x1="13.375"
        y1="6.7631998"
@@ -1404,14 +1404,14 @@
       <stop
          offset="0"
          style="stop-color:#F0F0F0"
-         id="stop8" />
+         id="application-x-desktop-stop8" />
       <stop
          offset="1"
          style="stop-color:#D6D6D6"
-         id="stop10" />
+         id="application-x-desktop-stop10" />
     </linearGradient>
     <radialGradient
-       id="aigrd2"
+       id="application-x-desktop-aigrd2"
        cx="9.0605001"
        cy="29.7285"
        r="1.247"
@@ -1421,14 +1421,14 @@
       <stop
          offset="0"
          style="stop-color:#F0F0F0"
-         id="stop17" />
+         id="application-x-desktop-stop17" />
       <stop
          offset="1"
          style="stop-color:#474747"
-         id="stop19" />
+         id="application-x-desktop-stop19" />
     </radialGradient>
     <radialGradient
-       id="aigrd3"
+       id="application-x-desktop-aigrd3"
        cx="9.0605001"
        cy="17.871099"
        r="1.247"
@@ -1438,14 +1438,14 @@
       <stop
          offset="0"
          style="stop-color:#F0F0F0"
-         id="stop24-9" />
+         id="application-x-desktop-stop24-9" />
       <stop
          offset="1"
          style="stop-color:#474747"
-         id="stop26" />
+         id="application-x-desktop-stop26" />
     </radialGradient>
     <linearGradient
-       id="aigrd4"
+       id="application-x-desktop-aigrd4"
        gradientUnits="userSpaceOnUse"
        x1="11.2563"
        y1="6.5542002"
@@ -1454,14 +1454,14 @@
       <stop
          offset="0"
          style="stop-color:#EDEDED"
-         id="stop33" />
+         id="application-x-desktop-stop33" />
       <stop
          offset="1"
          style="stop-color:#CACACA"
-         id="stop35" />
+         id="application-x-desktop-stop35" />
     </linearGradient>
     <linearGradient
-       id="aigrd5-0"
+       id="application-x-desktop-aigrd5-0"
        gradientUnits="userSpaceOnUse"
        x1="21.1509"
        y1="19.0464"
@@ -1470,14 +1470,14 @@
       <stop
          offset="0"
          style="stop-color:#184375"
-         id="stop2023" />
+         id="application-x-desktop-stop2023" />
       <stop
          offset="1"
          style="stop-color:#C8BDDC"
-         id="stop2025" />
+         id="application-x-desktop-stop2025" />
     </linearGradient>
     <linearGradient
-       id="aigrd6"
+       id="application-x-desktop-aigrd6"
        gradientUnits="userSpaceOnUse"
        x1="20.9102"
        y1="18.8472"
@@ -1486,14 +1486,14 @@
       <stop
          offset="0"
          style="stop-color:#184375"
-         id="stop2030" />
+         id="application-x-desktop-stop2030" />
       <stop
          offset="1"
          style="stop-color:#C8BDDC"
-         id="stop2032" />
+         id="application-x-desktop-stop2032" />
     </linearGradient>
     <linearGradient
-       id="aigrd7"
+       id="application-x-desktop-aigrd7"
        gradientUnits="userSpaceOnUse"
        x1="20.6689"
        y1="18.646"
@@ -1502,14 +1502,14 @@
       <stop
          offset="0"
          style="stop-color:#184375"
-         id="stop2037" />
+         id="application-x-desktop-stop2037" />
       <stop
          offset="1"
          style="stop-color:#C8BDDC"
-         id="stop2039" />
+         id="application-x-desktop-stop2039" />
     </linearGradient>
     <linearGradient
-       id="aigrd8"
+       id="application-x-desktop-aigrd8"
        gradientUnits="userSpaceOnUse"
        x1="20.4277"
        y1="18.444799"
@@ -1518,28 +1518,28 @@
       <stop
          offset="0"
          style="stop-color:#184375"
-         id="stop2044" />
+         id="application-x-desktop-stop2044" />
       <stop
          offset="1"
          style="stop-color:#C8BDDC"
-         id="stop2046" />
+         id="application-x-desktop-stop2046" />
     </linearGradient>
     <inkscape:perspective
-       id="perspective9811"
+       id="application-x-desktop-perspective9811"
        inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
        inkscape:vp_z="1 : 0.5 : 1"
        inkscape:vp_y="0 : 1000 : 0"
        inkscape:vp_x="0 : 0.5 : 1"
        sodipodi:type="inkscape:persp3d" />
     <inkscape:perspective
-       id="perspective9870"
+       id="application-x-desktop-perspective9870"
        inkscape:persp3d-origin="160.5 : 167 : 1"
        inkscape:vp_z="321 : 250.5 : 1"
        inkscape:vp_y="0 : 1000 : 0"
        inkscape:vp_x="0 : 250.5 : 1"
        sodipodi:type="inkscape:persp3d" />
     <inkscape:perspective
-       id="perspective10933"
+       id="application-x-desktop-perspective10933"
        inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
        inkscape:vp_z="1 : 0.5 : 1"
        inkscape:vp_y="0 : 1000 : 0"
@@ -1548,7 +1548,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_5_-1"
-       id="linearGradient10871"
+       id="application-x-desktop-linearGradient10871"
        gradientUnits="userSpaceOnUse"
        gradientTransform="translate(308.4517,-432.9707)"
        x1="-221.85159"
@@ -1562,13 +1562,13 @@
        y1="463.58499"
        x1="-221.85159"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_5_-1">
+       id="application-x-desktop-XMLID_5_-1">
       <stop
-         id="stop9947"
+         id="application-x-desktop-stop9947"
          style="stop-color:#663300"
          offset="0.2" />
       <stop
-         id="stop9949"
+         id="application-x-desktop-stop9949"
          style="stop-color:#FF9933"
          offset="0.8" />
       <a:midPointStop
@@ -1584,7 +1584,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_6_-9"
-       id="linearGradient10873"
+       id="application-x-desktop-linearGradient10873"
        gradientUnits="userSpaceOnUse"
        gradientTransform="translate(297.4355,-433.8398)"
        x1="-207.272"
@@ -1598,13 +1598,13 @@
        y1="472.4805"
        x1="-207.272"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_6_-9">
+       id="application-x-desktop-XMLID_6_-9">
       <stop
-         id="stop9954"
+         id="application-x-desktop-stop9954"
          style="stop-color:#FFCC00"
          offset="0.31" />
       <stop
-         id="stop9956"
+         id="application-x-desktop-stop9956"
          style="stop-color:#FFFFCC"
          offset="0.69" />
       <a:midPointStop
@@ -1620,7 +1620,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_7_-8"
-       id="linearGradient10875"
+       id="application-x-desktop-linearGradient10875"
        gradientUnits="userSpaceOnUse"
        gradientTransform="translate(295.8887,-429.0605)"
        x1="-193.7368"
@@ -1634,17 +1634,17 @@
        y1="460.12891"
        x1="-193.7368"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_7_-8">
+       id="application-x-desktop-XMLID_7_-8">
       <stop
-         id="stop9961"
+         id="application-x-desktop-stop9961"
          style="stop-color:#CC6633"
          offset="0.1" />
       <stop
-         id="stop9963"
+         id="application-x-desktop-stop9963"
          style="stop-color:#FF9E2E"
          offset="0.428" />
       <stop
-         id="stop9965"
+         id="application-x-desktop-stop9965"
          style="stop-color:#FFCC00"
          offset="0.9" />
       <a:midPointStop
@@ -1666,7 +1666,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_8_"
-       id="linearGradient10877"
+       id="application-x-desktop-linearGradient10877"
        gradientUnits="userSpaceOnUse"
        gradientTransform="translate(291.9258,-428.1689)"
        x1="-224.91161"
@@ -1680,13 +1680,13 @@
        y1="473.8945"
        x1="-224.91161"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_8_">
+       id="application-x-desktop-XMLID_8_">
       <stop
-         id="stop9970"
+         id="application-x-desktop-stop9970"
          style="stop-color:#FFCC00"
          offset="0.4" />
       <stop
-         id="stop9972"
+         id="application-x-desktop-stop9972"
          style="stop-color:#FFFFCC"
          offset="0.6" />
       <a:midPointStop
@@ -1702,7 +1702,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_9_"
-       id="linearGradient10879"
+       id="application-x-desktop-linearGradient10879"
        gradientUnits="userSpaceOnUse"
        gradientTransform="translate(290.0171,-414.5371)"
        x1="-226.82761"
@@ -1716,13 +1716,13 @@
        y1="503.62601"
        x1="-226.82761"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_9_">
+       id="application-x-desktop-XMLID_9_">
       <stop
-         id="stop9977"
+         id="application-x-desktop-stop9977"
          style="stop-color:#FFCC00"
          offset="0.33" />
       <stop
-         id="stop9979"
+         id="application-x-desktop-stop9979"
          style="stop-color:#FFFFCC"
          offset="0.67" />
       <a:midPointStop
@@ -1738,7 +1738,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_10_-3"
-       id="linearGradient10881"
+       id="application-x-desktop-linearGradient10881"
        gradientUnits="userSpaceOnUse"
        gradientTransform="translate(301.0732,-410.3066)"
        x1="-195.8867"
@@ -1752,17 +1752,17 @@
        y1="492.87991"
        x1="-195.8867"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_10_-3">
+       id="application-x-desktop-XMLID_10_-3">
       <stop
-         id="stop9984"
+         id="application-x-desktop-stop9984"
          style="stop-color:#CC6633"
          offset="0.21" />
       <stop
-         id="stop9986"
+         id="application-x-desktop-stop9986"
          style="stop-color:#FFCC00"
          offset="0.5812" />
       <stop
-         id="stop9988"
+         id="application-x-desktop-stop9988"
          style="stop-color:#FFCC00"
          offset="0.79" />
       <a:midPointStop
@@ -1784,7 +1784,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_11_-9"
-       id="linearGradient10883"
+       id="application-x-desktop-linearGradient10883"
        gradientUnits="userSpaceOnUse"
        gradientTransform="translate(290.312,-414.748)"
        x1="-248.03709"
@@ -1798,13 +1798,13 @@
        y1="518.01562"
        x1="-248.03709"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_11_-9">
+       id="application-x-desktop-XMLID_11_-9">
       <stop
-         id="stop9993"
+         id="application-x-desktop-stop9993"
          style="stop-color:#FF9933"
          offset="0.11" />
       <stop
-         id="stop9995"
+         id="application-x-desktop-stop9995"
          style="stop-color:#FFCC00"
          offset="0.89" />
       <a:midPointStop
@@ -1820,7 +1820,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_12_-0"
-       id="linearGradient10885"
+       id="application-x-desktop-linearGradient10885"
        gradientUnits="userSpaceOnUse"
        gradientTransform="translate(293.3862,-426.0107)"
        x1="-237.26511"
@@ -1834,13 +1834,13 @@
        y1="473.37701"
        x1="-237.26511"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_12_-0">
+       id="application-x-desktop-XMLID_12_-0">
       <stop
-         id="stop10002"
+         id="application-x-desktop-stop10002"
          style="stop-color:#FFCC00"
          offset="0.23" />
       <stop
-         id="stop10004"
+         id="application-x-desktop-stop10004"
          style="stop-color:#FFFF99"
          offset="0.77" />
       <a:midPointStop
@@ -1856,7 +1856,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_13_-5"
-       id="linearGradient10887"
+       id="application-x-desktop-linearGradient10887"
        gradientUnits="userSpaceOnUse"
        gradientTransform="translate(294.9976,-426.8379)"
        x1="-235.9346"
@@ -1870,13 +1870,13 @@
        y1="464.39261"
        x1="-235.9346"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_13_-5">
+       id="application-x-desktop-XMLID_13_-5">
       <stop
-         id="stop10009"
+         id="application-x-desktop-stop10009"
          style="stop-color:#663300"
          offset="0.33" />
       <stop
-         id="stop10011"
+         id="application-x-desktop-stop10011"
          style="stop-color:#FF9933"
          offset="0.67" />
       <a:midPointStop
@@ -1892,7 +1892,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_14_"
-       id="linearGradient10889"
+       id="application-x-desktop-linearGradient10889"
        gradientUnits="userSpaceOnUse"
        gradientTransform="translate(297.5757,-419.9043)"
        x1="-219.58591"
@@ -1906,13 +1906,13 @@
        y1="483.02249"
        x1="-219.58591"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_14_">
+       id="application-x-desktop-XMLID_14_">
       <stop
-         id="stop10016"
+         id="application-x-desktop-stop10016"
          style="stop-color:#FFCC00"
          offset="0.01" />
       <stop
-         id="stop10018"
+         id="application-x-desktop-stop10018"
          style="stop-color:#FFFFFF"
          offset="0.99" />
       <a:midPointStop
@@ -1928,7 +1928,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_15_-2"
-       id="linearGradient10891"
+       id="application-x-desktop-linearGradient10891"
        gradientUnits="userSpaceOnUse"
        gradientTransform="translate(291.2124,-424.2344)"
        x1="-251.7397"
@@ -1942,13 +1942,13 @@
        y1="474.6875"
        x1="-251.7397"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_15_-2">
+       id="application-x-desktop-XMLID_15_-2">
       <stop
-         id="stop10023"
+         id="application-x-desktop-stop10023"
          style="stop-color:#FFCC00"
          offset="0.35" />
       <stop
-         id="stop10025"
+         id="application-x-desktop-stop10025"
          style="stop-color:#FFFFCC"
          offset="0.65" />
       <a:midPointStop
@@ -1964,7 +1964,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_16_"
-       id="linearGradient10893"
+       id="application-x-desktop-linearGradient10893"
        gradientUnits="userSpaceOnUse"
        gradientTransform="translate(290.2363,-422.1582)"
        x1="-254.46629"
@@ -1978,13 +1978,13 @@
        y1="488.89059"
        x1="-254.46629"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_16_">
+       id="application-x-desktop-XMLID_16_">
       <stop
-         id="stop10030"
+         id="application-x-desktop-stop10030"
          style="stop-color:#CC6633"
          offset="0.15" />
       <stop
-         id="stop10032"
+         id="application-x-desktop-stop10032"
          style="stop-color:#FFCC00"
          offset="0.85" />
       <a:midPointStop
@@ -2000,7 +2000,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_17_"
-       id="linearGradient10895"
+       id="application-x-desktop-linearGradient10895"
        gradientUnits="userSpaceOnUse"
        gradientTransform="translate(288.6748,-422.2168)"
        x1="-250.7578"
@@ -2014,13 +2014,13 @@
        y1="486.14651"
        x1="-250.7578"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_17_">
+       id="application-x-desktop-XMLID_17_">
       <stop
-         id="stop10037"
+         id="application-x-desktop-stop10037"
          style="stop-color:#FFCC00"
          offset="0.2" />
       <stop
-         id="stop10039"
+         id="application-x-desktop-stop10039"
          style="stop-color:#FFFFCC"
          offset="0.8" />
       <a:midPointStop
@@ -2036,7 +2036,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_18_"
-       id="linearGradient10897"
+       id="application-x-desktop-linearGradient10897"
        gradientUnits="userSpaceOnUse"
        gradientTransform="translate(297.0557,-424.0918)"
        x1="-236.0361"
@@ -2050,17 +2050,17 @@
        y1="488.58591"
        x1="-236.0361"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_18_">
+       id="application-x-desktop-XMLID_18_">
       <stop
-         id="stop10044"
+         id="application-x-desktop-stop10044"
          style="stop-color:#FFCC00"
          offset="0.18" />
       <stop
-         id="stop10046"
+         id="application-x-desktop-stop10046"
          style="stop-color:#FFFFBC"
          offset="0.4744" />
       <stop
-         id="stop10048"
+         id="application-x-desktop-stop10048"
          style="stop-color:#FFFFFF"
          offset="0.82" />
       <a:midPointStop
@@ -2082,7 +2082,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_19_"
-       id="linearGradient10899"
+       id="application-x-desktop-linearGradient10899"
        gradientUnits="userSpaceOnUse"
        gradientTransform="translate(289.9224,-421.9688)"
        x1="-223.7935"
@@ -2096,17 +2096,17 @@
        y1="474.63379"
        x1="-223.7935"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_19_">
+       id="application-x-desktop-XMLID_19_">
       <stop
-         id="stop10053"
+         id="application-x-desktop-stop10053"
          style="stop-color:#FF9933"
          offset="0.09" />
       <stop
-         id="stop10055"
+         id="application-x-desktop-stop10055"
          style="stop-color:#FFCC00"
          offset="0.6886" />
       <stop
-         id="stop10057"
+         id="application-x-desktop-stop10057"
          style="stop-color:#FFFFCC"
          offset="0.91" />
       <a:midPointStop
@@ -2128,7 +2128,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_20_"
-       id="linearGradient10901"
+       id="application-x-desktop-linearGradient10901"
        gradientUnits="userSpaceOnUse"
        gradientTransform="translate(290.2412,-421.3311)"
        x1="-219.9653"
@@ -2142,13 +2142,13 @@
        y1="482.56351"
        x1="-219.9653"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_20_">
+       id="application-x-desktop-XMLID_20_">
       <stop
-         id="stop10062"
+         id="application-x-desktop-stop10062"
          style="stop-color:#FFCC00"
          offset="0.23" />
       <stop
-         id="stop10064"
+         id="application-x-desktop-stop10064"
          style="stop-color:#FFFF99"
          offset="0.77" />
       <a:midPointStop
@@ -2164,7 +2164,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_21_"
-       id="linearGradient10903"
+       id="application-x-desktop-linearGradient10903"
        gradientUnits="userSpaceOnUse"
        gradientTransform="translate(288.7871,-422.0586)"
        x1="-226.7661"
@@ -2178,13 +2178,13 @@
        y1="490.71091"
        x1="-226.7661"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_21_">
+       id="application-x-desktop-XMLID_21_">
       <stop
-         id="stop10069"
+         id="application-x-desktop-stop10069"
          style="stop-color:#FFFF99"
          offset="0.16" />
       <stop
-         id="stop10071"
+         id="application-x-desktop-stop10071"
          style="stop-color:#FFFFFF"
          offset="0.84" />
       <a:midPointStop
@@ -2200,7 +2200,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_22_"
-       id="linearGradient10905"
+       id="application-x-desktop-linearGradient10905"
        gradientUnits="userSpaceOnUse"
        gradientTransform="translate(301.3979,-421.2471)"
        x1="-209.0786"
@@ -2214,13 +2214,13 @@
        y1="462.12109"
        x1="-209.0786"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_22_">
+       id="application-x-desktop-XMLID_22_">
       <stop
-         id="stop10076"
+         id="application-x-desktop-stop10076"
          style="stop-color:#CC6633"
          offset="0.12" />
       <stop
-         id="stop10078"
+         id="application-x-desktop-stop10078"
          style="stop-color:#FF9966"
          offset="0.88" />
       <a:midPointStop
@@ -2236,7 +2236,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_23_"
-       id="linearGradient10907"
+       id="application-x-desktop-linearGradient10907"
        gradientUnits="userSpaceOnUse"
        gradientTransform="translate(297.8354,-416.5225)"
        x1="-211.6431"
@@ -2250,17 +2250,17 @@
        y1="491.03421"
        x1="-211.6431"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_23_">
+       id="application-x-desktop-XMLID_23_">
       <stop
-         id="stop10083"
+         id="application-x-desktop-stop10083"
          style="stop-color:#FF9933"
          offset="0.28" />
       <stop
-         id="stop10085"
+         id="application-x-desktop-stop10085"
          style="stop-color:#CC6633"
          offset="0.522" />
       <stop
-         id="stop10087"
+         id="application-x-desktop-stop10087"
          style="stop-color:#FFCC00"
          offset="0.72" />
       <a:midPointStop
@@ -2282,7 +2282,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_24_"
-       id="linearGradient10909"
+       id="application-x-desktop-linearGradient10909"
        gradientUnits="userSpaceOnUse"
        gradientTransform="translate(292.0708,-413.6055)"
        x1="-223.24561"
@@ -2296,13 +2296,13 @@
        y1="500.50391"
        x1="-223.24561"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_24_">
+       id="application-x-desktop-XMLID_24_">
       <stop
-         id="stop10092"
+         id="application-x-desktop-stop10092"
          style="stop-color:#FFCC00"
          offset="0.3" />
       <stop
-         id="stop10094"
+         id="application-x-desktop-stop10094"
          style="stop-color:#FFFF66"
          offset="0.7" />
       <a:midPointStop
@@ -2318,7 +2318,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_25_"
-       id="linearGradient10911"
+       id="application-x-desktop-linearGradient10911"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(0.8013,0,0,0.8013,247.9111,-318.0688)"
        x1="-224.98489"
@@ -2332,17 +2332,17 @@
        y1="498.74219"
        x1="-224.98489"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_25_">
+       id="application-x-desktop-XMLID_25_">
       <stop
-         id="stop10099"
+         id="application-x-desktop-stop10099"
          style="stop-color:#FF9933"
          offset="0.29" />
       <stop
-         id="stop10101"
+         id="application-x-desktop-stop10101"
          style="stop-color:#FFCC00"
          offset="0.5294" />
       <stop
-         id="stop10103"
+         id="application-x-desktop-stop10103"
          style="stop-color:#FFFFCC"
          offset="0.71" />
       <a:midPointStop
@@ -2364,7 +2364,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_26_"
-       id="linearGradient10913"
+       id="application-x-desktop-linearGradient10913"
        gradientUnits="userSpaceOnUse"
        gradientTransform="translate(292.2793,-413.8125)"
        x1="-243.80569"
@@ -2378,13 +2378,13 @@
        y1="516.79388"
        x1="-243.80569"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_26_">
+       id="application-x-desktop-XMLID_26_">
       <stop
-         id="stop10108"
+         id="application-x-desktop-stop10108"
          style="stop-color:#BD8C2A"
          offset="0.27" />
       <stop
-         id="stop10110"
+         id="application-x-desktop-stop10110"
          style="stop-color:#996633"
          offset="0.73" />
       <a:midPointStop
@@ -2400,7 +2400,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_27_"
-       id="linearGradient10915"
+       id="application-x-desktop-linearGradient10915"
        gradientUnits="userSpaceOnUse"
        gradientTransform="translate(303.9604,-427.2021)"
        x1="-214.937"
@@ -2414,13 +2414,13 @@
        y1="473.22949"
        x1="-214.937"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_27_">
+       id="application-x-desktop-XMLID_27_">
       <stop
-         id="stop10115"
+         id="application-x-desktop-stop10115"
          style="stop-color:#FF9933"
          offset="0.2" />
       <stop
-         id="stop10117"
+         id="application-x-desktop-stop10117"
          style="stop-color:#FFCC00"
          offset="0.8" />
       <a:midPointStop
@@ -2436,7 +2436,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_28_"
-       id="linearGradient10917"
+       id="application-x-desktop-linearGradient10917"
        gradientUnits="userSpaceOnUse"
        gradientTransform="translate(288.7324,-421.7314)"
        x1="-250.56841"
@@ -2450,13 +2450,13 @@
        y1="491.37299"
        x1="-250.56841"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_28_">
+       id="application-x-desktop-XMLID_28_">
       <stop
-         id="stop10166"
+         id="application-x-desktop-stop10166"
          style="stop-color:#000000"
          offset="0.03" />
       <stop
-         id="stop10168"
+         id="application-x-desktop-stop10168"
          style="stop-color:#FFFFFF"
          offset="0.97" />
       <a:midPointStop
@@ -2472,7 +2472,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_29_"
-       id="linearGradient10919"
+       id="application-x-desktop-linearGradient10919"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(1,-0.0092,0,0.4623,296.2646,-162.1903)"
        x1="-242.44431"
@@ -2486,13 +2486,13 @@
        y1="504.2793"
        x1="-242.44431"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_29_">
+       id="application-x-desktop-XMLID_29_">
       <stop
-         id="stop10185"
+         id="application-x-desktop-stop10185"
          style="stop-color:#FFCC00"
          offset="0.08" />
       <stop
-         id="stop10187"
+         id="application-x-desktop-stop10187"
          style="stop-color:#CC6633"
          offset="0.92" />
       <a:midPointStop
@@ -2508,7 +2508,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_30_"
-       id="linearGradient10921"
+       id="application-x-desktop-linearGradient10921"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(1,-0.1331,0,0.4623,296.438,-190.1773)"
        x1="-242.021"
@@ -2522,13 +2522,13 @@
        y1="504.47559"
        x1="-242.021"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_30_">
+       id="application-x-desktop-XMLID_30_">
       <stop
-         id="stop10192"
+         id="application-x-desktop-stop10192"
          style="stop-color:#FFCC00"
          offset="0.04" />
       <stop
-         id="stop10194"
+         id="application-x-desktop-stop10194"
          style="stop-color:#CC6633"
          offset="0.96" />
       <a:midPointStop
@@ -2544,7 +2544,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_31_"
-       id="linearGradient10923"
+       id="application-x-desktop-linearGradient10923"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(0.8959,-0.214,0,0.4623,271.9551,-208.8036)"
        x1="-242.6514"
@@ -2558,13 +2558,13 @@
        y1="507.85449"
        x1="-242.6514"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_31_">
+       id="application-x-desktop-XMLID_31_">
       <stop
-         id="stop10199"
+         id="application-x-desktop-stop10199"
          style="stop-color:#FFCC00"
          offset="0.01" />
       <stop
-         id="stop10201"
+         id="application-x-desktop-stop10201"
          style="stop-color:#CC6633"
          offset="0.99" />
       <a:midPointStop
@@ -2578,53 +2578,53 @@
          offset="0.99" />
     </linearGradient>
     <inkscape:perspective
-       id="perspective13223"
+       id="application-x-desktop-perspective13223"
        inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
        inkscape:vp_z="1 : 0.5 : 1"
        inkscape:vp_y="0 : 1000 : 0"
        inkscape:vp_x="0 : 0.5 : 1"
        sodipodi:type="inkscape:persp3d" />
     <inkscape:perspective
-       id="perspective15897"
+       id="application-x-desktop-perspective15897"
        inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
        inkscape:vp_z="1 : 0.5 : 1"
        inkscape:vp_y="0 : 1000 : 0"
        inkscape:vp_x="0 : 0.5 : 1"
        sodipodi:type="inkscape:persp3d" />
     <inkscape:perspective
-       id="perspective17698"
+       id="application-x-desktop-perspective17698"
        inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
        inkscape:vp_z="1 : 0.5 : 1"
        inkscape:vp_y="0 : 1000 : 0"
        inkscape:vp_x="0 : 0.5 : 1"
        sodipodi:type="inkscape:persp3d" />
     <linearGradient
-       id="linearGradient4928">
+       id="application-x-desktop-linearGradient4928">
       <stop
-         id="stop4930"
+         id="application-x-desktop-stop4930"
          offset="0"
          style="stop-color:#fce94f;stop-opacity:1;" />
       <stop
-         id="stop4932"
+         id="application-x-desktop-stop4932"
          offset="1"
          style="stop-color:#fce94f;stop-opacity:0;" />
     </linearGradient>
     <linearGradient
        inkscape:collect="always"
-       id="linearGradient2817">
+       id="application-x-desktop-linearGradient2817">
       <stop
          style="stop-color:#000000;stop-opacity:1;"
          offset="0"
-         id="stop2819" />
+         id="application-x-desktop-stop2819" />
       <stop
          style="stop-color:#000000;stop-opacity:0;"
          offset="1"
-         id="stop2821" />
+         id="application-x-desktop-stop2821" />
     </linearGradient>
     <radialGradient
        inkscape:collect="always"
        xlink:href="#linearGradient2817"
-       id="radialGradient2823"
+       id="application-x-desktop-radialGradient2823"
        cx="23.583666"
        cy="43.636444"
        fx="23.583666"
@@ -2638,7 +2638,7 @@
        x2="25.375"
        y1="20.3125"
        x1="21.530331"
-       id="linearGradient2636"
+       id="application-x-desktop-linearGradient2636"
        xlink:href="#linearGradient2630"
        inkscape:collect="always" />
     <linearGradient
@@ -2647,7 +2647,7 @@
        x2="24.511713"
        y1="5.8732319"
        x1="24.511713"
-       id="linearGradient2628"
+       id="application-x-desktop-linearGradient2628"
        xlink:href="#linearGradient2622"
        inkscape:collect="always" />
     <linearGradient
@@ -2656,7 +2656,7 @@
        x2="22.435516"
        y1="39.066536"
        x1="24.588383"
-       id="linearGradient2620"
+       id="application-x-desktop-linearGradient2620"
        xlink:href="#linearGradient2614"
        inkscape:collect="always" />
     <linearGradient
@@ -2665,7 +2665,7 @@
        x2="24.996323"
        y1="37.625"
        x1="25.850664"
-       id="linearGradient2345"
+       id="application-x-desktop-linearGradient2345"
        xlink:href="#linearGradient2339"
        inkscape:collect="always" />
     <linearGradient
@@ -2675,70 +2675,70 @@
        x1="32.827568"
        gradientTransform="scale(0.750458,1.33252)"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient320"
+       id="application-x-desktop-linearGradient320"
        xlink:href="#linearGradient2580"
        inkscape:collect="always" />
     <linearGradient
-       id="linearGradient2339"
+       id="application-x-desktop-linearGradient2339"
        inkscape:collect="always">
       <stop
-         id="stop2341"
+         id="application-x-desktop-stop2341"
          offset="0"
          style="stop-color:#ffffff;stop-opacity:1;" />
       <stop
-         id="stop2343"
+         id="application-x-desktop-stop2343"
          offset="1"
          style="stop-color:#ffffff;stop-opacity:0;" />
     </linearGradient>
     <linearGradient
-       id="linearGradient2580">
+       id="application-x-desktop-linearGradient2580">
       <stop
          style="stop-color:#ffffff;stop-opacity:1;"
          offset="0"
-         id="stop2582" />
+         id="application-x-desktop-stop2582" />
       <stop
          style="stop-color:#729fcf;stop-opacity:0"
          offset="1"
-         id="stop2586" />
+         id="application-x-desktop-stop2586" />
     </linearGradient>
     <linearGradient
-       id="linearGradient2614">
+       id="application-x-desktop-linearGradient2614">
       <stop
-         id="stop2616"
+         id="application-x-desktop-stop2616"
          offset="0"
          style="stop-color:#e3aa57;stop-opacity:1;" />
       <stop
-         id="stop2618"
+         id="application-x-desktop-stop2618"
          offset="1"
          style="stop-color:#eabd7c;stop-opacity:1;" />
     </linearGradient>
     <linearGradient
-       id="linearGradient2622">
+       id="application-x-desktop-linearGradient2622">
       <stop
-         id="stop2624"
+         id="application-x-desktop-stop2624"
          offset="0"
          style="stop-color:#e4a05d;stop-opacity:1;" />
       <stop
-         id="stop2626"
+         id="application-x-desktop-stop2626"
          offset="1"
          style="stop-color:#af651d;stop-opacity:1;" />
     </linearGradient>
     <linearGradient
-       id="linearGradient2630"
+       id="application-x-desktop-linearGradient2630"
        inkscape:collect="always">
       <stop
-         id="stop2632"
+         id="application-x-desktop-stop2632"
          offset="0"
          style="stop-color:#ffffff;stop-opacity:1;" />
       <stop
-         id="stop2634"
+         id="application-x-desktop-stop2634"
          offset="1"
          style="stop-color:#ffffff;stop-opacity:0;" />
     </linearGradient>
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient2622"
-       id="linearGradient3754"
+       id="application-x-desktop-linearGradient3754"
        gradientUnits="userSpaceOnUse"
        x1="24.511713"
        y1="5.8732319"
@@ -2747,7 +2747,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient2580"
-       id="linearGradient3756"
+       id="application-x-desktop-linearGradient3756"
        gradientUnits="userSpaceOnUse"
        gradientTransform="scale(0.750458,1.33252)"
        x1="32.827568"
@@ -2757,7 +2757,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient2614"
-       id="linearGradient3758"
+       id="application-x-desktop-linearGradient3758"
        gradientUnits="userSpaceOnUse"
        x1="24.588383"
        y1="39.066536"
@@ -2766,7 +2766,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient2630"
-       id="linearGradient3760"
+       id="application-x-desktop-linearGradient3760"
        gradientUnits="userSpaceOnUse"
        x1="21.530331"
        y1="20.3125"
@@ -2775,7 +2775,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient2339"
-       id="linearGradient3762"
+       id="application-x-desktop-linearGradient3762"
        gradientUnits="userSpaceOnUse"
        x1="25.850664"
        y1="37.625"
@@ -2784,7 +2784,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient2339"
-       id="linearGradient3766"
+       id="application-x-desktop-linearGradient3766"
        gradientUnits="userSpaceOnUse"
        x1="25.850664"
        y1="37.625"
@@ -2794,7 +2794,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient2630"
-       id="linearGradient3770"
+       id="application-x-desktop-linearGradient3770"
        gradientUnits="userSpaceOnUse"
        x1="21.530331"
        y1="20.3125"
@@ -2804,7 +2804,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient2614"
-       id="linearGradient3773"
+       id="application-x-desktop-linearGradient3773"
        gradientUnits="userSpaceOnUse"
        x1="24.588383"
        y1="39.066536"
@@ -2814,7 +2814,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient2580"
-       id="linearGradient3776"
+       id="application-x-desktop-linearGradient3776"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(0.750458,0,0,1.33252,156.1887,-121.9111)"
        x1="32.827568"
@@ -2824,7 +2824,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient2622"
-       id="linearGradient3780"
+       id="application-x-desktop-linearGradient3780"
        gradientUnits="userSpaceOnUse"
        x1="24.511713"
        y1="5.8732319"
@@ -2839,18 +2839,18 @@
        cx="23.334524"
        gradientTransform="matrix(1,0,0,0.25,0,31.22703)"
        gradientUnits="userSpaceOnUse"
-       id="radialGradient3507"
+       id="application-x-desktop-radialGradient3507"
        xlink:href="#linearGradient23419"
        inkscape:collect="always" />
     <linearGradient
-       id="linearGradient23419"
+       id="application-x-desktop-linearGradient23419"
        inkscape:collect="always">
       <stop
-         id="stop23421"
+         id="application-x-desktop-stop23421"
          offset="0"
          style="stop-color:#000000;stop-opacity:1;" />
       <stop
-         id="stop23423"
+         id="application-x-desktop-stop23423"
          offset="1"
          style="stop-color:#000000;stop-opacity:0;" />
     </linearGradient>
@@ -2860,17 +2860,17 @@
        y1="11.1885"
        x1="14.9966"
        gradientUnits="userSpaceOnUse"
-       id="aigrd1-4">
+       id="application-x-desktop-aigrd1-4">
       <stop
-         id="stop3034"
+         id="application-x-desktop-stop3034"
          style="stop-color:#EBEBEB"
          offset="0" />
       <stop
-         id="stop3036"
+         id="application-x-desktop-stop3036"
          style="stop-color:#FFFFFF"
          offset="0.5" />
       <stop
-         id="stop3038"
+         id="application-x-desktop-stop3038"
          style="stop-color:#EBEBEB"
          offset="1" />
     </linearGradient>
@@ -2880,81 +2880,81 @@
        y1="32.4165"
        x1="12.2744"
        gradientUnits="userSpaceOnUse"
-       id="aigrd2-5">
+       id="application-x-desktop-aigrd2-5">
       <stop
-         id="stop3043"
+         id="application-x-desktop-stop3043"
          style="stop-color:#FBFBFB"
          offset="0" />
       <stop
-         id="stop3045"
+         id="application-x-desktop-stop3045"
          style="stop-color:#B6B6B6"
          offset="0.5" />
       <stop
-         id="stop3047"
+         id="application-x-desktop-stop3047"
          style="stop-color:#E4E4E4"
          offset="1" />
     </linearGradient>
     <inkscape:perspective
-       id="perspective18228"
+       id="application-x-desktop-perspective18228"
        inkscape:persp3d-origin="24 : 16 : 1"
        inkscape:vp_z="48 : 24 : 1"
        inkscape:vp_y="0 : 1000 : 0"
        inkscape:vp_x="0 : 24 : 1"
        sodipodi:type="inkscape:persp3d" />
     <inkscape:perspective
-       id="perspective19251"
+       id="application-x-desktop-perspective19251"
        inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
        inkscape:vp_z="1 : 0.5 : 1"
        inkscape:vp_y="0 : 1000 : 0"
        inkscape:vp_x="0 : 0.5 : 1"
        sodipodi:type="inkscape:persp3d" />
     <linearGradient
-       id="linearGradient9910">
+       id="application-x-desktop-linearGradient9910">
       <stop
-         id="stop9912"
+         id="application-x-desktop-stop9912"
          offset="0"
          style="stop-color:#729fcf;stop-opacity:1;" />
       <stop
          style="stop-color:#a5bfda;stop-opacity:1;"
          offset="0.31578946"
-         id="stop9918" />
+         id="application-x-desktop-stop9918" />
       <stop
-         id="stop9914"
+         id="application-x-desktop-stop9914"
          offset="1"
          style="stop-color:#376ca4;stop-opacity:1;" />
     </linearGradient>
     <linearGradient
-       id="linearGradient9920">
+       id="application-x-desktop-linearGradient9920">
       <stop
          style="stop-color:#5b90c8;stop-opacity:1;"
          offset="0"
-         id="stop9922" />
+         id="application-x-desktop-stop9922" />
       <stop
-         id="stop9924"
+         id="application-x-desktop-stop9924"
          offset="0.31578946"
          style="stop-color:#8fb0d1;stop-opacity:1;" />
       <stop
          style="stop-color:#34679d;stop-opacity:1;"
          offset="1"
-         id="stop9926" />
+         id="application-x-desktop-stop9926" />
     </linearGradient>
     <linearGradient
-       id="linearGradient19266">
+       id="application-x-desktop-linearGradient19266">
       <stop
-         id="stop19268"
+         id="application-x-desktop-stop19268"
          offset="0"
          style="stop-color:#729fcf;stop-opacity:1;" />
       <stop
          style="stop-color:#a5bfda;stop-opacity:1;"
          offset="0.31578946"
-         id="stop19270" />
+         id="application-x-desktop-stop19270" />
       <stop
-         id="stop19272"
+         id="application-x-desktop-stop19272"
          offset="1"
          style="stop-color:#376ca4;stop-opacity:1;" />
     </linearGradient>
     <inkscape:perspective
-       id="perspective19690"
+       id="application-x-desktop-perspective19690"
        inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
        inkscape:vp_z="1 : 0.5 : 1"
        inkscape:vp_y="0 : 1000 : 0"
@@ -2966,7 +2966,7 @@
        x2="28.0625"
        y1="5.25"
        x1="31.25"
-       id="linearGradient3284"
+       id="application-x-desktop-linearGradient3284"
        xlink:href="#linearGradient3278"
        inkscape:collect="always" />
     <linearGradient
@@ -2975,7 +2975,7 @@
        x2="27.5"
        y1="24.120338"
        x1="27.5"
-       id="linearGradient3267"
+       id="application-x-desktop-linearGradient3267"
        xlink:href="#linearGradient3261"
        inkscape:collect="always" />
     <linearGradient
@@ -2984,7 +2984,7 @@
        y1="39.532585"
        x1="32.195919"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient3249"
+       id="application-x-desktop-linearGradient3249"
        xlink:href="#linearGradient2397"
        inkscape:collect="always" />
     <radialGradient
@@ -2995,7 +2995,7 @@
        cx="31.489759"
        gradientTransform="matrix(0.9163208,0,2.4558126e-7,0.2494089,2.7809112,31.305092)"
        gradientUnits="userSpaceOnUse"
-       id="radialGradient2231"
+       id="application-x-desktop-radialGradient2231"
        xlink:href="#linearGradient3241"
        inkscape:collect="always" />
     <radialGradient
@@ -3006,88 +3006,88 @@
        cx="10"
        gradientTransform="matrix(1,0,0,0.4166667,0,11.375)"
        gradientUnits="userSpaceOnUse"
-       id="radialGradient2227"
+       id="application-x-desktop-radialGradient2227"
        xlink:href="#linearGradient3232"
        inkscape:collect="always" />
     <linearGradient
        inkscape:collect="always"
-       id="linearGradient3232">
+       id="application-x-desktop-linearGradient3232">
       <stop
          style="stop-color:#000000;stop-opacity:1;"
          offset="0"
-         id="stop3234" />
+         id="application-x-desktop-stop3234" />
       <stop
          style="stop-color:#000000;stop-opacity:0;"
          offset="1"
-         id="stop3236" />
+         id="application-x-desktop-stop3236" />
     </linearGradient>
     <linearGradient
-       id="linearGradient2397"
+       id="application-x-desktop-linearGradient2397"
        inkscape:collect="always">
       <stop
-         id="stop2399"
+         id="application-x-desktop-stop2399"
          offset="0"
          style="stop-color:#ffffff;stop-opacity:1;" />
       <stop
-         id="stop2401"
+         id="application-x-desktop-stop2401"
          offset="1"
          style="stop-color:#ffffff;stop-opacity:0;" />
     </linearGradient>
     <linearGradient
-       id="linearGradient3241">
+       id="application-x-desktop-linearGradient3241">
       <stop
          style="stop-color:#729fcf;stop-opacity:1"
          offset="0"
-         id="stop3243" />
+         id="application-x-desktop-stop3243" />
       <stop
          style="stop-color:#729fcf;stop-opacity:0"
          offset="1"
-         id="stop3245" />
+         id="application-x-desktop-stop3245" />
     </linearGradient>
     <linearGradient
-       id="linearGradient3261"
+       id="application-x-desktop-linearGradient3261"
        inkscape:collect="always">
       <stop
-         id="stop3263"
+         id="application-x-desktop-stop3263"
          offset="0"
          style="stop-color:#ffffff;stop-opacity:1;" />
       <stop
-         id="stop3265"
+         id="application-x-desktop-stop3265"
          offset="1"
          style="stop-color:#ffffff;stop-opacity:0;" />
     </linearGradient>
     <linearGradient
-       id="linearGradient3278"
+       id="application-x-desktop-linearGradient3278"
        inkscape:collect="always">
       <stop
-         id="stop3280"
+         id="application-x-desktop-stop3280"
          offset="0"
          style="stop-color:#ffffff;stop-opacity:1;" />
       <stop
-         id="stop3282"
+         id="application-x-desktop-stop3282"
          offset="1"
          style="stop-color:#ffffff;stop-opacity:0;" />
     </linearGradient>
     <linearGradient
-       id="linearGradient3290">
+       id="application-x-desktop-linearGradient3290">
       <stop
-         id="stop3292"
+         id="application-x-desktop-stop3292"
          offset="0"
          style="stop-color:#3465a4;stop-opacity:1" />
       <stop
-         id="stop3294"
+         id="application-x-desktop-stop3294"
          offset="1"
          style="stop-color:#729fcf;stop-opacity:1" />
     </linearGradient>
     <inkscape:perspective
-       id="perspective38"
+       id="application-x-desktop-perspective38"
        inkscape:persp3d-origin="24 : 16 : 1"
        inkscape:vp_z="48 : 24 : 1"
        inkscape:vp_y="0 : 1000 : 0"
        inkscape:vp_x="0 : 24 : 1"
        sodipodi:type="inkscape:persp3d" />
     <inkscape:perspective
-       id="perspective20464"
+       id="application-x-desktop-perspective20464"
        inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
        inkscape:vp_z="1 : 0.5 : 1"
        inkscape:vp_y="0 : 1000 : 0"
@@ -3100,12 +3100,12 @@
        x1="56.527302"
        gradientTransform="translate(-239.5726,-207.5165)"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient1981"
+       id="application-x-desktop-linearGradient1981"
        xlink:href="#XMLID_9_-5"
        inkscape:collect="always" />
     <linearGradient
        gradientTransform="translate(-239.5726,-207.5165)"
-       id="XMLID_9_-5"
+       id="application-x-desktop-XMLID_9_-5"
        gradientUnits="userSpaceOnUse"
        x1="56.527302"
        y1="153.2793"
@@ -3114,23 +3114,23 @@
       <stop
          offset="0"
          style="stop-color:#0066CC"
-         id="stop230" />
+         id="application-x-desktop-stop230" />
       <stop
          offset="0.1414"
          style="stop-color:#0D73D9"
-         id="stop231" />
+         id="application-x-desktop-stop231" />
       <stop
          offset="0.4377"
          style="stop-color:#2288EE"
-         id="stop232" />
+         id="application-x-desktop-stop232" />
       <stop
          offset="0.7273"
          style="stop-color:#2F95FB"
-         id="stop233" />
+         id="application-x-desktop-stop233" />
       <stop
          offset="1"
          style="stop-color:#3399FF"
-         id="stop234" />
+         id="application-x-desktop-stop234" />
     </linearGradient>
     <linearGradient
        y2="188.2337"
@@ -3139,12 +3139,12 @@
        x1="68.517097"
        gradientTransform="translate(-239.5726,-207.5165)"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient1983"
+       id="application-x-desktop-linearGradient1983"
        xlink:href="#XMLID_10_-0"
        inkscape:collect="always" />
     <linearGradient
        gradientTransform="translate(-239.5726,-207.5165)"
-       id="XMLID_10_-0"
+       id="application-x-desktop-XMLID_10_-0"
        gradientUnits="userSpaceOnUse"
        x1="68.517097"
        y1="180.4834"
@@ -3153,11 +3153,11 @@
       <stop
          offset="0"
          style="stop-color:#F9F9F9"
-         id="stop246" />
+         id="application-x-desktop-stop246" />
       <stop
          offset="1"
          style="stop-color:#3399FF"
-         id="stop247" />
+         id="application-x-desktop-stop247" />
     </linearGradient>
     <linearGradient
        y2="193.12601"
@@ -3166,12 +3166,12 @@
        x1="108.6245"
        gradientTransform="translate(-239.5726,-207.5165)"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient1985"
+       id="application-x-desktop-linearGradient1985"
        xlink:href="#XMLID_11_-7"
        inkscape:collect="always" />
     <linearGradient
        gradientTransform="translate(-239.5726,-207.5165)"
-       id="XMLID_11_-7"
+       id="application-x-desktop-XMLID_11_-7"
        gradientUnits="userSpaceOnUse"
        x1="108.6245"
        y1="205.37601"
@@ -3180,14 +3180,14 @@
       <stop
          offset="0"
          style="stop-color:#FFFFFF"
-         id="stop253-4" />
+         id="application-x-desktop-stop253-4" />
       <stop
          offset="1"
          style="stop-color:#3399FF"
-         id="stop254-7" />
+         id="application-x-desktop-stop254-7" />
     </linearGradient>
     <linearGradient
-       id="XMLID_5_-5"
+       id="application-x-desktop-XMLID_5_-5"
        gradientUnits="userSpaceOnUse"
        x1="170.0498"
        y1="223.98441"
@@ -3196,14 +3196,14 @@
       <stop
          offset="0"
          style="stop-color:#AFB0CB"
-         id="stop196-7" />
+         id="application-x-desktop-stop196-7" />
       <stop
          offset="1"
          style="stop-color:#CBD5E8"
-         id="stop197" />
+         id="application-x-desktop-stop197" />
     </linearGradient>
     <linearGradient
-       id="XMLID_6_-4"
+       id="application-x-desktop-XMLID_6_-4"
        gradientUnits="userSpaceOnUse"
        x1="179.1035"
        y1="134.5898"
@@ -3212,14 +3212,14 @@
       <stop
          offset="0"
          style="stop-color:#D8E1ED"
-         id="stop203" />
+         id="application-x-desktop-stop203" />
       <stop
          offset="1"
          style="stop-color:#FFFFFF"
-         id="stop204" />
+         id="application-x-desktop-stop204" />
     </linearGradient>
     <linearGradient
-       id="XMLID_7_-2"
+       id="application-x-desktop-XMLID_7_-2"
        gradientUnits="userSpaceOnUse"
        x1="105.0762"
        y1="194.04691"
@@ -3228,14 +3228,14 @@
       <stop
          offset="0"
          style="stop-color:#FFFFFF"
-         id="stop210" />
+         id="application-x-desktop-stop210" />
       <stop
          offset="1"
          style="stop-color:#D8E1ED"
-         id="stop211" />
+         id="application-x-desktop-stop211" />
     </linearGradient>
     <linearGradient
-       id="XMLID_8_-0"
+       id="application-x-desktop-XMLID_8_-0"
        gradientUnits="userSpaceOnUse"
        x1="178.2188"
        y1="169.87109"
@@ -3244,16 +3244,16 @@
       <stop
          offset="0"
          style="stop-color:#ECEAF4"
-         id="stop221" />
+         id="application-x-desktop-stop221" />
       <stop
          offset="1"
          style="stop-color:#FFFFFF"
-         id="stop222" />
+         id="application-x-desktop-stop222" />
     </linearGradient>
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_5_-5"
-       id="linearGradient20643"
+       id="application-x-desktop-linearGradient20643"
        gradientUnits="userSpaceOnUse"
        x1="170.0498"
        y1="223.98441"
@@ -3262,7 +3262,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_6_-4"
-       id="linearGradient20645"
+       id="application-x-desktop-linearGradient20645"
        gradientUnits="userSpaceOnUse"
        x1="179.1035"
        y1="134.5898"
@@ -3271,7 +3271,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_7_-2"
-       id="linearGradient20647"
+       id="application-x-desktop-linearGradient20647"
        gradientUnits="userSpaceOnUse"
        x1="105.0762"
        y1="194.04691"
@@ -3280,7 +3280,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_8_-0"
-       id="linearGradient20649"
+       id="application-x-desktop-linearGradient20649"
        gradientUnits="userSpaceOnUse"
        x1="178.2188"
        y1="169.87109"
@@ -3289,7 +3289,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_9_-5"
-       id="linearGradient20651"
+       id="application-x-desktop-linearGradient20651"
        gradientUnits="userSpaceOnUse"
        gradientTransform="translate(-239.5726,-207.5165)"
        x1="56.527302"
@@ -3299,7 +3299,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_10_-0"
-       id="linearGradient20653"
+       id="application-x-desktop-linearGradient20653"
        gradientUnits="userSpaceOnUse"
        gradientTransform="translate(-239.5726,-207.5165)"
        x1="68.517097"
@@ -3309,7 +3309,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_11_-7"
-       id="linearGradient20655"
+       id="application-x-desktop-linearGradient20655"
        gradientUnits="userSpaceOnUse"
        gradientTransform="translate(-239.5726,-207.5165)"
        x1="108.6245"
@@ -3317,7 +3317,7 @@
        x2="96.374496"
        y2="193.12601" />
     <inkscape:perspective
-       id="perspective20859"
+       id="application-x-desktop-perspective20859"
        inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
        inkscape:vp_z="1 : 0.5 : 1"
        inkscape:vp_y="0 : 1000 : 0"
@@ -3330,17 +3330,17 @@
        x2="33.237278"
        y1="-5.6784024"
        x1="-5.873251"
-       id="linearGradient2052"
+       id="application-x-desktop-linearGradient2052"
        xlink:href="#linearGradient617"
        inkscape:collect="always" />
     <linearGradient
-       id="linearGradient617">
+       id="application-x-desktop-linearGradient617">
       <stop
-         id="stop618"
+         id="application-x-desktop-stop618"
          offset="0.0000000"
          style="stop-color:#ffffff;stop-opacity:1.0000000;" />
       <stop
-         id="stop619"
+         id="application-x-desktop-stop619"
          offset="1.0000000"
          style="stop-color:#565248;stop-opacity:1.0000000;" />
     </linearGradient>
@@ -3351,17 +3351,17 @@
        y1="46.886299"
        x1="34.878017"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient2054"
+       id="application-x-desktop-linearGradient2054"
        xlink:href="#linearGradient617"
        inkscape:collect="always" />
     <linearGradient
-       id="linearGradient20868">
+       id="application-x-desktop-linearGradient20868">
       <stop
-         id="stop20870"
+         id="application-x-desktop-stop20870"
          offset="0.0000000"
          style="stop-color:#ffffff;stop-opacity:1.0000000;" />
       <stop
-         id="stop20872"
+         id="application-x-desktop-stop20872"
          offset="1.0000000"
          style="stop-color:#565248;stop-opacity:1.0000000;" />
     </linearGradient>
@@ -3373,17 +3373,17 @@
        cx="27.863903"
        gradientTransform="scale(0.995173,1.00485)"
        gradientUnits="userSpaceOnUse"
-       id="radialGradient2056"
+       id="application-x-desktop-radialGradient2056"
        xlink:href="#linearGradient613"
        inkscape:collect="always" />
     <linearGradient
-       id="linearGradient613">
+       id="application-x-desktop-linearGradient613">
       <stop
-         id="stop614"
+         id="application-x-desktop-stop614"
          offset="0.0000000"
          style="stop-color:#ffffff;stop-opacity:0.0000000;" />
       <stop
-         id="stop615"
+         id="application-x-desktop-stop615"
          offset="1.0000000"
          style="stop-color:#898989;stop-opacity:0.45528457;" />
     </linearGradient>
@@ -3394,24 +3394,24 @@
        x2="51.02137"
        y1="54.513756"
        x1="43.609425"
-       id="linearGradient2058"
+       id="application-x-desktop-linearGradient2058"
        xlink:href="#linearGradient617"
        inkscape:collect="always" />
     <linearGradient
-       id="linearGradient20879">
+       id="application-x-desktop-linearGradient20879">
       <stop
-         id="stop20881"
+         id="application-x-desktop-stop20881"
          offset="0.0000000"
          style="stop-color:#ffffff;stop-opacity:1.0000000;" />
       <stop
-         id="stop20883"
+         id="application-x-desktop-stop20883"
          offset="1.0000000"
          style="stop-color:#565248;stop-opacity:1.0000000;" />
     </linearGradient>
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient617"
-       id="linearGradient20960"
+       id="application-x-desktop-linearGradient20960"
        gradientUnits="userSpaceOnUse"
        gradientTransform="scale(0.995405,1.004617)"
        x1="-5.873251"
@@ -3421,7 +3421,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient617"
-       id="linearGradient20962"
+       id="application-x-desktop-linearGradient20962"
        gradientUnits="userSpaceOnUse"
        gradientTransform="scale(0.995378,1.004644)"
        x1="34.878017"
@@ -3431,7 +3431,7 @@
     <radialGradient
        inkscape:collect="always"
        xlink:href="#linearGradient613"
-       id="radialGradient20964"
+       id="application-x-desktop-radialGradient20964"
        gradientUnits="userSpaceOnUse"
        gradientTransform="scale(0.995173,1.00485)"
        cx="27.863903"
@@ -3442,7 +3442,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient617"
-       id="linearGradient20966"
+       id="application-x-desktop-linearGradient20966"
        gradientUnits="userSpaceOnUse"
        gradientTransform="scale(0.995228,1.004794)"
        x1="43.609425"
@@ -3450,14 +3450,14 @@
        x2="51.02137"
        y2="33.552017" />
     <inkscape:perspective
-       id="perspective21513"
+       id="application-x-desktop-perspective21513"
        inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
        inkscape:vp_z="1 : 0.5 : 1"
        inkscape:vp_y="0 : 1000 : 0"
        inkscape:vp_x="0 : 0.5 : 1"
        sodipodi:type="inkscape:persp3d" />
     <linearGradient
-       id="XMLID_9_-56"
+       id="application-x-desktop-XMLID_9_-56"
        gradientUnits="userSpaceOnUse"
        x1="196.1738"
        y1="125.5425"
@@ -3466,14 +3466,14 @@
       <stop
          offset="0"
          style="stop-color:#0035ED"
-         id="stop574" />
+         id="application-x-desktop-stop574" />
       <stop
          offset="1"
          style="stop-color:#0032A4"
-         id="stop2148" />
+         id="application-x-desktop-stop2148" />
     </linearGradient>
     <linearGradient
-       id="XMLID_10_-36"
+       id="application-x-desktop-XMLID_10_-36"
        gradientUnits="userSpaceOnUse"
        x1="97.9795"
        y1="93.183098"
@@ -3482,14 +3482,14 @@
       <stop
          offset="0"
          style="stop-color:#006DFF"
-         id="stop581" />
+         id="application-x-desktop-stop581" />
       <stop
          offset="1"
          style="stop-color:#57ADFF"
-         id="stop582" />
+         id="application-x-desktop-stop582" />
     </linearGradient>
     <linearGradient
-       id="XMLID_11_-5"
+       id="application-x-desktop-XMLID_11_-5"
        gradientUnits="userSpaceOnUse"
        x1="99.923302"
        y1="85.371101"
@@ -3498,14 +3498,14 @@
       <stop
          offset="0"
          style="stop-color:#FFFFFF"
-         id="stop588" />
+         id="application-x-desktop-stop588" />
       <stop
          offset="1"
          style="stop-color:#57ADFF"
-         id="stop589" />
+         id="application-x-desktop-stop589" />
     </linearGradient>
     <linearGradient
-       id="XMLID_12_-3"
+       id="application-x-desktop-XMLID_12_-3"
        gradientUnits="userSpaceOnUse"
        x1="120.3813"
        y1="151.0215"
@@ -3514,32 +3514,32 @@
       <stop
          offset="0"
          style="stop-color:#FFFFFF"
-         id="stop597" />
+         id="application-x-desktop-stop597" />
       <stop
          offset="0.2799"
          style="stop-color:#FCFCFD"
-         id="stop598" />
+         id="application-x-desktop-stop598" />
       <stop
          offset="0.4896"
          style="stop-color:#F2F2F6"
-         id="stop599" />
+         id="application-x-desktop-stop599" />
       <stop
          offset="0.6764"
          style="stop-color:#E2E2EA"
-         id="stop600" />
+         id="application-x-desktop-stop600" />
       <stop
          offset="0.8489"
          style="stop-color:#CCCCD9"
-         id="stop601" />
+         id="application-x-desktop-stop601" />
       <stop
          offset="1"
          style="stop-color:#B1B1C5"
-         id="stop602" />
+         id="application-x-desktop-stop602" />
     </linearGradient>
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_9_-56"
-       id="linearGradient21666"
+       id="application-x-desktop-linearGradient21666"
        gradientUnits="userSpaceOnUse"
        x1="196.1738"
        y1="125.5425"
@@ -3548,7 +3548,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_10_-36"
-       id="linearGradient21668"
+       id="application-x-desktop-linearGradient21668"
        gradientUnits="userSpaceOnUse"
        x1="97.9795"
        y1="93.183098"
@@ -3557,7 +3557,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_11_-5"
-       id="linearGradient21670"
+       id="application-x-desktop-linearGradient21670"
        gradientUnits="userSpaceOnUse"
        x1="99.923302"
        y1="85.371101"
@@ -3566,14 +3566,14 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_12_-3"
-       id="linearGradient21672"
+       id="application-x-desktop-linearGradient21672"
        gradientUnits="userSpaceOnUse"
        x1="120.3813"
        y1="151.0215"
        x2="120.3813"
        y2="93.569298" />
     <inkscape:perspective
-       id="perspective21723"
+       id="application-x-desktop-perspective21723"
        inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
        inkscape:vp_z="1 : 0.5 : 1"
        inkscape:vp_y="0 : 1000 : 0"
@@ -3582,7 +3582,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_9_-56-6"
-       id="linearGradient21700"
+       id="application-x-desktop-linearGradient21700"
        gradientUnits="userSpaceOnUse"
        x1="196.1738"
        y1="125.5425"
@@ -3590,7 +3590,7 @@
        y2="125.5447"
        gradientTransform="matrix(0.187435,0,0,0.187435,8.008413,-8.8769217)" />
     <linearGradient
-       id="XMLID_9_-56-6"
+       id="application-x-desktop-XMLID_9_-56-6"
        gradientUnits="userSpaceOnUse"
        x1="196.1738"
        y1="125.5425"
@@ -3599,16 +3599,16 @@
       <stop
          offset="0"
          style="stop-color:#0035ED"
-         id="stop574-0" />
+         id="application-x-desktop-stop574-0" />
       <stop
          offset="1"
          style="stop-color:#0032A4"
-         id="stop2148-0" />
+         id="application-x-desktop-stop2148-0" />
     </linearGradient>
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_10_-36-4"
-       id="linearGradient21697"
+       id="application-x-desktop-linearGradient21697"
        gradientUnits="userSpaceOnUse"
        x1="97.9795"
        y1="93.183098"
@@ -3616,7 +3616,7 @@
        y2="157.66299"
        gradientTransform="matrix(0.187435,0,0,0.187435,8.008413,-8.8769217)" />
     <linearGradient
-       id="XMLID_10_-36-4"
+       id="application-x-desktop-XMLID_10_-36-4"
        gradientUnits="userSpaceOnUse"
        x1="97.9795"
        y1="93.183098"
@@ -3625,16 +3625,16 @@
       <stop
          offset="0"
          style="stop-color:#006DFF"
-         id="stop581-1" />
+         id="application-x-desktop-stop581-1" />
       <stop
          offset="1"
          style="stop-color:#57ADFF"
-         id="stop582-6" />
+         id="application-x-desktop-stop582-6" />
     </linearGradient>
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_11_-5-3"
-       id="linearGradient21694"
+       id="application-x-desktop-linearGradient21694"
        gradientUnits="userSpaceOnUse"
        x1="99.923302"
        y1="85.371101"
@@ -3642,7 +3642,7 @@
        y2="131.70239"
        gradientTransform="matrix(0.187435,0,0,0.187435,8.008413,-8.8769217)" />
     <linearGradient
-       id="XMLID_11_-5-3"
+       id="application-x-desktop-XMLID_11_-5-3"
        gradientUnits="userSpaceOnUse"
        x1="99.923302"
        y1="85.371101"
@@ -3651,23 +3651,23 @@
       <stop
          offset="0"
          style="stop-color:#FFFFFF"
-         id="stop588-9" />
+         id="application-x-desktop-stop588-9" />
       <stop
          offset="1"
          style="stop-color:#57ADFF"
-         id="stop589-0" />
+         id="application-x-desktop-stop589-0" />
     </linearGradient>
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_12_-3-1"
-       id="linearGradient21672-6"
+       id="application-x-desktop-linearGradient21672-6"
        gradientUnits="userSpaceOnUse"
        x1="120.3813"
        y1="151.0215"
        x2="120.3813"
        y2="93.569298" />
     <linearGradient
-       id="XMLID_12_-3-1"
+       id="application-x-desktop-XMLID_12_-3-1"
        gradientUnits="userSpaceOnUse"
        x1="120.3813"
        y1="151.0215"
@@ -3676,27 +3676,27 @@
       <stop
          offset="0"
          style="stop-color:#FFFFFF"
-         id="stop597-6" />
+         id="application-x-desktop-stop597-6" />
       <stop
          offset="0.2799"
          style="stop-color:#FCFCFD"
-         id="stop598-8" />
+         id="application-x-desktop-stop598-8" />
       <stop
          offset="0.4896"
          style="stop-color:#F2F2F6"
-         id="stop599-6" />
+         id="application-x-desktop-stop599-6" />
       <stop
          offset="0.6764"
          style="stop-color:#E2E2EA"
-         id="stop600-4" />
+         id="application-x-desktop-stop600-4" />
       <stop
          offset="0.8489"
          style="stop-color:#CCCCD9"
-         id="stop601-9" />
+         id="application-x-desktop-stop601-9" />
       <stop
          offset="1"
          style="stop-color:#B1B1C5"
-         id="stop602-4" />
+         id="application-x-desktop-stop602-4" />
     </linearGradient>
     <linearGradient
        y2="93.569298"
@@ -3704,13 +3704,13 @@
        y1="151.0215"
        x1="120.3813"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient21756"
+       id="application-x-desktop-linearGradient21756"
        xlink:href="#XMLID_12_-3-1"
        inkscape:collect="always" />
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_9_-56-6"
-       id="linearGradient21825"
+       id="application-x-desktop-linearGradient21825"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(0.187435,0,0,0.187435,8.008413,-8.8769217)"
        x1="196.1738"
@@ -3720,7 +3720,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_10_-36-4"
-       id="linearGradient21827"
+       id="application-x-desktop-linearGradient21827"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(0.187435,0,0,0.187435,8.008413,-8.8769217)"
        x1="97.9795"
@@ -3730,7 +3730,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_11_-5-3"
-       id="linearGradient21829"
+       id="application-x-desktop-linearGradient21829"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(0.187435,0,0,0.187435,8.008413,-8.8769217)"
        x1="99.923302"
@@ -3738,14 +3738,14 @@
        x2="146.2547"
        y2="131.70239" />
     <inkscape:perspective
-       id="perspective22034"
+       id="application-x-desktop-perspective22034"
        inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
        inkscape:vp_z="1 : 0.5 : 1"
        inkscape:vp_y="0 : 1000 : 0"
        inkscape:vp_x="0 : 0.5 : 1"
        sodipodi:type="inkscape:persp3d" />
     <inkscape:perspective
-       id="perspective22357"
+       id="application-x-desktop-perspective22357"
        inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
        inkscape:vp_z="1 : 0.5 : 1"
        inkscape:vp_y="0 : 1000 : 0"
@@ -3754,7 +3754,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_3_-4"
-       id="linearGradient2362"
+       id="application-x-desktop-linearGradient2362"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(1.570947,0,0,1.570947,-68.3412,-138.0986)"
        x1="111.7876"
@@ -3767,49 +3767,49 @@
        y1="230.2852"
        x1="111.7876"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_3_-4"
+       id="application-x-desktop-XMLID_3_-4"
        gradientTransform="matrix(1.5709466,0,0,1.5709466,-72.112385,-74.103341)">
       <stop
-         id="stop3166"
+         id="application-x-desktop-stop3166"
          style="stop-color:#FFFFFF"
          offset="0" />
       <stop
-         id="stop3167"
+         id="application-x-desktop-stop3167"
          style="stop-color:#FAFAFA"
          offset="0.1019" />
       <stop
-         id="stop3168"
+         id="application-x-desktop-stop3168"
          style="stop-color:#EBEBEB"
          offset="0.2256" />
       <stop
-         id="stop3169"
+         id="application-x-desktop-stop3169"
          style="stop-color:#D2D2D2"
          offset="0.3606" />
       <stop
-         id="stop3170"
+         id="application-x-desktop-stop3170"
          style="stop-color:#B0B0B0"
          offset="0.5037" />
       <stop
-         id="stop3171"
+         id="application-x-desktop-stop3171"
          style="stop-color:#848484"
          offset="0.6532" />
       <stop
-         id="stop3172"
+         id="application-x-desktop-stop3172"
          style="stop-color:#4E4E4E"
          offset="0.8081" />
       <stop
-         id="stop3173"
+         id="application-x-desktop-stop3173"
          style="stop-color:#0F0F0F"
          offset="0.9646" />
       <stop
-         id="stop3174"
+         id="application-x-desktop-stop3174"
          style="stop-color:#000000"
          offset="1" />
     </linearGradient>
     <radialGradient
        inkscape:collect="always"
        xlink:href="#XMLID_4_-46"
-       id="radialGradient2364"
+       id="application-x-desktop-radialGradient2364"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(2.133345,-0.977129,0.81972,1.789779,-1230.711,-1528.965)"
        cx="223.2383"
@@ -3825,20 +3825,20 @@
        r="45.424"
        cy="994.02441"
        cx="223.2383"
-       id="XMLID_4_-46">
+       id="application-x-desktop-XMLID_4_-46">
       <stop
-         id="stop3180"
+         id="application-x-desktop-stop3180"
          style="stop-color:#FFFFFF"
          offset="0" />
       <stop
-         id="stop3181"
+         id="application-x-desktop-stop3181"
          style="stop-color:#000000"
          offset="1" />
     </radialGradient>
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_5_-00"
-       id="linearGradient2366"
+       id="application-x-desktop-linearGradient2366"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(1.570947,0,0,1.570947,-68.3412,-138.0986)"
        x1="131.50101"
@@ -3851,21 +3851,21 @@
        y1="96.0942"
        x1="131.50101"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_5_-00"
+       id="application-x-desktop-XMLID_5_-00"
        gradientTransform="matrix(1.5709466,0,0,1.5709466,-72.112385,-74.103341)">
       <stop
-         id="stop3188"
+         id="application-x-desktop-stop3188"
          style="stop-color:#FFFFFF"
          offset="0" />
       <stop
-         id="stop3189"
+         id="application-x-desktop-stop3189"
          style="stop-color:#000000"
          offset="1" />
     </linearGradient>
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_6_-8"
-       id="linearGradient2368"
+       id="application-x-desktop-linearGradient2368"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(1.570947,0,0,1.570947,-68.3412,-138.0986)"
        x1="139.91209"
@@ -3878,21 +3878,21 @@
        y1="98.640602"
        x1="139.91209"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_6_-8"
+       id="application-x-desktop-XMLID_6_-8"
        gradientTransform="matrix(1.5709466,0,0,1.5709466,-72.112385,-74.103341)">
       <stop
-         id="stop3196"
+         id="application-x-desktop-stop3196"
          style="stop-color:#BBBBBB"
          offset="0" />
       <stop
-         id="stop3197"
+         id="application-x-desktop-stop3197"
          style="stop-color:#888888"
          offset="1" />
     </linearGradient>
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_7_-9"
-       id="linearGradient2370"
+       id="application-x-desktop-linearGradient2370"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(1.570947,0,0,1.570947,-68.3412,-138.0986)"
        x1="145.959"
@@ -3905,45 +3905,45 @@
        y1="93.064499"
        x1="145.959"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_7_-9"
+       id="application-x-desktop-XMLID_7_-9"
        gradientTransform="matrix(1.5709466,0,0,1.5709466,-72.112385,-74.103341)">
       <stop
-         id="stop3203"
+         id="application-x-desktop-stop3203"
          style="stop-color:#FF9200"
          offset="0" />
       <stop
-         id="stop3204"
+         id="application-x-desktop-stop3204"
          style="stop-color:#FF0000"
          offset="0.264" />
       <stop
-         id="stop3205"
+         id="application-x-desktop-stop3205"
          style="stop-color:#FA0000"
          offset="0.3747" />
       <stop
-         id="stop3206"
+         id="application-x-desktop-stop3206"
          style="stop-color:#EB0000"
          offset="0.5089" />
       <stop
-         id="stop3207"
+         id="application-x-desktop-stop3207"
          style="stop-color:#D20000"
          offset="0.6554" />
       <stop
-         id="stop3208"
+         id="application-x-desktop-stop3208"
          style="stop-color:#B00000"
          offset="0.8106" />
       <stop
-         id="stop3209"
+         id="application-x-desktop-stop3209"
          style="stop-color:#850000"
          offset="0.9711" />
       <stop
-         id="stop3210"
+         id="application-x-desktop-stop3210"
          style="stop-color:#7C0000"
          offset="1" />
     </linearGradient>
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_8_-8"
-       id="linearGradient2372"
+       id="application-x-desktop-linearGradient2372"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(1.570947,0,0,1.570947,-68.3412,-138.0986)"
        x1="158.666"
@@ -3956,21 +3956,21 @@
        y1="69.667"
        x1="158.666"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_8_-8"
+       id="application-x-desktop-XMLID_8_-8"
        gradientTransform="matrix(1.5709466,0,0,1.5709466,-72.112385,-74.103341)">
       <stop
-         id="stop3218"
+         id="application-x-desktop-stop3218"
          style="stop-color:#FF6D00"
          offset="0" />
       <stop
-         id="stop3219"
+         id="application-x-desktop-stop3219"
          style="stop-color:#FF3300"
          offset="1" />
     </linearGradient>
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_9_-6"
-       id="linearGradient2374"
+       id="application-x-desktop-linearGradient2374"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(1.570947,0,0,1.570947,-68.3412,-138.0986)"
        x1="160.666"
@@ -3983,21 +3983,21 @@
        y1="69.8423"
        x1="160.666"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_9_-6"
+       id="application-x-desktop-XMLID_9_-6"
        gradientTransform="matrix(1.5709466,0,0,1.5709466,-72.112385,-74.103341)">
       <stop
-         id="stop3225"
+         id="application-x-desktop-stop3225"
          style="stop-color:#FFAE00"
          offset="0" />
       <stop
-         id="stop3226"
+         id="application-x-desktop-stop3226"
          style="stop-color:#FFF030"
          offset="1" />
     </linearGradient>
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_10_-07"
-       id="linearGradient2376"
+       id="application-x-desktop-linearGradient2376"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(1.570947,0,0,1.570947,-68.3412,-138.0986)"
        x1="169.2207"
@@ -4010,21 +4010,21 @@
        y1="81.175797"
        x1="169.2207"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_10_-07"
+       id="application-x-desktop-XMLID_10_-07"
        gradientTransform="matrix(1.5709466,0,0,1.5709466,-72.112385,-74.103341)">
       <stop
-         id="stop3232"
+         id="application-x-desktop-stop3232"
          style="stop-color:#FF6D00"
          offset="0" />
       <stop
-         id="stop3233"
+         id="application-x-desktop-stop3233"
          style="stop-color:#FF3300"
          offset="1" />
     </linearGradient>
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_11_-4"
-       id="linearGradient2378"
+       id="application-x-desktop-linearGradient2378"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(1.570947,0,0,1.570947,-68.3412,-138.0986)"
        x1="171.38091"
@@ -4037,21 +4037,21 @@
        y1="80.176804"
        x1="171.38091"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_11_-4"
+       id="application-x-desktop-XMLID_11_-4"
        gradientTransform="matrix(1.5709466,0,0,1.5709466,-72.112385,-74.103341)">
       <stop
-         id="stop3239"
+         id="application-x-desktop-stop3239"
          style="stop-color:#FFAE00"
          offset="0" />
       <stop
-         id="stop3240"
+         id="application-x-desktop-stop3240"
          style="stop-color:#FFF030"
          offset="1" />
     </linearGradient>
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_12_-6"
-       id="linearGradient2380"
+       id="application-x-desktop-linearGradient2380"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(1.570947,0,0,1.570947,-68.3412,-138.0986)"
        x1="170.4492"
@@ -4064,21 +4064,21 @@
        y1="100.71"
        x1="170.4492"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_12_-6"
+       id="application-x-desktop-XMLID_12_-6"
        gradientTransform="matrix(1.5709466,0,0,1.5709466,-72.112385,-74.103341)">
       <stop
-         id="stop3246"
+         id="application-x-desktop-stop3246"
          style="stop-color:#FF6D00"
          offset="0" />
       <stop
-         id="stop3247"
+         id="application-x-desktop-stop3247"
          style="stop-color:#FF3300"
          offset="1" />
     </linearGradient>
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_13_-52"
-       id="linearGradient2382"
+       id="application-x-desktop-linearGradient2382"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(1.570947,0,0,1.570947,-68.3412,-138.0986)"
        x1="172.3457"
@@ -4091,14 +4091,14 @@
        y1="99.710899"
        x1="172.3457"
        gradientUnits="userSpaceOnUse"
-       id="XMLID_13_-52"
+       id="application-x-desktop-XMLID_13_-52"
        gradientTransform="matrix(1.5709466,0,0,1.5709466,-72.112385,-74.103341)">
       <stop
-         id="stop3253"
+         id="application-x-desktop-stop3253"
          style="stop-color:#FFAE00"
          offset="0" />
       <stop
-         id="stop3254"
+         id="application-x-desktop-stop3254"
          style="stop-color:#FFF030"
          offset="1" />
     </linearGradient>
@@ -4109,13 +4109,13 @@
        x1="172.3457"
        gradientTransform="matrix(1.570947,0,0,1.570947,-68.3412,-138.0986)"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient22434"
+       id="application-x-desktop-linearGradient22434"
        xlink:href="#XMLID_13_-52"
        inkscape:collect="always" />
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_3_-4"
-       id="linearGradient22591"
+       id="application-x-desktop-linearGradient22591"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(1.570947,0,0,1.570947,-68.3412,-138.0986)"
        x1="111.7876"
@@ -4125,7 +4125,7 @@
     <radialGradient
        inkscape:collect="always"
        xlink:href="#XMLID_4_-46"
-       id="radialGradient22593"
+       id="application-x-desktop-radialGradient22593"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(2.133345,-0.977129,0.81972,1.789779,-1230.711,-1528.965)"
        cx="223.2383"
@@ -4136,7 +4136,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_5_-00"
-       id="linearGradient22595"
+       id="application-x-desktop-linearGradient22595"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(1.570947,0,0,1.570947,-68.3412,-138.0986)"
        x1="131.50101"
@@ -4146,7 +4146,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_6_-8"
-       id="linearGradient22597"
+       id="application-x-desktop-linearGradient22597"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(1.570947,0,0,1.570947,-68.3412,-138.0986)"
        x1="139.91209"
@@ -4156,7 +4156,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_7_-9"
-       id="linearGradient22599"
+       id="application-x-desktop-linearGradient22599"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(1.570947,0,0,1.570947,-68.3412,-138.0986)"
        x1="145.959"
@@ -4166,7 +4166,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_8_-8"
-       id="linearGradient22601"
+       id="application-x-desktop-linearGradient22601"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(1.570947,0,0,1.570947,-68.3412,-138.0986)"
        x1="158.666"
@@ -4176,7 +4176,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_9_-6"
-       id="linearGradient22603"
+       id="application-x-desktop-linearGradient22603"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(1.570947,0,0,1.570947,-68.3412,-138.0986)"
        x1="160.666"
@@ -4186,7 +4186,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_10_-07"
-       id="linearGradient22605"
+       id="application-x-desktop-linearGradient22605"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(1.570947,0,0,1.570947,-68.3412,-138.0986)"
        x1="169.2207"
@@ -4196,7 +4196,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_11_-4"
-       id="linearGradient22607"
+       id="application-x-desktop-linearGradient22607"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(1.570947,0,0,1.570947,-68.3412,-138.0986)"
        x1="171.38091"
@@ -4206,7 +4206,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#XMLID_12_-6"
-       id="linearGradient22609"
+       id="application-x-desktop-linearGradient22609"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(1.570947,0,0,1.570947,-68.3412,-138.0986)"
        x1="170.4492"
@@ -4214,14 +4214,14 @@
        x2="194.9375"
        y2="100.71" />
     <inkscape:perspective
-       id="perspective22770"
+       id="application-x-desktop-perspective22770"
        inkscape:persp3d-origin="0.5 : 0.33333333 : 1"
        inkscape:vp_z="1 : 0.5 : 1"
        inkscape:vp_y="0 : 1000 : 0"
        inkscape:vp_x="0 : 0.5 : 1"
        sodipodi:type="inkscape:persp3d" />
     <radialGradient
-       id="aigrd5-9"
+       id="application-x-desktop-aigrd5-9"
        cx="19.273399"
        cy="13.0234"
        r="20.1525"
@@ -4231,16 +4231,16 @@
       <stop
          offset="0"
          style="stop-color:#23ACCD"
-         id="stop22656" />
+         id="application-x-desktop-stop22656" />
       <stop
          offset="1"
          style="stop-color:#274773"
-         id="stop22658" />
+         id="application-x-desktop-stop22658" />
     </radialGradient>
     <radialGradient
        inkscape:collect="always"
        xlink:href="#aigrd5-9"
-       id="radialGradient22829"
+       id="application-x-desktop-radialGradient22829"
        gradientUnits="userSpaceOnUse"
        cx="19.273399"
        cy="13.0234"
@@ -4253,20 +4253,20 @@
        inkscape:vp_y="0 : 1000 : 0"
        inkscape:vp_z="64 : 32 : 1"
        inkscape:persp3d-origin="32 : 21.333333 : 1"
-       id="perspective93" />
+       id="application-x-desktop-perspective93" />
     <radialGradient
        gradientTransform="matrix(0.375,0,0,0.3125,34,38)"
        r="64"
        cy="0"
        cx="0"
        gradientUnits="userSpaceOnUse"
-       id="gradient0-9">
+       id="application-x-desktop-gradient0-9">
       <stop
-         id="stop11-2"
+         id="application-x-desktop-stop11-2"
          stop-color="#ffea06"
          offset="1" />
       <stop
-         id="stop13-5"
+         id="application-x-desktop-stop13-5"
          stop-color="#d9af05"
          offset="0" />
     </radialGradient>
@@ -4276,17 +4276,17 @@
        cy="0"
        cx="0"
        gradientUnits="userSpaceOnUse"
-       id="gradient1-4">
+       id="application-x-desktop-gradient1-4">
       <stop
-         id="stop28-8"
+         id="application-x-desktop-stop28-8"
          stop-color="#ffffff"
          offset="0" />
       <stop
-         id="stop30"
+         id="application-x-desktop-stop30"
          stop-color="#eaeaea"
          offset="0.4813" />
       <stop
-         id="stop32"
+         id="application-x-desktop-stop32"
          stop-color="#aeaeae"
          offset="1" />
     </radialGradient>
@@ -4296,13 +4296,13 @@
        cy="0"
        cx="0"
        gradientUnits="userSpaceOnUse"
-       id="gradient2-0">
+       id="application-x-desktop-gradient2-0">
       <stop
-         id="stop43"
+         id="application-x-desktop-stop43"
          stop-color="#ffffff"
          offset="0.4873" />
       <stop
-         id="stop45"
+         id="application-x-desktop-stop45"
          stop-color="#a9a9a9"
          offset="0.9927" />
     </radialGradient>
@@ -4312,13 +4312,13 @@
        cy="0"
        cx="0"
        gradientUnits="userSpaceOnUse"
-       id="gradient3-5">
+       id="application-x-desktop-gradient3-5">
       <stop
-         id="stop50-5"
+         id="application-x-desktop-stop50-5"
          stop-color="#ffffff"
          offset="0.4873" />
       <stop
-         id="stop52-3"
+         id="application-x-desktop-stop52-3"
          stop-color="#a9a9a9"
          offset="0.9927" />
     </radialGradient>
@@ -4328,13 +4328,13 @@
        cy="0"
        cx="0"
        gradientUnits="userSpaceOnUse"
-       id="gradient4">
+       id="application-x-desktop-gradient4">
       <stop
-         id="stop57"
+         id="application-x-desktop-stop57"
          stop-color="#ffffff"
          offset="0.4873" />
       <stop
-         id="stop59"
+         id="application-x-desktop-stop59"
          stop-color="#a9a9a9"
          offset="0" />
     </radialGradient>
@@ -4344,17 +4344,17 @@
        cy="0"
        cx="0"
        gradientUnits="userSpaceOnUse"
-       id="gradient5">
+       id="application-x-desktop-gradient5">
       <stop
-         id="stop66"
+         id="application-x-desktop-stop66"
          stop-color="#ffffff"
          offset="0" />
       <stop
-         id="stop68"
+         id="application-x-desktop-stop68"
          stop-color="#eaeaea"
          offset="0.4813" />
       <stop
-         id="stop70"
+         id="application-x-desktop-stop70"
          stop-color="#aeaeae"
          offset="1" />
     </radialGradient>
@@ -4364,20 +4364,20 @@
        cy="0"
        cx="0"
        gradientUnits="userSpaceOnUse"
-       id="gradient6">
+       id="application-x-desktop-gradient6">
       <stop
-         id="stop79"
+         id="application-x-desktop-stop79"
          stop-color="#ffc106"
          offset="0.6931" />
       <stop
-         id="stop81"
+         id="application-x-desktop-stop81"
          stop-color="#c48305"
          offset="0" />
     </radialGradient>
     <radialGradient
        inkscape:collect="always"
        xlink:href="#gradient6"
-       id="radialGradient2924"
+       id="application-x-desktop-radialGradient2924"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(0.14692031,-0.07346015,0.03668467,0.07346015,25.220691,18.544078)"
        cx="0"
@@ -4386,7 +4386,7 @@
     <radialGradient
        inkscape:collect="always"
        xlink:href="#gradient5"
-       id="radialGradient2929"
+       id="application-x-desktop-radialGradient2929"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(0.3007417,-0.06619586,0.0398628,0.1813349,34.791486,29.433797)"
        cx="0"
@@ -4395,7 +4395,7 @@
     <radialGradient
        inkscape:collect="always"
        xlink:href="#gradient4"
-       id="radialGradient2933"
+       id="application-x-desktop-radialGradient2933"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(0.2857591,0.18514865,-0.21593109,0.33334021,34.729831,25.80837)"
        cx="0"
@@ -4404,7 +4404,7 @@
     <radialGradient
        inkscape:collect="always"
        xlink:href="#gradient3-5"
-       id="radialGradient2936"
+       id="application-x-desktop-radialGradient2936"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(0.3828282,-0.08907838,0.0770923,0.33125172,25.094837,24.868916)"
        cx="0"
@@ -4413,7 +4413,7 @@
     <radialGradient
        inkscape:collect="always"
        xlink:href="#gradient2-0"
-       id="radialGradient2939"
+       id="application-x-desktop-radialGradient2939"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(0.3828282,-0.08907838,0.0770923,0.33125172,25.094837,24.868916)"
        cx="0"
@@ -4422,7 +4422,7 @@
     <radialGradient
        inkscape:collect="always"
        xlink:href="#gradient1-4"
-       id="radialGradient2945"
+       id="application-x-desktop-radialGradient2945"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(0.3007417,-0.06619586,0.0398628,0.1813349,25.711121,25.801651)"
        cx="0"
@@ -4431,21 +4431,21 @@
     <radialGradient
        inkscape:collect="always"
        xlink:href="#gradient0-9"
-       id="radialGradient2953"
+       id="application-x-desktop-radialGradient2953"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(0.375,0,0,0.3125,51.627119,39.627119)"
        cx="0"
        cy="0"
        r="64" />
     <inkscape:perspective
-       id="perspective3028"
+       id="application-x-desktop-perspective3028"
        inkscape:persp3d-origin="32 : 21.333333 : 1"
        inkscape:vp_z="64 : 32 : 1"
        inkscape:vp_y="0 : 1000 : 0"
        inkscape:vp_x="0 : 32 : 1"
        sodipodi:type="inkscape:persp3d" />
     <linearGradient
-       id="gradient0-3"
+       id="application-x-desktop-gradient0-3"
        gradientUnits="userSpaceOnUse"
        x1="36.580002"
        y1="20.639999"
@@ -4454,14 +4454,14 @@
       <stop
          offset="0"
          stop-color="#486fbe"
-         id="stop2966" />
+         id="application-x-desktop-stop2966" />
       <stop
          offset="1"
          stop-color="#033291"
-         id="stop2968" />
+         id="application-x-desktop-stop2968" />
     </linearGradient>
     <linearGradient
-       id="gradient1-0"
+       id="application-x-desktop-gradient1-0"
        gradientUnits="userSpaceOnUse"
        x1="36.580002"
        y1="20.639999"
@@ -4470,14 +4470,14 @@
       <stop
          offset="0"
          stop-color="#486fbe"
-         id="stop2973" />
+         id="application-x-desktop-stop2973" />
       <stop
          offset="1"
          stop-color="#033291"
-         id="stop2975" />
+         id="application-x-desktop-stop2975" />
     </linearGradient>
     <linearGradient
-       id="gradient2-9"
+       id="application-x-desktop-gradient2-9"
        gradientUnits="userSpaceOnUse"
        x1="48.869999"
        y1="2.0999999"
@@ -4486,14 +4486,14 @@
       <stop
          offset="0"
          stop-color="#90baff"
-         id="stop2980" />
+         id="application-x-desktop-stop2980" />
       <stop
          offset="1"
          stop-color="#3878e5"
-         id="stop2982" />
+         id="application-x-desktop-stop2982" />
     </linearGradient>
     <linearGradient
-       id="gradient3-2"
+       id="application-x-desktop-gradient3-2"
        gradientUnits="userSpaceOnUse"
        x1="68.800003"
        y1="15.6"
@@ -4502,22 +4502,22 @@
       <stop
          offset="0"
          stop-color="#b0cbf8"
-         id="stop2987" />
+         id="application-x-desktop-stop2987" />
       <stop
          offset="0.1684"
          stop-color="#e4edfd"
-         id="stop2989" />
+         id="application-x-desktop-stop2989" />
       <stop
          offset="0.3479"
          stop-color="#b0cbf8"
-         id="stop2991" />
+         id="application-x-desktop-stop2991" />
       <stop
          offset="1"
          stop-color="#80aefa"
-         id="stop2993" />
+         id="application-x-desktop-stop2993" />
     </linearGradient>
     <linearGradient
-       id="gradient4-5"
+       id="application-x-desktop-gradient4-5"
        gradientUnits="userSpaceOnUse"
        x1="33.02"
        y1="16.389999"
@@ -4526,14 +4526,14 @@
       <stop
          offset="0"
          stop-color="#2e57ab"
-         id="stop2998" />
+         id="application-x-desktop-stop2998" />
       <stop
          offset="1"
          stop-color="#033291"
-         id="stop3000" />
+         id="application-x-desktop-stop3000" />
     </linearGradient>
     <linearGradient
-       id="gradient5-4"
+       id="application-x-desktop-gradient5-4"
        gradientUnits="userSpaceOnUse"
        x1="30.030001"
        y1="17.709999"
@@ -4542,14 +4542,14 @@
       <stop
          offset="0"
          stop-color="#a5c7ff"
-         id="stop3005" />
+         id="application-x-desktop-stop3005" />
       <stop
          offset="1"
          stop-color="#ffffff"
-         id="stop3007" />
+         id="application-x-desktop-stop3007" />
     </linearGradient>
     <linearGradient
-       id="gradient6-0"
+       id="application-x-desktop-gradient6-0"
        gradientUnits="userSpaceOnUse"
        x1="-2.95"
        y1="8.8800001"
@@ -4558,16 +4558,16 @@
       <stop
          offset="0"
          stop-color="#ffe8a2"
-         id="stop3014" />
+         id="application-x-desktop-stop3014" />
       <stop
          offset="1"
          stop-color="#ffc106"
-         id="stop3016" />
+         id="application-x-desktop-stop3016" />
     </linearGradient>
     <linearGradient
        inkscape:collect="always"
        xlink:href="#gradient6-0"
-       id="linearGradient3091"
+       id="application-x-desktop-linearGradient3091"
        gradientUnits="userSpaceOnUse"
        x1="-2.95"
        y1="8.8800001"
@@ -4577,7 +4577,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#gradient5-4"
-       id="linearGradient3095"
+       id="application-x-desktop-linearGradient3095"
        gradientUnits="userSpaceOnUse"
        x1="30.030001"
        y1="17.709999"
@@ -4587,7 +4587,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#gradient4-5"
-       id="linearGradient3098"
+       id="application-x-desktop-linearGradient3098"
        gradientUnits="userSpaceOnUse"
        x1="33.02"
        y1="16.389999"
@@ -4597,7 +4597,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#gradient3-2"
-       id="linearGradient3101"
+       id="application-x-desktop-linearGradient3101"
        gradientUnits="userSpaceOnUse"
        x1="68.800003"
        y1="15.6"
@@ -4607,7 +4607,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#gradient2-9"
-       id="linearGradient3104"
+       id="application-x-desktop-linearGradient3104"
        gradientUnits="userSpaceOnUse"
        x1="48.869999"
        y1="2.0999999"
@@ -4617,7 +4617,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#gradient1-0"
-       id="linearGradient3107"
+       id="application-x-desktop-linearGradient3107"
        gradientUnits="userSpaceOnUse"
        x1="36.580002"
        y1="20.639999"
@@ -4627,7 +4627,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#gradient0-3"
-       id="linearGradient3110"
+       id="application-x-desktop-linearGradient3110"
        gradientUnits="userSpaceOnUse"
        x1="36.580002"
        y1="20.639999"
@@ -4637,7 +4637,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#gradient6-0"
-       id="linearGradient3119"
+       id="application-x-desktop-linearGradient3119"
        gradientUnits="userSpaceOnUse"
        gradientTransform="translate(-11.580509,2.2248274)"
        x1="-2.95"
@@ -4645,7 +4645,7 @@
        x2="15.02"
        y2="1.55" />
     <inkscape:perspective
-       id="perspective48"
+       id="application-x-desktop-perspective48"
        inkscape:persp3d-origin="32 : 21.333333 : 1"
        inkscape:vp_z="64 : 32 : 1"
        inkscape:vp_y="0 : 1000 : 0"
@@ -4654,7 +4654,7 @@
     <radialGradient
        inkscape:collect="always"
        xlink:href="#gradient0-8"
-       id="radialGradient3740"
+       id="application-x-desktop-radialGradient3740"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(0.5714,0,0,0.3333,26,35)"
        cx="0"
@@ -4663,7 +4663,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#gradient1-3"
-       id="linearGradient3742"
+       id="application-x-desktop-linearGradient3742"
        gradientUnits="userSpaceOnUse"
        x1="107.04"
        y1="-17.09"
@@ -4672,7 +4672,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#gradient2"
-       id="linearGradient3744"
+       id="application-x-desktop-linearGradient3744"
        gradientUnits="userSpaceOnUse"
        x1="-47.139999"
        y1="-15.78"
@@ -4681,7 +4681,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#gradient3"
-       id="linearGradient3746"
+       id="application-x-desktop-linearGradient3746"
        gradientUnits="userSpaceOnUse"
        x1="-47.139999"
        y1="-15.78"
@@ -4694,20 +4694,20 @@
        r="20.1525"
        cy="13.0234"
        cx="19.273399"
-       id="radialGradient22779">
+       id="application-x-desktop-radialGradient22779">
       <stop
-         id="stop22781"
+         id="application-x-desktop-stop22781"
          style="stop-color:#23ACCD"
          offset="0" />
       <stop
-         id="stop22783"
+         id="application-x-desktop-stop22783"
          style="stop-color:#274773"
          offset="1" />
     </radialGradient>
     <radialGradient
        inkscape:collect="always"
        xlink:href="#aigrd5-9"
-       id="radialGradient3758"
+       id="application-x-desktop-radialGradient3758"
        gradientUnits="userSpaceOnUse"
        cx="19.273399"
        cy="13.0234"
@@ -4716,7 +4716,7 @@
        r="20.1525"
        gradientTransform="matrix(1.4774115,0,0,1.4774115,-6.1910883,-13.001222)" />
     <inkscape:perspective
-       id="perspective149"
+       id="application-x-desktop-perspective149"
        inkscape:persp3d-origin="32 : 21.333333 : 1"
        inkscape:vp_z="64 : 32 : 1"
        inkscape:vp_y="0 : 1000 : 0"
@@ -4725,7 +4725,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#gradient0"
-       id="linearGradient3884"
+       id="application-x-desktop-linearGradient3884"
        gradientUnits="userSpaceOnUse"
        x1="51.610001"
        y1="9.8999996"
@@ -4734,7 +4734,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#gradient1"
-       id="linearGradient3886"
+       id="application-x-desktop-linearGradient3886"
        gradientUnits="userSpaceOnUse"
        x1="-2.8"
        y1="44.490002"
@@ -4743,7 +4743,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#gradient2-2"
-       id="linearGradient3888"
+       id="application-x-desktop-linearGradient3888"
        gradientUnits="userSpaceOnUse"
        x1="62.48"
        y1="51.419998"
@@ -4752,7 +4752,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#gradient3-59"
-       id="linearGradient3890"
+       id="application-x-desktop-linearGradient3890"
        gradientUnits="userSpaceOnUse"
        x1="-4"
        y1="-20"
@@ -4761,7 +4761,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#gradient4-6"
-       id="linearGradient3892"
+       id="application-x-desktop-linearGradient3892"
        gradientUnits="userSpaceOnUse"
        x1="-4"
        y1="-20"
@@ -4770,7 +4770,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#gradient5-0"
-       id="linearGradient3894"
+       id="application-x-desktop-linearGradient3894"
        gradientUnits="userSpaceOnUse"
        x1="-4"
        y1="-20"
@@ -4779,7 +4779,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#gradient6-6"
-       id="linearGradient3896"
+       id="application-x-desktop-linearGradient3896"
        gradientUnits="userSpaceOnUse"
        x1="-4"
        y1="-20"
@@ -4788,7 +4788,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#gradient7"
-       id="linearGradient3898"
+       id="application-x-desktop-linearGradient3898"
        gradientUnits="userSpaceOnUse"
        x1="-4"
        y1="-20"
@@ -4797,7 +4797,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#gradient8"
-       id="linearGradient3900"
+       id="application-x-desktop-linearGradient3900"
        gradientUnits="userSpaceOnUse"
        x1="-4"
        y1="-20"
@@ -4806,7 +4806,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#gradient9"
-       id="linearGradient3902"
+       id="application-x-desktop-linearGradient3902"
        gradientUnits="userSpaceOnUse"
        x1="50.610001"
        y1="3.9000001"
@@ -4815,7 +4815,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#gradient10"
-       id="linearGradient3904"
+       id="application-x-desktop-linearGradient3904"
        gradientUnits="userSpaceOnUse"
        x1="-2.8"
        y1="44.490002"
@@ -4824,7 +4824,7 @@
     <radialGradient
        inkscape:collect="always"
        xlink:href="#gradient11"
-       id="radialGradient3906"
+       id="application-x-desktop-radialGradient3906"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(0.2573,0,0,0.2729,43.3349,13.6)"
        cx="0"
@@ -4833,7 +4833,7 @@
     <radialGradient
        inkscape:collect="always"
        xlink:href="#gradient12"
-       id="radialGradient3908"
+       id="application-x-desktop-radialGradient3908"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(0.0823,0,0,0.0667,46.115,18.7299)"
        cx="0"
@@ -4842,7 +4842,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#gradient13"
-       id="linearGradient3910"
+       id="application-x-desktop-linearGradient3910"
        gradientUnits="userSpaceOnUse"
        x1="47"
        y1="10.2"
@@ -4851,7 +4851,7 @@
     <radialGradient
        inkscape:collect="always"
        xlink:href="#gradient14"
-       id="radialGradient3912"
+       id="application-x-desktop-radialGradient3912"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(0.3124,0.0362,-0.0163,0.1411,41.2559,1.4329)"
        cx="0"
@@ -4869,7 +4869,7 @@
      borderopacity="1.0"
      bordercolor="#666666"
      pagecolor="#ffffff"
-     id="base"
+     id="application-x-desktop-base"
      showgrid="false"
      inkscape:zoom="8.0766996"
      inkscape:cx="32.31"
@@ -4879,18 +4879,18 @@
      inkscape:current-layer="svg2"
      inkscape:window-maximized="1" />
   <g
-     id="g4-8"
+     id="application-x-desktop-g4-8"
      transform="translate(-0.31,5)">
     <path
        style="fill:#010101;fill-opacity:0.57250001"
        d="m 27,57 2,2 3.13,-3.17 L 37,59 45.39,47.54 64,38 l -5,-3 2,2 -25,12 -9,8 z m 31,-23 4,-3 -4,-2 -3,3 3,2 z"
-       id="path6-3" />
+       id="application-x-desktop-path6-3" />
     <path
        style="fill:none;stroke:#010101;stroke-width:4"
        d="m 6.25,30 c 0,0 5.62,6 10.62,12.5 5,6.5 9.38,13.25 9.38,13.25 L 59.12,36.87 32,15 6.25,30 z"
-       id="path8-1" />
+       id="application-x-desktop-path8-1" />
     <radialGradient
-       id="gradient0-8"
+       id="application-x-desktop-gradient0-8"
        gradientUnits="userSpaceOnUse"
        cx="0"
        cy="0"
@@ -4899,22 +4899,22 @@
       <stop
          offset="1"
          stop-color="#fffcc0"
-         id="stop11-9" />
+         id="application-x-desktop-stop11-9" />
       <stop
          offset="0.4886"
          stop-color="#f1b706"
-         id="stop13-6" />
+         id="application-x-desktop-stop13-6" />
     </radialGradient>
     <path
-       style="fill:url(#radialGradient3740)"
+       style="fill:url(#application-x-desktop-radialGradient3740)"
        d="m 6.25,30 c 0,0 5.62,6 10.62,12.5 5,6.5 9.38,13.25 9.38,13.25 L 59.12,36.87 32,15 6.25,30 z"
-       id="path15-4" />
+       id="application-x-desktop-path15-4" />
     <path
        style="fill:none;stroke:#010101;stroke-width:4"
        d="m 2.62,30.87 c 0,0 8.33,5.39 16.38,11 8.44,5.88 16.75,10.88 16.75,10.88 L 58.12,26.37 c 0,0 -12.68,-5.67 -22.75,-11 C 30.18,12.62 26,9.37 26,9.37 L 2.62,30.87 z"
-       id="path17-3" />
+       id="application-x-desktop-path17-3" />
     <linearGradient
-       id="gradient1-3"
+       id="application-x-desktop-gradient1-3"
        gradientUnits="userSpaceOnUse"
        x1="107.04"
        y1="-17.09"
@@ -4923,22 +4923,22 @@
       <stop
          offset="0"
          stop-color="#ffefa5"
-         id="stop20-3" />
+         id="application-x-desktop-stop20-3" />
       <stop
          offset="0.7424"
          stop-color="#fffcc0"
-         id="stop22-8" />
+         id="application-x-desktop-stop22-8" />
       <stop
          offset="1"
          stop-color="#fff890"
-         id="stop24-6" />
+         id="application-x-desktop-stop24-6" />
     </linearGradient>
     <path
-       style="fill:url(#linearGradient3742)"
+       style="fill:url(#application-x-desktop-linearGradient3742)"
        d="m 2.62,30.87 c 0,0 8.33,5.39 16.38,11 8.44,5.88 16.75,10.88 16.75,10.88 L 58.12,26.37 c 0,0 -12.68,-5.67 -22.75,-11 C 30.18,12.62 26,9.37 26,9.37 L 2.62,30.87 z"
-       id="path26-0" />
+       id="application-x-desktop-path26-0" />
     <linearGradient
-       id="gradient2"
+       id="application-x-desktop-gradient2"
        gradientUnits="userSpaceOnUse"
        x1="-47.139999"
        y1="-15.78"
@@ -4947,18 +4947,18 @@
       <stop
          offset="0"
          stop-color="#010101"
-         id="stop29" />
+         id="application-x-desktop-stop29" />
       <stop
          offset="1"
          stop-color="#9e9e9e"
-         id="stop31" />
+         id="application-x-desktop-stop31" />
     </linearGradient>
     <path
-       style="fill:none;stroke:url(#linearGradient3744);stroke-width:1"
+       style="fill:none;stroke:url(#application-x-desktop-linearGradient3744);stroke-width:1"
        d="M 20,36 34.87,20.87 M 14,32 26.87,19 M 26,40 38.75,26.87 M 32,44 42.75,32.37"
-       id="path33" />
+       id="application-x-desktop-path33" />
     <linearGradient
-       id="gradient3"
+       id="application-x-desktop-gradient3"
        gradientUnits="userSpaceOnUse"
        x1="-47.139999"
        y1="-15.78"
@@ -4967,27 +4967,27 @@
       <stop
          offset="0"
          stop-color="#010101"
-         id="stop36" />
+         id="application-x-desktop-stop36" />
       <stop
          offset="1"
          stop-color="#9e9e9e"
-         id="stop38" />
+         id="application-x-desktop-stop38" />
     </linearGradient>
     <path
-       style="fill:none;stroke:url(#linearGradient3746);stroke-width:1"
+       style="fill:none;stroke:url(#application-x-desktop-linearGradient3746);stroke-width:1"
        d="M 29,42 44,26.37 M 23,38 34.75,26.25 M 17,34 28.12,22.62"
-       id="path40" />
+       id="application-x-desktop-path40" />
   </g>
   <g
-     id="g4"
+     id="application-x-desktop-g4"
      transform="matrix(0.64328891,0,0,0.64328891,11.324891,0.16258447)">
     <path
-       id="path6"
+       id="application-x-desktop-path6"
        d="M 38,64 58,42 v -3 l 6,3 -18,22 H 38 z M 14,52 H 24 V 42 L 14,52 z"
        style="fill:#000000;fill-opacity:0.4196"
        inkscape:connector-curvature="0" />
     <path
-       id="path8"
+       id="application-x-desktop-path8"
        d="m 6,24 v 22 l 8,4 8,-8 4,2 V 56 L 38,62 58,41 V 25"
        style="fill:none;stroke:#000000;stroke-width:4"
        inkscape:connector-curvature="0" />
@@ -4997,20 +4997,20 @@
        y1="9.8999996"
        x1="51.610001"
        gradientUnits="userSpaceOnUse"
-       id="gradient0">
+       id="application-x-desktop-gradient0">
       <stop
-         id="stop11"
+         id="application-x-desktop-stop11"
          stop-color="#663300"
          offset="0.0075" />
       <stop
-         id="stop13"
+         id="application-x-desktop-stop13"
          stop-color="#9b6632"
          offset="1" />
     </linearGradient>
     <path
-       id="path15"
+       id="application-x-desktop-path15"
        d="M 38,62 58,41 V 24 L 38,41 v 21 z"
-       style="fill:url(#linearGradient3884)"
+       style="fill:url(#application-x-desktop-linearGradient3884)"
        inkscape:connector-curvature="0" />
     <linearGradient
        y2="35.330002"
@@ -5018,20 +5018,20 @@
        y1="44.490002"
        x1="-2.8"
        gradientUnits="userSpaceOnUse"
-       id="gradient1">
+       id="application-x-desktop-gradient1">
       <stop
-         id="stop18-1"
+         id="application-x-desktop-stop18-1"
          stop-color="#7c3f03"
          offset="0" />
       <stop
-         id="stop20"
+         id="application-x-desktop-stop20"
          stop-color="#663300"
          offset="1" />
     </linearGradient>
     <path
-       id="path22"
+       id="application-x-desktop-path22"
        d="m 14,38 v 12 l 8,-8 -8,-4 z"
-       style="fill:url(#linearGradient3886)"
+       style="fill:url(#application-x-desktop-linearGradient3886)"
        inkscape:connector-curvature="0" />
     <linearGradient
        y2="54.779999"
@@ -5039,51 +5039,51 @@
        y1="51.419998"
        x1="62.48"
        gradientUnits="userSpaceOnUse"
-       id="gradient2-2">
+       id="application-x-desktop-gradient2-2">
       <stop
-         id="stop25"
+         id="application-x-desktop-stop25"
          stop-color="#a8733f"
          offset="0" />
       <stop
-         id="stop27"
+         id="application-x-desktop-stop27"
          stop-color="#d69e68"
          offset="1" />
     </linearGradient>
     <path
-       id="path29"
+       id="application-x-desktop-path29"
        d="m 26,56 12,5.93 V 38.99 L 6,25.99 V 46 l 8,4 V 38 l 12,5.99 V 56 z"
-       style="fill:url(#linearGradient3888)"
+       style="fill:url(#application-x-desktop-linearGradient3888)"
        inkscape:connector-curvature="0" />
     <path
-       id="path31"
+       id="application-x-desktop-path31"
        d="M 14,40 V 38 L 6,34 v 2 l 8,4 z M 38,52 V 50 L 26,44 v 2 l 12,6 z M 15.37,38.87 14,38 v -8 l 1.37,0.87 v 8 z M 26,44 24,43 v -8 l 2,1 v 8 z"
        style="fill:#986432"
        inkscape:connector-curvature="0" />
     <path
-       id="path33-0"
+       id="application-x-desktop-path33-0"
        d="m 8,38.81 4,2 v 2.24 l -4,-2 v -2.24 z"
        style="fill:#603307"
        inkscape:connector-curvature="0" />
     <path
-       id="path35"
+       id="application-x-desktop-path35"
        transform="translate(0,-10)"
        d="m 8,38.81 4,2 v 2.24 l -4,-2 v -2.24 z"
        style="fill:#603307"
        inkscape:connector-curvature="0" />
     <path
-       id="path37"
+       id="application-x-desktop-path37"
        transform="translate(10,-4)"
        d="m 8,38.81 4,2 v 2.24 l -4,-2 v -2.24 z"
        style="fill:#603307"
        inkscape:connector-curvature="0" />
     <path
-       id="path39"
+       id="application-x-desktop-path39"
        transform="translate(22,2)"
        d="m 8,38.81 4,2 v 2.24 l -4,-2 v -2.24 z"
        style="fill:#603307"
        inkscape:connector-curvature="0" />
     <path
-       id="path41"
+       id="application-x-desktop-path41"
        transform="translate(22,12)"
        d="m 8,38.81 4,2 v 2.24 l -4,-2 v -2.24 z"
        style="fill:#603307"
@@ -5094,20 +5094,20 @@
        y1="-20"
        x1="-4"
        gradientUnits="userSpaceOnUse"
-       id="gradient3-59">
+       id="application-x-desktop-gradient3-59">
       <stop
-         id="stop44"
+         id="application-x-desktop-stop44"
          stop-color="#ffeddc"
          offset="0" />
       <stop
-         id="stop46"
+         id="application-x-desktop-stop46"
          stop-color="#ffcb98"
          offset="1" />
     </linearGradient>
     <path
-       id="path48"
+       id="application-x-desktop-path48"
        d="m 9,41.55 3,1.49 v 1.25 l -3,-1.5 v -1.24 z"
-       style="fill:url(#linearGradient3890)"
+       style="fill:url(#application-x-desktop-linearGradient3890)"
        inkscape:connector-curvature="0" />
     <linearGradient
        y2="-20"
@@ -5115,21 +5115,21 @@
        y1="-20"
        x1="-4"
        gradientUnits="userSpaceOnUse"
-       id="gradient4-6">
+       id="application-x-desktop-gradient4-6">
       <stop
-         id="stop51"
+         id="application-x-desktop-stop51"
          stop-color="#ffeddc"
          offset="0" />
       <stop
-         id="stop53"
+         id="application-x-desktop-stop53"
          stop-color="#ffcb98"
          offset="1" />
     </linearGradient>
     <path
-       id="path55"
+       id="application-x-desktop-path55"
        transform="translate(0,-10)"
        d="m 9,41.55 3,1.49 v 1.25 l -3,-1.5 v -1.24 z"
-       style="fill:url(#linearGradient3892)"
+       style="fill:url(#application-x-desktop-linearGradient3892)"
        inkscape:connector-curvature="0" />
     <linearGradient
        y2="-20"
@@ -5137,21 +5137,21 @@
        y1="-20"
        x1="-4"
        gradientUnits="userSpaceOnUse"
-       id="gradient5-0">
+       id="application-x-desktop-gradient5-0">
       <stop
-         id="stop58"
+         id="application-x-desktop-stop58"
          stop-color="#ffeddc"
          offset="0" />
       <stop
-         id="stop60"
+         id="application-x-desktop-stop60"
          stop-color="#ffcb98"
          offset="1" />
     </linearGradient>
     <path
-       id="path62"
+       id="application-x-desktop-path62"
        transform="translate(10,-4)"
        d="m 9,41.55 3,1.49 v 1.25 l -3,-1.5 v -1.24 z"
-       style="fill:url(#linearGradient3894)"
+       style="fill:url(#application-x-desktop-linearGradient3894)"
        inkscape:connector-curvature="0" />
     <linearGradient
        y2="-20"
@@ -5159,21 +5159,21 @@
        y1="-20"
        x1="-4"
        gradientUnits="userSpaceOnUse"
-       id="gradient6-6">
+       id="application-x-desktop-gradient6-6">
       <stop
-         id="stop65"
+         id="application-x-desktop-stop65"
          stop-color="#ffeddc"
          offset="0" />
       <stop
-         id="stop67"
+         id="application-x-desktop-stop67"
          stop-color="#ffcb98"
          offset="1" />
     </linearGradient>
     <path
-       id="path69"
+       id="application-x-desktop-path69"
        transform="translate(22,2)"
        d="m 9,41.55 3,1.49 v 1.25 l -3,-1.5 v -1.24 z"
-       style="fill:url(#linearGradient3896)"
+       style="fill:url(#application-x-desktop-linearGradient3896)"
        inkscape:connector-curvature="0" />
     <linearGradient
        y2="-20"
@@ -5181,24 +5181,24 @@
        y1="-20"
        x1="-4"
        gradientUnits="userSpaceOnUse"
-       id="gradient7">
+       id="application-x-desktop-gradient7">
       <stop
-         id="stop72"
+         id="application-x-desktop-stop72"
          stop-color="#ffeddc"
          offset="0" />
       <stop
-         id="stop74"
+         id="application-x-desktop-stop74"
          stop-color="#ffcb98"
          offset="1" />
     </linearGradient>
     <path
-       id="path76"
+       id="application-x-desktop-path76"
        transform="translate(22,12)"
        d="m 9,41.55 3,1.49 v 1.25 l -3,-1.5 v -1.24 z"
-       style="fill:url(#linearGradient3898)"
+       style="fill:url(#application-x-desktop-linearGradient3898)"
        inkscape:connector-curvature="0" />
     <path
-       id="path78"
+       id="application-x-desktop-path78"
        d="m 2,20 v 3 L 40,40 62,23 V 20 L 24,8 2,20 z"
        style="fill:none;stroke:#000000;stroke-width:4"
        inkscape:connector-curvature="0" />
@@ -5208,23 +5208,23 @@
        y1="-20"
        x1="-4"
        gradientUnits="userSpaceOnUse"
-       id="gradient8">
+       id="application-x-desktop-gradient8">
       <stop
-         id="stop81-9"
+         id="application-x-desktop-stop81-9"
          stop-color="#ffeddc"
          offset="0" />
       <stop
-         id="stop83"
+         id="application-x-desktop-stop83"
          stop-color="#ffcb98"
          offset="1" />
     </linearGradient>
     <path
-       id="path85"
+       id="application-x-desktop-path85"
        d="M 24,8 2,20 40,36 62,20 24,8 z"
-       style="fill:url(#linearGradient3900)"
+       style="fill:url(#application-x-desktop-linearGradient3900)"
        inkscape:connector-curvature="0" />
     <path
-       id="path87"
+       id="application-x-desktop-path87"
        d="m 2,20 v 3 L 40,40 V 36 L 2,20 z"
        style="fill:#cb9867"
        inkscape:connector-curvature="0" />
@@ -5234,33 +5234,33 @@
        y1="3.9000001"
        x1="50.610001"
        gradientUnits="userSpaceOnUse"
-       id="gradient9">
+       id="application-x-desktop-gradient9">
       <stop
-         id="stop90"
+         id="application-x-desktop-stop90"
          stop-color="#89511a"
          offset="0" />
       <stop
-         id="stop92"
+         id="application-x-desktop-stop92"
          stop-color="#98622d"
          offset="1" />
     </linearGradient>
     <path
-       id="path94"
+       id="application-x-desktop-path94"
        d="m 40,36 v 4 L 62,23 V 20 L 40,36 z"
-       style="fill:url(#linearGradient3902)"
+       style="fill:url(#application-x-desktop-linearGradient3902)"
        inkscape:connector-curvature="0" />
     <path
-       id="path96"
+       id="application-x-desktop-path96"
        d="M 38,16 26,25 15,21 27,27 38,16 z"
        style="fill:#cb9867"
        inkscape:connector-curvature="0" />
     <path
-       id="path98"
+       id="application-x-desktop-path98"
        d="M 27,13 38,16 26,25 15,21 27,13 z"
        style="fill:#ffffff"
        inkscape:connector-curvature="0" />
     <path
-       id="path100"
+       id="application-x-desktop-path100"
        d="m 28,20 -3,1 3,1.5 h 8.46 V 20 H 28 z"
        style="fill:#000000"
        inkscape:connector-curvature="0" />
@@ -5270,23 +5270,23 @@
        y1="44.490002"
        x1="-2.8"
        gradientUnits="userSpaceOnUse"
-       id="gradient10">
+       id="application-x-desktop-gradient10">
       <stop
-         id="stop103"
+         id="application-x-desktop-stop103"
          stop-color="#7c3f03"
          offset="0" />
       <stop
-         id="stop105"
+         id="application-x-desktop-stop105"
          stop-color="#663300"
          offset="1" />
     </linearGradient>
     <path
-       id="path107"
+       id="application-x-desktop-path107"
        d=""
-       style="fill:url(#linearGradient3904)"
+       style="fill:url(#application-x-desktop-linearGradient3904)"
        inkscape:connector-curvature="0" />
     <path
-       id="path109"
+       id="application-x-desktop-path109"
        d="m 52,21 -3,3 h 2.99 l 1,1 H 55 l 7,-5 h -5 l -3,1 h -2 z"
        style="fill:#cb9867"
        inkscape:connector-curvature="0" />
@@ -5296,20 +5296,20 @@
        cy="0"
        cx="0"
        gradientUnits="userSpaceOnUse"
-       id="gradient11">
+       id="application-x-desktop-gradient11">
       <stop
-         id="stop112"
+         id="application-x-desktop-stop112"
          stop-color="#808080"
          offset="0" />
       <stop
-         id="stop114"
+         id="application-x-desktop-stop114"
          stop-color="#000000"
          offset="1" />
     </radialGradient>
     <path
-       id="path116"
+       id="application-x-desktop-path116"
        d="m 48,19 c -2.21,0 -4,0.89 -4,2 0,1.1 1.79,2 4,2 2.2,0 4,-0.9 4,-2 0,-1.11 -1.8,-2 -4,-2 z m -1,1 v -8 h 2 v 8 h -2 z"
-       style="fill:none;stroke:url(#radialGradient3906);stroke-width:4"
+       style="fill:none;stroke:url(#application-x-desktop-radialGradient3906);stroke-width:4"
        inkscape:connector-curvature="0" />
     <radialGradient
        gradientTransform="matrix(0.0823,0,0,0.0667,46.115,18.7299)"
@@ -5317,24 +5317,24 @@
        cy="0"
        cx="0"
        gradientUnits="userSpaceOnUse"
-       id="gradient12">
+       id="application-x-desktop-gradient12">
       <stop
-         id="stop119"
+         id="application-x-desktop-stop119"
          stop-color="#ffffff"
          offset="0" />
       <stop
-         id="stop121"
+         id="application-x-desktop-stop121"
          stop-color="#ffffff"
          offset="0.33" />
       <stop
-         id="stop123"
+         id="application-x-desktop-stop123"
          stop-color="#808080"
          offset="1" />
     </radialGradient>
     <path
-       id="path125"
+       id="application-x-desktop-path125"
        d="m 48,19 c -2.21,0 -4,0.89 -4,2 0,1.1 1.79,2 4,2 2.2,0 4,-0.9 4,-2 0,-1.11 -1.8,-2 -4,-2 z"
-       style="fill:url(#radialGradient3908)"
+       style="fill:url(#application-x-desktop-radialGradient3908)"
        inkscape:connector-curvature="0" />
     <linearGradient
        y2="10.2"
@@ -5342,23 +5342,23 @@
        y1="10.2"
        x1="47"
        gradientUnits="userSpaceOnUse"
-       id="gradient13">
+       id="application-x-desktop-gradient13">
       <stop
-         id="stop128"
+         id="application-x-desktop-stop128"
          stop-color="#ffffff"
          offset="0" />
       <stop
-         id="stop130"
+         id="application-x-desktop-stop130"
          stop-color="#808080"
          offset="1" />
     </linearGradient>
     <path
-       id="path132"
+       id="application-x-desktop-path132"
        d="m 47,20 v -8 h 2 v 8 h -2 z"
-       style="fill:url(#linearGradient3910)"
+       style="fill:url(#application-x-desktop-linearGradient3910)"
        inkscape:connector-curvature="0" />
     <path
-       id="path134"
+       id="application-x-desktop-path134"
        d="m 39,6 c 0,0 0.21,-2.11 2,-3 l 2,-1 c 2,-1 9,0.99 11,3 2,2 3,4 3,4 L 53,11 39,6 z"
        style="fill:none;stroke:#000000;stroke-width:4;stroke-linejoin:round"
        inkscape:connector-curvature="0" />
@@ -5368,20 +5368,20 @@
        cy="0"
        cx="0"
        gradientUnits="userSpaceOnUse"
-       id="gradient14">
+       id="application-x-desktop-gradient14">
       <stop
-         id="stop137"
+         id="application-x-desktop-stop137"
          stop-color="#00ff00"
          offset="0" />
       <stop
-         id="stop139"
+         id="application-x-desktop-stop139"
          stop-color="#108e35"
          offset="1" />
     </radialGradient>
     <path
-       id="path141"
+       id="application-x-desktop-path141"
        d="m 39,6 c 0,0 0.21,-2.11 2,-3 l 2,-1 c 2,-1 9,0.99 11,3 2,2 3,4 3,4 L 53,11 39,6 z"
-       style="fill:url(#radialGradient3912)"
+       style="fill:url(#application-x-desktop-radialGradient3912)"
        inkscape:connector-curvature="0" />
   </g>
 </svg>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<svg
+<svg viewBox="0 0 64 64"
    xmlns:dc="http://purl.org/dc/elements/1.1/"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
@@ -11,13 +11,13 @@
    width="64"
    height="64"
    color-interpolation="linearRGB"
-   id="svg2"
+   id="gtk-ok-svg2"
    sodipodi:version="0.32"
    inkscape:version="0.46"
    sodipodi:docname="connect_established.svg"
    inkscape:output_extension="org.inkscape.output.svg.inkscape">
   <metadata
-     id="metadata47">
+     id="gtk-ok-metadata47">
     <rdf:RDF>
       <cc:Work
          rdf:about="">
@@ -28,14 +28,14 @@
     </rdf:RDF>
   </metadata>
   <defs
-     id="defs45">
+     id="gtk-ok-defs45">
     <inkscape:perspective
        sodipodi:type="inkscape:persp3d"
        inkscape:vp_x="0 : 32 : 1"
        inkscape:vp_y="0 : 1000 : 0"
        inkscape:vp_z="64 : 32 : 1"
        inkscape:persp3d-origin="32 : 21.333333 : 1"
-       id="perspective49" />
+       id="gtk-ok-perspective49" />
   </defs>
   <sodipodi:namedview
      inkscape:window-height="667"
@@ -48,7 +48,7 @@
      borderopacity="1.0"
      bordercolor="#666666"
      pagecolor="#ffffff"
-     id="base"
+     id="gtk-ok-base"
      showgrid="false"
      inkscape:zoom="7.28125"
      inkscape:cx="34.368451"
@@ -57,10 +57,10 @@
      inkscape:window-y="231"
      inkscape:current-layer="svg2" />
   <g
-     id="g4"
+     id="gtk-ok-g4"
      transform="matrix(3.2311887,0,0,3.2311887,-0.3189597,-142.87045)">
     <linearGradient
-       id="gradient0"
+       id="gtk-ok-gradient0"
        gradientUnits="userSpaceOnUse"
        x1="55.689999"
        y1="-10.23"
@@ -69,14 +69,14 @@
       <stop
          offset="0"
          stop-color="#5c5c5c"
-         id="stop15" />
+         id="gtk-ok-stop15" />
       <stop
          offset="1"
          stop-color="#838383"
-         id="stop17" />
+         id="gtk-ok-stop17" />
     </linearGradient>
     <radialGradient
-       id="gradient1"
+       id="gtk-ok-gradient1"
        gradientUnits="userSpaceOnUse"
        cx="0"
        cy="0"
@@ -85,14 +85,14 @@
       <stop
          offset="0"
          stop-color="#29b6ff"
-         id="stop22" />
+         id="gtk-ok-stop22" />
       <stop
          offset="1"
          stop-color="#035492"
-         id="stop24" />
+         id="gtk-ok-stop24" />
     </radialGradient>
     <radialGradient
-       id="gradient2"
+       id="gtk-ok-gradient2"
        gradientUnits="userSpaceOnUse"
        cx="0"
        cy="0"
@@ -101,18 +101,18 @@
       <stop
          offset="0"
          stop-color="#9ff699"
-         id="stop29" />
+         id="gtk-ok-stop29" />
       <stop
          offset="1"
          stop-color="#049a43"
-         id="stop31" />
+         id="gtk-ok-stop31" />
     </radialGradient>
     <path
        style="fill:none;stroke:#000000;stroke-width:3.11805749;stroke-miterlimit:4;stroke-dasharray:none"
        d="M 10,48 C 6.68,48 3.99,50.68 3.99,54 C 3.99,57.31 6.68,60 10,60 C 13.31,60 16,57.31 16,54 C 16,50.68 13.31,48 10,48 z"
-       id="path35" />
+       id="gtk-ok-path35" />
     <linearGradient
-       id="gradient3"
+       id="gtk-ok-gradient3"
        gradientUnits="userSpaceOnUse"
        x1="17.049999"
        y1="31.34"
@@ -121,15 +121,15 @@
       <stop
          offset="0"
          stop-color="#56ff22"
-         id="stop38" />
+         id="gtk-ok-stop38" />
       <stop
          offset="1"
          stop-color="#05d005"
-         id="stop40" />
+         id="gtk-ok-stop40" />
     </linearGradient>
     <path
-       style="fill:url(#gradient3)"
+       style="fill:url(#gtk-ok-gradient3)"
        d="M 10,48 C 6.68,48 3.99,50.68 3.99,54 C 3.99,57.31 6.68,60 10,60 C 13.31,60 16,57.31 16,54 C 16,50.68 13.31,48 10,48 z"
-       id="path42" />
+       id="gtk-ok-path42" />
   </g>
 </svg>

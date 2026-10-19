@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<svg version="1.1" width="64" height="64" color-interpolation="linearRGB"
+<svg viewBox="0 0 64 64" version="1.1" width="64" height="64" color-interpolation="linearRGB"
      xmlns:svg="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg">
  <g>
   <path style="fill:none; stroke:#545454; stroke-width:4.8056; stroke-linecap:round; stroke-linejoin:round"
@@ -24,11 +24,11 @@
         d="M36.9 7.44C32.81 7.44 28.72 7.44 24.62 7.44C24.62 13.17 24.62 18.9 24.62 24.62C18.9 24.62 13.17 24.62 7.44 24.62C7.44 28.72 7.44 32.81 7.44 36.9C13.17 36.9 18.9 36.9 24.62 36.9C24.62 42.62 24.62 48.35 24.62 54.08C28.72 54.08 32.81 54.08 36.9 54.08C36.9 48.35 36.9 42.62 36.9 36.9C42.62 36.9 48.35 36.9 54.08 36.9C54.08 32.81 54.08 28.72 54.08 24.62C48.35 24.62 42.62 24.62 36.9 24.62C36.9 18.9 36.9 13.17 36.9 7.44V7.44V7.44z"
         transform="matrix(0.3713,0,0,0.3718,26.0833,22.0529)"
   />
-  <linearGradient id="gradient0" gradientUnits="userSpaceOnUse" x1="162.06" y1="7.43" x2="162.06" y2="54.08">
+  <linearGradient id="view-right-new-gradient0" gradientUnits="userSpaceOnUse" x1="162.06" y1="7.43" x2="162.06" y2="54.08">
    <stop offset="0" stop-color="#80ff80"/>
    <stop offset="1" stop-color="#00b300"/>
   </linearGradient>
-  <path style="fill:url(#gradient0)"
+  <path style="fill:url(#view-right-new-gradient0)"
         d="M36.9 7.44C32.81 7.44 28.72 7.44 24.62 7.44C24.62 13.17 24.62 18.9 24.62 24.62C18.9 24.62 13.17 24.62 7.44 24.62C7.44 28.72 7.44 32.81 7.44 36.9C13.17 36.9 18.9 36.9 24.62 36.9C24.62 42.62 24.62 48.35 24.62 54.08C28.72 54.08 32.81 54.08 36.9 54.08C36.9 48.35 36.9 42.62 36.9 36.9C42.62 36.9 48.35 36.9 54.08 36.9C54.08 32.81 54.08 28.72 54.08 24.62C48.35 24.62 42.62 24.62 36.9 24.62C36.9 18.9 36.9 13.17 36.9 7.44V7.44V7.44z"
         transform="matrix(0.3713,0,0,0.3718,26.0833,22.0529)"
   />

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<svg
+<svg viewBox="0 0 64 64"
    xmlns:dc="http://purl.org/dc/elements/1.1/"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
@@ -12,13 +12,13 @@
    width="64"
    height="64"
    color-interpolation="linearRGB"
-   id="svg2"
+   id="stock-new-bcard-svg2"
    sodipodi:version="0.32"
    inkscape:version="0.46"
    sodipodi:docname="file-person2"
    inkscape:output_extension="org.inkscape.output.svg.inkscape">
   <metadata
-     id="metadata61">
+     id="stock-new-bcard-metadata61">
     <rdf:RDF>
       <cc:Work
          rdf:about="">
@@ -29,60 +29,60 @@
     </rdf:RDF>
   </metadata>
   <defs
-     id="defs59">
+     id="stock-new-bcard-defs59">
     <inkscape:perspective
        sodipodi:type="inkscape:persp3d"
        inkscape:vp_x="0 : 32 : 1"
        inkscape:vp_y="0 : 1000 : 0"
        inkscape:vp_z="64 : 32 : 1"
        inkscape:persp3d-origin="32 : 21.333333 : 1"
-       id="perspective63" />
+       id="stock-new-bcard-perspective63" />
     <inkscape:perspective
        sodipodi:type="inkscape:persp3d"
        inkscape:vp_x="0 : 24 : 1"
        inkscape:vp_y="0 : 1000 : 0"
        inkscape:vp_z="48 : 24 : 1"
        inkscape:persp3d-origin="24 : 16 : 1"
-       id="perspective27" />
+       id="stock-new-bcard-perspective27" />
     <linearGradient
-       id="linearGradient1913">
+       id="stock-new-bcard-linearGradient1913">
       <stop
          style="stop-color:#73d216;stop-opacity:1"
          offset="0"
-         id="stop1915" />
+         id="stock-new-bcard-stop1915" />
       <stop
          style="stop-color:#8ae234;stop-opacity:1"
          offset="1"
-         id="stop1917" />
+         id="stock-new-bcard-stop1917" />
     </linearGradient>
     <linearGradient
        inkscape:collect="always"
-       id="linearGradient5132">
+       id="stock-new-bcard-linearGradient5132">
       <stop
          style="stop-color:white;stop-opacity:1;"
          offset="0"
-         id="stop5134" />
+         id="stock-new-bcard-stop5134" />
       <stop
          style="stop-color:white;stop-opacity:0;"
          offset="1"
-         id="stop5136" />
+         id="stock-new-bcard-stop5136" />
     </linearGradient>
     <linearGradient
        inkscape:collect="always"
-       id="linearGradient8662">
+       id="stock-new-bcard-linearGradient8662">
       <stop
          style="stop-color:#000000;stop-opacity:1;"
          offset="0"
-         id="stop8664" />
+         id="stock-new-bcard-stop8664" />
       <stop
          style="stop-color:#000000;stop-opacity:0;"
          offset="1"
-         id="stop8666" />
+         id="stock-new-bcard-stop8666" />
     </linearGradient>
     <radialGradient
        inkscape:collect="always"
        xlink:href="#linearGradient8662"
-       id="radialGradient8668"
+       id="stock-new-bcard-radialGradient8668"
        cx="24.837126"
        cy="36.421127"
        fx="24.837126"
@@ -93,7 +93,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient5132"
-       id="linearGradient5138"
+       id="stock-new-bcard-linearGradient5138"
        x1="25.200262"
        y1="38.927765"
        x2="26.20422"
@@ -105,11 +105,11 @@
        x2="51.021461"
        y1="9.6630907"
        x1="51.021461"
-       id="linearGradient3186"
+       id="stock-new-bcard-linearGradient3186"
        xlink:href="#gradient0"
        inkscape:collect="always" />
     <inkscape:perspective
-       id="perspective35"
+       id="stock-new-bcard-perspective35"
        inkscape:persp3d-origin="32 : 21.333333 : 1"
        inkscape:vp_z="64 : 32 : 1"
        inkscape:vp_y="0 : 1000 : 0"
@@ -118,7 +118,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#gradient0"
-       id="linearGradient3211"
+       id="stock-new-bcard-linearGradient3211"
        x1="8.8637438"
        y1="17.32155"
        x2="41.660229"
@@ -127,7 +127,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#gradient0"
-       id="linearGradient3219"
+       id="stock-new-bcard-linearGradient3219"
        x1="7.8910675"
        y1="23.499998"
        x2="43"
@@ -136,7 +136,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#gradient0"
-       id="linearGradient3221"
+       id="stock-new-bcard-linearGradient3221"
        gradientUnits="userSpaceOnUse"
        x1="51.021461"
        y1="9.6630907"
@@ -145,7 +145,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#gradient0"
-       id="linearGradient3223"
+       id="stock-new-bcard-linearGradient3223"
        gradientUnits="userSpaceOnUse"
        x1="51.021469"
        y1="-29.864973"
@@ -159,11 +159,11 @@
        x1="8.6790628"
        gradientTransform="matrix(2.810197,0,0,2.747234,1.562312,1.675085)"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient4320"
+       id="stock-new-bcard-linearGradient4320"
        xlink:href="#linearGradient2499"
        inkscape:collect="always" />
     <inkscape:perspective
-       id="perspective14"
+       id="stock-new-bcard-perspective14"
        inkscape:persp3d-origin="24 : 16 : 1"
        inkscape:vp_z="48 : 24 : 1"
        inkscape:vp_y="0 : 1000 : 0"
@@ -181,7 +181,7 @@
      borderopacity="1.0"
      bordercolor="#666666"
      pagecolor="#ffffff"
-     id="base"
+     id="stock-new-bcard-base"
      showgrid="false"
      inkscape:zoom="7.28125"
      inkscape:cx="55.759657"
@@ -190,17 +190,17 @@
      inkscape:window-y="127"
      inkscape:current-layer="svg2" />
   <g
-     id="g4">
+     id="stock-new-bcard-g4">
     <path
        style="fill:#010101; fill-opacity:0.4117"
        d="M26 63C26 63 31 63 36 63C41 63 46.2 59.96 50.75 60.12C61.12 60.5 64.25 56.37 57.87 54.37C54.04 53.17 50 55 46 53C44 52 34 52 34 52V56L26 63z"
-       id="path6" />
+       id="stock-new-bcard-path6" />
     <path
        style="fill:none; stroke:#000000; stroke-width:4"
        d="M14 16V35L16 37V57L20 59L22 59L22 60L26 62L32 56V39L34 37V18L21 12L14 16z"
-       id="path8" />
+       id="stock-new-bcard-path8" />
     <linearGradient
-       id="gradient0"
+       id="stock-new-bcard-gradient0"
        gradientUnits="userSpaceOnUse"
        x1="73.74"
        y1="-57.07"
@@ -209,18 +209,18 @@
       <stop
          offset="0"
          stop-color="#ffdb97"
-         id="stop11" />
+         id="stock-new-bcard-stop11" />
       <stop
          offset="1"
          stop-color="#fcaf29"
-         id="stop13" />
+         id="stock-new-bcard-stop13" />
     </linearGradient>
     <path
-       style="fill:url(#gradient0)"
+       style="fill:url(#stock-new-bcard-gradient0)"
        d="M14 16V34L16 37V57L20 59L22 59L22 60L26 62V42H28V22L14 16z"
-       id="path15" />
+       id="stock-new-bcard-path15" />
     <linearGradient
-       id="gradient1"
+       id="stock-new-bcard-gradient1"
        gradientUnits="userSpaceOnUse"
        x1="-43.97"
        y1="-38.98"
@@ -229,18 +229,18 @@
       <stop
          offset="0"
          stop-color="#fff7ea"
-         id="stop18" />
+         id="stock-new-bcard-stop18" />
       <stop
          offset="0.9962"
          stop-color="#fdd17b"
-         id="stop20" />
+         id="stock-new-bcard-stop20" />
     </linearGradient>
     <path
-       style="fill:url(#gradient1)"
+       style="fill:url(#stock-new-bcard-gradient1)"
        d="M14 16L28 22L34 18L22 16L25.99 13.99L21 12L14 16z"
-       id="path22" />
+       id="stock-new-bcard-path22" />
     <linearGradient
-       id="gradient2"
+       id="stock-new-bcard-gradient2"
        gradientUnits="userSpaceOnUse"
        x1="54.23"
        y1="-52.61"
@@ -249,22 +249,22 @@
       <stop
          offset="0"
          stop-color="#c85805"
-         id="stop25" />
+         id="stock-new-bcard-stop25" />
       <stop
          offset="1"
          stop-color="#f06306"
-         id="stop27" />
+         id="stock-new-bcard-stop27" />
     </linearGradient>
     <path
-       style="fill:url(#gradient2)"
+       style="fill:url(#stock-new-bcard-gradient2)"
        d="M28 42H26V62L32 56V39L34 37V18L28 22V42z"
-       id="path29" />
+       id="stock-new-bcard-path29" />
     <path
        style="fill:#a32904"
        d="M26 42V48L32 39L28 42H26z"
-       id="path31" />
+       id="stock-new-bcard-path31" />
     <linearGradient
-       id="gradient3"
+       id="stock-new-bcard-gradient3"
        gradientUnits="userSpaceOnUse"
        x1="25.92"
        y1="-64"
@@ -273,22 +273,22 @@
       <stop
          offset="0"
          stop-color="#c85804"
-         id="stop34" />
+         id="stock-new-bcard-stop34" />
       <stop
          offset="1"
          stop-color="#dc952f"
-         id="stop36" />
+         id="stock-new-bcard-stop36" />
     </linearGradient>
     <path
-       style="fill:url(#gradient3)"
+       style="fill:url(#stock-new-bcard-gradient3)"
        d="M22 16L34 18L26 14L22 16z"
-       id="path38" />
+       id="stock-new-bcard-path38" />
     <path
        style="fill:none; stroke:#000000; stroke-width:4"
        d="M24 2C21 2 18 5 18 8C18 11 21 14 24 14C27 14 30 11 30 8C30 5 27 2 24 2z"
-       id="path40" />
+       id="stock-new-bcard-path40" />
     <radialGradient
-       id="gradient4"
+       id="stock-new-bcard-gradient4"
        gradientUnits="userSpaceOnUse"
        cx="0"
        cy="0"
@@ -297,22 +297,22 @@
       <stop
          offset="0"
          stop-color="#f2f2f2"
-         id="stop43" />
+         id="stock-new-bcard-stop43" />
       <stop
          offset="1"
          stop-color="#bca184"
-         id="stop45" />
+         id="stock-new-bcard-stop45" />
       <stop
          offset="0.6742"
          stop-color="#7d7a7a"
-         id="stop47" />
+         id="stock-new-bcard-stop47" />
     </radialGradient>
     <path
-       style="fill:url(#gradient4)"
+       style="fill:url(#stock-new-bcard-gradient4)"
        d="M24 2C21 2 18 5 18 8C18 11 21 14 24 14C27 14 30 11 30 8C30 5 27 2 24 2z"
-       id="path49" />
+       id="stock-new-bcard-path49" />
     <linearGradient
-       id="gradient5"
+       id="stock-new-bcard-gradient5"
        gradientUnits="userSpaceOnUse"
        x1="54.23"
        y1="-52.61"
@@ -321,48 +321,48 @@
       <stop
          offset="0"
          stop-color="#c85805"
-         id="stop52" />
+         id="stock-new-bcard-stop52" />
       <stop
          offset="1"
          stop-color="#f06306"
-         id="stop54" />
+         id="stock-new-bcard-stop54" />
     </linearGradient>
     <path
-       style="fill:url(#gradient5)"
+       style="fill:url(#stock-new-bcard-gradient5)"
        d="M20 59H22V42L20 41V59z"
-       id="path56" />
+       id="stock-new-bcard-path56" />
   </g>
   <g
      inkscape:label="Layer 1"
-     id="layer1"
+     id="stock-new-bcard-layer1"
      transform="translate(23.381975,-7.294008)">
     <path
        sodipodi:nodetypes="ccccccccccccc"
-       id="path4314"
+       id="stock-new-bcard-path4314"
        d="M 8.4999995,21.548779 L 8.4999995,26.514266 L 21.542175,26.514266 L 21.542175,38.455753 L 26.527841,38.500024 L 26.499007,26.514266 L 39.499998,26.469995 L 39.499998,21.548779 L 26.478909,21.548779 L 26.482175,8.542935 L 21.498141,8.5000092 L 21.496508,21.55147 L 8.4999995,21.548779 z"
-       style="opacity:1;fill:url(#linearGradient4320);fill-opacity:1.0;stroke:#000000;stroke-width:1.00000047999999997;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+       style="opacity:1;fill:url(#stock-new-bcard-linearGradient4320);fill-opacity:1.0;stroke:#000000;stroke-width:1.00000047999999997;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
     <g
        transform="translate(18.545723,-7.0458238)"
-       id="g2439"
+       id="stock-new-bcard-g2439"
        inkscape:label="Layer 1">
       <g
-         id="g2416"
+         id="stock-new-bcard-g2416"
          transform="matrix(0.8082747,0,0,0.1252211,-10.151518,14.737781)">
         <g
-           id="g2497">
+           id="stock-new-bcard-g2497">
           <linearGradient
              y2="5.25"
              x2="77.269997"
              y1="-10.35"
              x1="66.449997"
              gradientUnits="userSpaceOnUse"
-             id="linearGradient2499">
+             id="stock-new-bcard-linearGradient2499">
             <stop
-               id="stop17"
+               id="stock-new-bcard-stop17"
                stop-color="#acff0d"
                offset="0" />
             <stop
-               id="stop19"
+               id="stock-new-bcard-stop19"
                stop-color="#04a804"
                offset="1" />
           </linearGradient>
@@ -372,13 +372,13 @@
              y1="-20.74"
              x1="57.509998"
              gradientUnits="userSpaceOnUse"
-             id="linearGradient2503">
+             id="stock-new-bcard-linearGradient2503">
             <stop
-               id="stop24"
+               id="stock-new-bcard-stop24"
                stop-color="#68fb06"
                offset="0" />
             <stop
-               id="stop26"
+               id="stock-new-bcard-stop26"
                stop-color="#05d705"
                offset="1" />
           </linearGradient>

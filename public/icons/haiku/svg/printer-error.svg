@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<svg
+<svg viewBox="0 0 64 64"
    xmlns:dc="http://purl.org/dc/elements/1.1/"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
@@ -12,13 +12,13 @@
    width="64"
    height="64"
    color-interpolation="linearRGB"
-   id="svg2"
+   id="printer-error-svg2"
    sodipodi:version="0.32"
    inkscape:version="0.46"
    sodipodi:docname="printer-error.svg"
    inkscape:output_extension="org.inkscape.output.svg.inkscape">
   <metadata
-     id="metadata83">
+     id="printer-error-metadata83">
     <rdf:RDF>
       <cc:Work
          rdf:about="">
@@ -29,23 +29,23 @@
     </rdf:RDF>
   </metadata>
   <defs
-     id="defs81">
+     id="printer-error-defs81">
     <inkscape:perspective
        sodipodi:type="inkscape:persp3d"
        inkscape:vp_x="0 : 32 : 1"
        inkscape:vp_y="0 : 1000 : 0"
        inkscape:vp_z="64 : 32 : 1"
        inkscape:persp3d-origin="32 : 21.333333 : 1"
-       id="perspective85" />
+       id="printer-error-perspective85" />
     <inkscape:perspective
-       id="perspective49"
+       id="printer-error-perspective49"
        inkscape:persp3d-origin="32 : 21.333333 : 1"
        inkscape:vp_z="64 : 32 : 1"
        inkscape:vp_y="0 : 1000 : 0"
        inkscape:vp_x="0 : 32 : 1"
        sodipodi:type="inkscape:persp3d" />
     <inkscape:perspective
-       id="perspective2456"
+       id="printer-error-perspective2456"
        inkscape:persp3d-origin="32 : 21.333333 : 1"
        inkscape:vp_z="64 : 32 : 1"
        inkscape:vp_y="0 : 1000 : 0"
@@ -54,7 +54,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient2476"
-       id="linearGradient2482"
+       id="printer-error-linearGradient2482"
        gradientUnits="userSpaceOnUse"
        x1="4"
        y1="48"
@@ -72,7 +72,7 @@
      borderopacity="1.0"
      bordercolor="#666666"
      pagecolor="#ffffff"
-     id="base"
+     id="printer-error-base"
      showgrid="false"
      inkscape:zoom="7.28125"
      inkscape:cx="14.927084"
@@ -81,17 +81,17 @@
      inkscape:window-y="144"
      inkscape:current-layer="svg2" />
   <g
-     id="g4">
+     id="printer-error-g4">
     <path
        style="fill:#010000; fill-opacity:0.4509"
        d="M26 63C26 63 38 56 40 60C44 62 50 58 54 54L64 44L56 40H26V63z"
-       id="path6" />
+       id="printer-error-path6" />
     <path
        style="fill:none; stroke:#000000; stroke-width:4"
        d="M16 14C5 23 2 26 2 40L38 58C38 58 40 59 42 57L56 43V33C56 33 56 31 55 30C54 29 52 28 52 28L16 14z            M2 49L26 62C26 62 28 56 34 52V50L11.24 38.61C5 42 2 49 2 49z            M52 10L28 2L21 17V18L44 27V26L52 10z"
-       id="path8" />
+       id="printer-error-path8" />
     <linearGradient
-       id="gradient0"
+       id="printer-error-gradient0"
        gradientUnits="userSpaceOnUse"
        x1="-8.09"
        y1="65.12"
@@ -100,26 +100,26 @@
       <stop
          offset="0"
          stop-color="#aeaeae"
-         id="stop11" />
+         id="printer-error-stop11" />
       <stop
          offset="1"
          stop-color="#e1e1e1"
-         id="stop13" />
+         id="printer-error-stop13" />
     </linearGradient>
     <path
-       style="fill:url(#gradient0)"
+       style="fill:url(#printer-error-gradient0)"
        d="M48 26L46 28L18 17L20 15L16 14C5 23 2 26 2 40L38 58C38 44 42 38 52 28L48 26z"
-       id="path15" />
+       id="printer-error-path15" />
     <path
        style="fill:none; stroke:#000000; stroke-width:2"
        d="M6 40L34 54V50L6 36V40z"
-       id="path17" />
+       id="printer-error-path17" />
     <path
        style="fill:#383838"
        d="M6 40L34 54V50L6 36V40z"
-       id="path19" />
+       id="printer-error-path19" />
     <linearGradient
-       id="gradient1"
+       id="printer-error-gradient1"
        gradientUnits="userSpaceOnUse"
        x1="13.56"
        y1="56.53"
@@ -128,22 +128,22 @@
       <stop
          offset="0"
          stop-color="#ffffff"
-         id="stop22" />
+         id="printer-error-stop22" />
       <stop
          offset="0.749"
          stop-color="#e5e5e5"
-         id="stop24" />
+         id="printer-error-stop24" />
       <stop
          offset="1"
          stop-color="#9b9b9b"
-         id="stop26" />
+         id="printer-error-stop26" />
     </linearGradient>
     <path
-       style="fill:url(#gradient1)"
+       style="fill:url(#printer-error-gradient1)"
        d="M2 49L26 62C26 62 28 56 34 52V50L11.24 38.61C5 42 2 49 2 49z"
-       id="path28" />
+       id="printer-error-path28" />
     <linearGradient
-       id="gradient2"
+       id="printer-error-gradient2"
        gradientUnits="userSpaceOnUse"
        x1="28.55"
        y1="21.21"
@@ -152,22 +152,22 @@
       <stop
          offset="0"
          stop-color="#535353"
-         id="stop31" />
+         id="printer-error-stop31" />
       <stop
          offset="0.2745"
          stop-color="#b5b5b5"
-         id="stop33" />
+         id="printer-error-stop33" />
       <stop
          offset="1"
          stop-color="#ffffff"
-         id="stop35" />
+         id="printer-error-stop35" />
     </linearGradient>
     <path
-       style="fill:url(#gradient2)"
+       style="fill:url(#printer-error-gradient2)"
        d="M52 10L28 2L21 17V18L44 27V26L52 10z"
-       id="path37" />
+       id="printer-error-path37" />
     <linearGradient
-       id="gradient3"
+       id="printer-error-gradient3"
        gradientUnits="userSpaceOnUse"
        x1="45.88"
        y1="35.61"
@@ -176,18 +176,18 @@
       <stop
          offset="0.0039"
          stop-color="#c0c0c0"
-         id="stop40" />
+         id="printer-error-stop40" />
       <stop
          offset="1"
          stop-color="#9a9a9a"
-         id="stop42" />
+         id="printer-error-stop42" />
     </linearGradient>
     <path
-       style="fill:url(#gradient3)"
+       style="fill:url(#printer-error-gradient3)"
        d="M55 30C54 29 52 28 52 28C42 38 38 44 38 58C38 58 40 59 42 57L56 43V33C56 33 56 31 55 30z"
-       id="path44" />
+       id="printer-error-path44" />
     <radialGradient
-       id="gradient4"
+       id="printer-error-gradient4"
        gradientUnits="userSpaceOnUse"
        cx="0"
        cy="0"
@@ -196,18 +196,18 @@
       <stop
          offset="0.0039"
          stop-color="#838383"
-         id="stop47" />
+         id="printer-error-stop47" />
       <stop
          offset="1"
          stop-color="#adadad"
-         id="stop49" />
+         id="printer-error-stop49" />
     </radialGradient>
     <path
-       style="fill:url(#gradient4)"
+       style="fill:url(#printer-error-gradient4)"
        d="M42 57L56 43V33L54 31C46 39 42 47 42 57z"
-       id="path51" />
+       id="printer-error-path51" />
     <radialGradient
-       id="gradient5"
+       id="printer-error-gradient5"
        gradientUnits="userSpaceOnUse"
        cx="0"
        cy="0"
@@ -216,19 +216,19 @@
       <stop
          offset="0"
          stop-color="#ffe3e3"
-         id="stop54" />
+         id="printer-error-stop54" />
       <stop
          offset="1"
          stop-color="#dd0505"
-         id="stop56" />
+         id="printer-error-stop56" />
     </radialGradient>
     <path
-       style="fill:url(#gradient5)"
+       style="fill:url(#printer-error-gradient5)"
        d="M32 42C34 40 37 43 35 45C33 47 30 44 32 42z"
        transform="matrix(1,0,0,1,5,-4)"
-       id="path58" />
+       id="printer-error-path58" />
     <radialGradient
-       id="gradient6"
+       id="printer-error-gradient6"
        gradientUnits="userSpaceOnUse"
        cx="0"
        cy="0"
@@ -237,33 +237,33 @@
       <stop
          offset="0"
          stop-color="#35ff06"
-         id="stop61" />
+         id="printer-error-stop61" />
       <stop
          offset="0.9843"
          stop-color="#1e9303"
-         id="stop63" />
+         id="printer-error-stop63" />
     </radialGradient>
     <path
-       style="fill:url(#gradient6)"
+       style="fill:url(#printer-error-gradient6)"
        d="M32 42C34 40 37 43 35 45C33 47 30 44 32 42z"
        transform="matrix(1,0,0,1,2,1)"
-       id="path65" />
+       id="printer-error-path65" />
     <path
        style="fill:none; stroke:#000000; stroke-width:1"
        d="M8 48L24 56"
        transform="matrix(1,0,0,1,4,-4)"
-       id="path67" />
+       id="printer-error-path67" />
     <path
        style="fill:none; stroke:#000000; stroke-width:1"
        d="M8 48L24 56"
        transform="matrix(1,0,0,1,2,-2)"
-       id="path69" />
+       id="printer-error-path69" />
     <path
        style="fill:none; stroke:#000000; stroke-width:1"
        d="M8 48L24 56"
-       id="path71" />
+       id="printer-error-path71" />
     <radialGradient
-       id="gradient7"
+       id="printer-error-gradient7"
        gradientUnits="userSpaceOnUse"
        cx="0"
        cy="0"
@@ -272,19 +272,19 @@
       <stop
          offset="0"
          stop-color="#909090"
-         id="stop74" />
+         id="printer-error-stop74" />
       <stop
          offset="1"
          stop-color="#3c3c3c"
-         id="stop76" />
+         id="printer-error-stop76" />
     </radialGradient>
     <path
-       style="fill:url(#gradient7)"
+       style="fill:url(#printer-error-gradient7)"
        d="M18 19L43 30C37 30 36 46 21 39C6 32 11 19 18 19z"
-       id="path78" />
+       id="printer-error-path78" />
   </g>
   <g
-     id="g2458"
+     id="printer-error-g2458"
      transform="translate(0.7124463,-0.7124464)">
     <linearGradient
        y2="-5.4099998"
@@ -292,13 +292,13 @@
        y1="-10.23"
        x1="55.689999"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient2460">
+       id="printer-error-linearGradient2460">
       <stop
-         id="stop15"
+         id="printer-error-stop15"
          stop-color="#5c5c5c"
          offset="0" />
       <stop
-         id="stop17"
+         id="printer-error-stop17"
          stop-color="#838383"
          offset="1" />
     </linearGradient>
@@ -308,13 +308,13 @@
        cy="0"
        cx="0"
        gradientUnits="userSpaceOnUse"
-       id="radialGradient2464">
+       id="printer-error-radialGradient2464">
       <stop
-         id="stop2466"
+         id="printer-error-stop2466"
          stop-color="#29b6ff"
          offset="0" />
       <stop
-         id="stop2468"
+         id="printer-error-stop2468"
          stop-color="#035492"
          offset="1" />
     </radialGradient>
@@ -324,18 +324,18 @@
        cy="0"
        cx="0"
        gradientUnits="userSpaceOnUse"
-       id="radialGradient2470">
+       id="printer-error-radialGradient2470">
       <stop
-         id="stop29"
+         id="printer-error-stop29"
          stop-color="#9ff699"
          offset="0" />
       <stop
-         id="stop2473"
+         id="printer-error-stop2473"
          stop-color="#049a43"
          offset="1" />
     </radialGradient>
     <path
-       id="path35"
+       id="printer-error-path35"
        d="M 4,48 L 4,60 L 16,60 L 16,48 L 4,48 z"
        style="fill:none;stroke:#000000;stroke-width:8;stroke-linejoin:round" />
     <linearGradient
@@ -344,19 +344,19 @@
        y1="30.450001"
        x1="20.219999"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient2476">
+       id="printer-error-linearGradient2476">
       <stop
-         id="stop38"
+         id="printer-error-stop38"
          stop-color="#ff8875"
          offset="0" />
       <stop
-         id="stop2479"
+         id="printer-error-stop2479"
          stop-color="#ff0505"
          offset="1" />
     </linearGradient>
     <path
-       id="path42"
+       id="printer-error-path42"
        d="M 4,48 L 4,60 L 16,60 L 16,48 L 4,48 z"
-       style="fill:url(#linearGradient2482);fill-opacity:1" />
+       style="fill:url(#printer-error-linearGradient2482);fill-opacity:1" />
   </g>
 </svg>

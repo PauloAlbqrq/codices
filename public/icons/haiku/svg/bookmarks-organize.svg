@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<svg version="1.1" width="64" height="64" color-interpolation="linearRGB"
+<svg viewBox="0 0 64 64" version="1.1" width="64" height="64" color-interpolation="linearRGB"
      xmlns:svg="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg">
  <g>
   <path style="fill:#010101; fill-opacity:0.4392"
         d="M14.81 6.93C12.64 6.93 10.86 8.69 10.86 10.86C10.86 26.29 10.86 41.72 10.86 57.15C10.86 57.47 10.86 57.8 10.86 58.13C10.86 60.31 12.64 62.06 14.81 62.06C26.95 62.06 39.09 62.06 51.24 62.06C52.86 62.06 54.2 60.75 54.2 59.11C54.2 58.07 54.2 57.02 54.2 55.97C55.34 55.58 56.15 54.49 56.15 53.2C56.15 38.77 56.15 24.32 56.15 9.88C56.15 8.26 54.84 6.93 53.2 6.93C40.4 6.93 27.61 6.93 14.81 6.93V6.93V6.93z"
   />
-  <linearGradient id="gradient0" gradientUnits="userSpaceOnUse" x1="116.24" y1="28.31" x2="116.24" y2="53.34">
+  <linearGradient id="bookmarks-organize-gradient0" gradientUnits="userSpaceOnUse" x1="116.24" y1="28.31" x2="116.24" y2="53.34">
    <stop offset="0" stop-color="#abd5ff"/>
    <stop offset="1" stop-color="#006cd9"/>
   </linearGradient>
-  <path style="fill:url(#gradient0)"
+  <path style="fill:url(#bookmarks-organize-gradient0)"
         d="M12 6C24.66 6 37.33 6 50 6C50.54 6 51 6.44 51 7C51 21.33 51 35.66 51 50C51 50.54 50.54 51 50 51C39.66 51 29.33 51 19 51C19 39.66 19 28.33 19 17C18 17 19.54 16 19 16C16 16 17 16.45 17 17C17 28.33 17 39.66 17 51C15.33 51 13.66 51 12 51C12.18 49.79 10.64 51.59 10 52C10 37.33 10 22.66 10 8C10 6.9 10.9 6 12 6V6V6z"
   />
   <path style="fill:#deba8a"
@@ -36,11 +36,11 @@
   <path style="fill:none; stroke:#800000; stroke-width:4"
         d="M35 6C35 11.33 35 16.66 35 22C36.66 20.66 38.33 19.33 40 18C41.66 19.33 43.33 20.66 45 22C45 16.66 45 11.33 45 6C41.66 6 38.33 6 35 6V6V6z"
   />
-  <linearGradient id="gradient1" gradientUnits="userSpaceOnUse" x1="102.06" y1="8.43" x2="102.06" y2="21.08">
+  <linearGradient id="bookmarks-organize-gradient1" gradientUnits="userSpaceOnUse" x1="102.06" y1="8.43" x2="102.06" y2="21.08">
    <stop offset="0" stop-color="#ffabab"/>
    <stop offset="1" stop-color="#d90000"/>
   </linearGradient>
-  <path style="fill:url(#gradient1)"
+  <path style="fill:url(#bookmarks-organize-gradient1)"
         d="M35 6C35 11.33 35 16.66 35 22C36.66 20.66 38.33 19.33 40 18C41.66 19.33 43.33 20.66 45 22C45 16.66 45 11.33 45 6C41.66 6 38.33 6 35 6V6V6z"
   />
  </g>

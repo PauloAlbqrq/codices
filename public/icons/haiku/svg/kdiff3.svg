@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<svg version="1.1" width="64" height="64" color-interpolation="linearRGB"
+<svg viewBox="0 0 64 64" version="1.1" width="64" height="64" color-interpolation="linearRGB"
      xmlns:svg="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg">
  <g>
   <path style="fill:#010101; fill-opacity:0.396"
@@ -10,19 +10,19 @@
            M16 11L49 22L42 57L52 20.37L16 11z"
         transform="matrix(1,0,0,1,9,-6)"
   />
-  <linearGradient id="gradient0" gradientUnits="userSpaceOnUse" x1="162.06" y1="7.43" x2="162.06" y2="54.08">
+  <linearGradient id="kdiff3-gradient0" gradientUnits="userSpaceOnUse" x1="162.06" y1="7.43" x2="162.06" y2="54.08">
    <stop offset="0" stop-color="#ffffff"/>
    <stop offset="1" stop-color="#00b300"/>
   </linearGradient>
-  <path style="fill:url(#gradient0)"
+  <path style="fill:url(#kdiff3-gradient0)"
         d="M16 11V41L42 57L49 22L16 11z"
         transform="matrix(1,0,0,1,9,-6)"
   />
-  <linearGradient id="gradient1" gradientUnits="userSpaceOnUse" x1="78.34" y1="-26.66" x2="101.46" y2="12.94">
+  <linearGradient id="kdiff3-gradient1" gradientUnits="userSpaceOnUse" x1="78.34" y1="-26.66" x2="101.46" y2="12.94">
    <stop offset="0" stop-color="#9a9a9a"/>
    <stop offset="1" stop-color="#505050"/>
   </linearGradient>
-  <path style="fill:url(#gradient1)"
+  <path style="fill:url(#kdiff3-gradient1)"
         d="M16 11L49 22L42 57L52 20.37L16 11z"
         transform="matrix(1,0,0,1,9,-6)"
   />
@@ -31,19 +31,19 @@
            M16 11L49 22L42 57L52 20.37L16 11z"
         transform="matrix(1,0,0,1,-2,-1)"
   />
-  <linearGradient id="gradient2" gradientUnits="userSpaceOnUse" x1="166.89" y1="6.54" x2="166.89" y2="42.17">
+  <linearGradient id="kdiff3-gradient2" gradientUnits="userSpaceOnUse" x1="166.89" y1="6.54" x2="166.89" y2="42.17">
    <stop offset="0" stop-color="#ffffff"/>
    <stop offset="1" stop-color="#ffde44"/>
   </linearGradient>
-  <path style="fill:url(#gradient2)"
+  <path style="fill:url(#kdiff3-gradient2)"
         d="M16 11V41L42 57L49 22L16 11z"
         transform="matrix(1,0,0,1,-2,-1)"
   />
-  <linearGradient id="gradient3" gradientUnits="userSpaceOnUse" x1="78.34" y1="-26.66" x2="101.46" y2="12.94">
+  <linearGradient id="kdiff3-gradient3" gradientUnits="userSpaceOnUse" x1="78.34" y1="-26.66" x2="101.46" y2="12.94">
    <stop offset="0" stop-color="#9a9a9a"/>
    <stop offset="1" stop-color="#505050"/>
   </linearGradient>
-  <path style="fill:url(#gradient3)"
+  <path style="fill:url(#kdiff3-gradient3)"
         d="M16 11L49 22L42 57L52 20.37L16 11z"
         transform="matrix(1,0,0,1,-2,-1)"
   />
@@ -52,20 +52,20 @@
            M16 11L49 22L42 57L52 20.37L16 11z"
         transform="matrix(1,0,0,1,-13,5)"
   />
-  <linearGradient id="gradient4" gradientUnits="userSpaceOnUse" x1="-53.59" y1="62.81" x2="-62.38" y2="30.06">
+  <linearGradient id="kdiff3-gradient4" gradientUnits="userSpaceOnUse" x1="-53.59" y1="62.81" x2="-62.38" y2="30.06">
    <stop offset="0.0039" stop-color="#add3ed"/>
    <stop offset="0.7411" stop-color="#ffffff"/>
    <stop offset="1" stop-color="#e7eefb"/>
   </linearGradient>
-  <path style="fill:url(#gradient4)"
+  <path style="fill:url(#kdiff3-gradient4)"
         d="M16 11V41L42 57L49 22L16 11z"
         transform="matrix(1,0,0,1,-13,5)"
   />
-  <linearGradient id="gradient5" gradientUnits="userSpaceOnUse" x1="78.34" y1="-26.66" x2="101.46" y2="12.94">
+  <linearGradient id="kdiff3-gradient5" gradientUnits="userSpaceOnUse" x1="78.34" y1="-26.66" x2="101.46" y2="12.94">
    <stop offset="0" stop-color="#9a9a9a"/>
    <stop offset="1" stop-color="#505050"/>
   </linearGradient>
-  <path style="fill:url(#gradient5)"
+  <path style="fill:url(#kdiff3-gradient5)"
         d="M16 11L49 22L42 57L52 20.37L16 11z"
         transform="matrix(1,0,0,1,-13,5)"
   />
@@ -83,43 +83,43 @@
            M40 42L49 37V30L57 36L49 52V45L40 50V58L32 52L40 34V42z"
         transform="matrix(1.154,0,0,1,-5.0451,0)"
   />
-  <linearGradient id="gradient6" gradientUnits="userSpaceOnUse" x1="69.19" y1="31.5" x2="72.42" y2="52.66">
+  <linearGradient id="kdiff3-gradient6" gradientUnits="userSpaceOnUse" x1="69.19" y1="31.5" x2="72.42" y2="52.66">
    <stop offset="0" stop-color="#ffabab"/>
    <stop offset="1" stop-color="#d90000"/>
   </linearGradient>
-  <path style="fill:url(#gradient6)"
+  <path style="fill:url(#kdiff3-gradient6)"
         d="M37 41L46 36L49 37L40 42L37 41z"
         transform="matrix(1.154,0,0,1,-5.0451,0)"
   />
-  <linearGradient id="gradient7" gradientUnits="userSpaceOnUse" x1="69.32" y1="19.16" x2="75.02" y2="37.21">
+  <linearGradient id="kdiff3-gradient7" gradientUnits="userSpaceOnUse" x1="69.32" y1="19.16" x2="75.02" y2="37.21">
    <stop offset="0" stop-color="#c95c5c"/>
    <stop offset="1" stop-color="#b10404"/>
   </linearGradient>
-  <path style="fill:url(#gradient7)"
+  <path style="fill:url(#kdiff3-gradient7)"
         d="M49 51L46 49V42L49 44V51z"
         transform="matrix(1.154,0,0,1,-5.0451,0)"
   />
-  <linearGradient id="gradient8" gradientUnits="userSpaceOnUse" x1="162.06" y1="7.43" x2="162.06" y2="54.08">
+  <linearGradient id="kdiff3-gradient8" gradientUnits="userSpaceOnUse" x1="162.06" y1="7.43" x2="162.06" y2="54.08">
    <stop offset="0" stop-color="#ffabab"/>
    <stop offset="1" stop-color="#d90000"/>
   </linearGradient>
-  <path style="fill:url(#gradient8)"
+  <path style="fill:url(#kdiff3-gradient8)"
         d="M40 42L49 37V30L57 36L49 52V45L40 50V58L32 52L40 34V42z"
         transform="matrix(1.154,0,0,1,-5.0451,0)"
   />
-  <linearGradient id="gradient9" gradientUnits="userSpaceOnUse" x1="67.74" y1="33.11" x2="70.42" y2="50.66">
+  <linearGradient id="kdiff3-gradient9" gradientUnits="userSpaceOnUse" x1="67.74" y1="33.11" x2="70.42" y2="50.66">
    <stop offset="0" stop-color="#ffabab"/>
    <stop offset="1" stop-color="#d90000"/>
   </linearGradient>
-  <path style="fill:url(#gradient9)"
+  <path style="fill:url(#kdiff3-gradient9)"
         d="M32 52L28 50L36 34L40 35L32 52z"
         transform="matrix(1.154,0,0,1,-5.0451,0)"
   />
-  <linearGradient id="gradient10" gradientUnits="userSpaceOnUse" x1="69.32" y1="19.16" x2="75.02" y2="37.21">
+  <linearGradient id="kdiff3-gradient10" gradientUnits="userSpaceOnUse" x1="69.32" y1="19.16" x2="75.02" y2="37.21">
    <stop offset="0" stop-color="#c95c5c"/>
    <stop offset="1" stop-color="#b10404"/>
   </linearGradient>
-  <path style="fill:url(#gradient10)"
+  <path style="fill:url(#kdiff3-gradient10)"
         d="M46 29L49 30V38L46 37V29z"
         transform="matrix(1.154,0,0,1,-5.0451,0)"
   />

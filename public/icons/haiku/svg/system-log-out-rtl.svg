@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<svg version="1.1" width="64" height="64" color-interpolation="linearRGB"
+<svg viewBox="0 0 64 64" version="1.1" width="64" height="64" color-interpolation="linearRGB"
      xmlns:svg="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg">
  <g>
   <path style="fill:none; stroke:#000000; stroke-opacity:0.4; stroke-width:7.9993"
@@ -12,11 +12,11 @@
            M31.12 52.61C19.85 52.55 10.81 43.44 10.87 32.14C10.93 20.87 20.07 11.83 31.34 11.89C42.64 11.95 51.66 21.08 51.6 32.35C51.54 43.65 42.42 52.67 31.12 52.61V52.61V52.61V52.61V52.61V52.61V52.61z
            M31.11 55.52C44.01 55.59 54.44 45.27 54.51 32.37C54.58 19.49 44.25 9.04 31.35 8.98C18.48 8.91 8.03 19.24 7.96 32.12C7.9 45.02 18.23 55.45 31.11 55.52V55.52V55.52V55.52V55.52V55.52V55.52z"
   />
-  <linearGradient id="gradient0" gradientUnits="userSpaceOnUse" x1="34.47" y1="17.43" x2="34.78" y2="64.1">
+  <linearGradient id="system-log-out-rtl-gradient0" gradientUnits="userSpaceOnUse" x1="34.47" y1="17.43" x2="34.78" y2="64.1">
    <stop offset="0" stop-color="#ffff80"/>
    <stop offset="1" stop-color="#ffd500"/>
   </linearGradient>
-  <path style="fill:none; stroke:url(#gradient0); stroke-width:2.9997"
+  <path style="fill:none; stroke:url(#system-log-out-rtl-gradient0); stroke-width:2.9997"
         d="M27.42 43.86C30.63 40.7 33.83 37.51 37.04 34.33C37.74 33.66 38.43 32.98 39.11 32.29C38.43 31.6 37.76 30.92 37.06 30.24C33.89 27.01 30.72 23.81 27.54 20.6C26.86 21.27 26.16 21.97 25.47 22.65C28.66 25.85 31.82 29.07 35.01 32.26C31.78 35.46 28.59 38.62 25.37 41.79C26.05 42.5 26.74 43.18 27.42 43.86V43.86V43.86V43.86V43.86V43.86V43.86z
            M31.12 52.61C19.85 52.55 10.81 43.44 10.87 32.14C10.93 20.87 20.07 11.83 31.34 11.89C42.64 11.95 51.66 21.08 51.6 32.35C51.54 43.65 42.42 52.67 31.12 52.61V52.61V52.61V52.61V52.61V52.61V52.61z
            M31.11 55.52C44.01 55.59 54.44 45.27 54.51 32.37C54.58 19.49 44.25 9.04 31.35 8.98C18.48 8.91 8.03 19.24 7.96 32.12C7.9 45.02 18.23 55.45 31.11 55.52V55.52V55.52V55.52V55.52V55.52V55.52z"

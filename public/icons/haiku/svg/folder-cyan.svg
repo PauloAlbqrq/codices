@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<svg
+<svg viewBox="0 0 64 64"
    xmlns:dc="http://purl.org/dc/elements/1.1/"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
@@ -12,11 +12,11 @@
    width="64"
    height="64"
    color-interpolation="linearRGB"
-   id="svg2"
+   id="folder-cyan-svg2"
    inkscape:version="0.91 r13725"
    sodipodi:docname="folder-cyan.svg">
   <metadata
-     id="metadata44">
+     id="folder-cyan-metadata44">
     <rdf:RDF>
       <cc:Work
          rdf:about="">
@@ -28,17 +28,17 @@
     </rdf:RDF>
   </metadata>
   <defs
-     id="defs42">
+     id="folder-cyan-defs42">
     <linearGradient
-       id="linearGradient3670">
+       id="folder-cyan-linearGradient3670">
       <stop
          style="stop-color:#ffe600;stop-opacity:1;"
          offset="0"
-         id="stop3672" />
+         id="folder-cyan-stop3672" />
       <stop
          style="stop-color:#ffa800;stop-opacity:1;"
          offset="1"
-         id="stop3674" />
+         id="folder-cyan-stop3674" />
     </linearGradient>
     <inkscape:perspective
        sodipodi:type="inkscape:persp3d"
@@ -46,20 +46,20 @@
        inkscape:vp_y="0 : 1000 : 0"
        inkscape:vp_z="64 : 32 : 1"
        inkscape:persp3d-origin="32 : 21.333333 : 1"
-       id="perspective46" />
+       id="folder-cyan-perspective46" />
     <linearGradient
        y2="47.07"
        x2="102.74"
        y1="8.5"
        x1="102.6"
        gradientUnits="userSpaceOnUse"
-       id="gradient0">
+       id="folder-cyan-gradient0">
       <stop
-         id="stop11"
+         id="folder-cyan-stop11"
          stop-color="#face79"
          offset="0" />
       <stop
-         id="stop13"
+         id="folder-cyan-stop13"
          stop-color="#bc4105"
          offset="1" />
     </linearGradient>
@@ -69,13 +69,13 @@
        y1="12.68"
        x1="103.24"
        gradientUnits="userSpaceOnUse"
-       id="gradient1">
+       id="folder-cyan-gradient1">
       <stop
-         id="stop18"
+         id="folder-cyan-stop18"
          stop-color="#ffffff"
          offset="0" />
       <stop
-         id="stop20"
+         id="folder-cyan-stop20"
          stop-color="#8e8e8e"
          offset="1" />
     </linearGradient>
@@ -85,13 +85,13 @@
        y1="-26.66"
        x1="78.34"
        gradientUnits="userSpaceOnUse"
-       id="gradient2">
+       id="folder-cyan-gradient2">
       <stop
-         id="stop25"
+         id="folder-cyan-stop25"
          stop-color="#9a9a9a"
          offset="0" />
       <stop
-         id="stop27"
+         id="folder-cyan-stop27"
          stop-color="#505050"
          offset="1" />
     </linearGradient>
@@ -101,41 +101,41 @@
        y1="9.59"
        x1="88.52"
        gradientUnits="userSpaceOnUse"
-       id="gradient3">
+       id="folder-cyan-gradient3">
       <stop
-         id="stop32"
+         id="folder-cyan-stop32"
          stop-color="#ffe2ac"
          offset="0" />
       <stop
-         id="stop34"
+         id="folder-cyan-stop34"
          stop-color="#f49806"
          offset="1" />
     </linearGradient>
     <linearGradient
-       id="linearGradient900">
+       id="folder-cyan-linearGradient900">
       <stop
-         id="stop901"
+         id="folder-cyan-stop901"
          offset="0"
          style="stop-color:#000;stop-opacity:1;" />
       <stop
-         id="stop902"
+         id="folder-cyan-stop902"
          offset="1"
          style="stop-color:#fff;stop-opacity:1;" />
     </linearGradient>
     <linearGradient
-       id="linearGradient903"
+       id="folder-cyan-linearGradient903"
        xlink:href="#linearGradient900" />
     <linearGradient
-       id="linearGradient904"
+       id="folder-cyan-linearGradient904"
        xlink:href="#linearGradient900" />
     <linearGradient
-       id="linearGradient905"
+       id="folder-cyan-linearGradient905"
        xlink:href="#linearGradient900" />
     <linearGradient
-       id="linearGradient906"
+       id="folder-cyan-linearGradient906"
        xlink:href="#linearGradient900" />
     <linearGradient
-       id="linearGradient907"
+       id="folder-cyan-linearGradient907"
        xlink:href="#linearGradient900" />
     <linearGradient
        y2="99.7109"
@@ -144,7 +144,7 @@
        x1="172.3457"
        gradientTransform="matrix(1.5709466,0,0,1.5709466,-68.341201,-138.0986)"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient2382"
+       id="folder-cyan-linearGradient2382"
        xlink:href="#XMLID_13_"
        inkscape:collect="always" />
     <linearGradient
@@ -154,7 +154,7 @@
        x1="170.4492"
        gradientTransform="matrix(1.5709466,0,0,1.5709466,-68.341201,-138.0986)"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient2380"
+       id="folder-cyan-linearGradient2380"
        xlink:href="#XMLID_12_"
        inkscape:collect="always" />
     <linearGradient
@@ -164,7 +164,7 @@
        x1="171.3809"
        gradientTransform="matrix(1.5709466,0,0,1.5709466,-68.341201,-138.0986)"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient2378"
+       id="folder-cyan-linearGradient2378"
        xlink:href="#XMLID_11_"
        inkscape:collect="always" />
     <linearGradient
@@ -174,7 +174,7 @@
        x1="169.2207"
        gradientTransform="matrix(1.5709466,0,0,1.5709466,-68.341201,-138.0986)"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient2376"
+       id="folder-cyan-linearGradient2376"
        xlink:href="#XMLID_10_"
        inkscape:collect="always" />
     <linearGradient
@@ -184,7 +184,7 @@
        x1="160.666"
        gradientTransform="matrix(1.5709466,0,0,1.5709466,-68.341201,-138.0986)"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient2374"
+       id="folder-cyan-linearGradient2374"
        xlink:href="#XMLID_9_"
        inkscape:collect="always" />
     <linearGradient
@@ -194,7 +194,7 @@
        x1="158.666"
        gradientTransform="matrix(1.5709466,0,0,1.5709466,-68.341201,-138.0986)"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient2372"
+       id="folder-cyan-linearGradient2372"
        xlink:href="#XMLID_8_"
        inkscape:collect="always" />
     <linearGradient
@@ -204,7 +204,7 @@
        x1="145.959"
        gradientTransform="matrix(1.5709466,0,0,1.5709466,-68.341201,-138.0986)"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient2370"
+       id="folder-cyan-linearGradient2370"
        xlink:href="#XMLID_7_"
        inkscape:collect="always" />
     <linearGradient
@@ -214,7 +214,7 @@
        x1="139.9121"
        gradientTransform="matrix(1.5709466,0,0,1.5709466,-68.341201,-138.0986)"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient2368"
+       id="folder-cyan-linearGradient2368"
        xlink:href="#XMLID_6_"
        inkscape:collect="always" />
     <linearGradient
@@ -224,7 +224,7 @@
        x1="131.501"
        gradientTransform="matrix(1.5709466,0,0,1.5709466,-68.341201,-138.0986)"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient2366"
+       id="folder-cyan-linearGradient2366"
        xlink:href="#XMLID_5_"
        inkscape:collect="always" />
     <radialGradient
@@ -235,7 +235,7 @@
        cx="223.2383"
        gradientTransform="matrix(2.1333454,-0.9771287,0.8197199,1.7897794,-1230.7106,-1528.965)"
        gradientUnits="userSpaceOnUse"
-       id="radialGradient2364"
+       id="folder-cyan-radialGradient2364"
        xlink:href="#XMLID_4_"
        inkscape:collect="always" />
     <linearGradient
@@ -245,12 +245,12 @@
        x1="111.7876"
        gradientTransform="matrix(1.5709466,0,0,1.5709466,-68.341201,-138.0986)"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient2362"
+       id="folder-cyan-linearGradient2362"
        xlink:href="#XMLID_3_"
        inkscape:collect="always" />
     <linearGradient
        gradientTransform="matrix(1.5709466,0,0,1.5709466,-72.112385,-74.103341)"
-       id="XMLID_13_"
+       id="folder-cyan-XMLID_13_"
        gradientUnits="userSpaceOnUse"
        x1="172.3457"
        y1="99.7109"
@@ -259,15 +259,15 @@
       <stop
          offset="0"
          style="stop-color:#FFAE00"
-         id="stop3253" />
+         id="folder-cyan-stop3253" />
       <stop
          offset="1"
          style="stop-color:#FFF030"
-         id="stop3254" />
+         id="folder-cyan-stop3254" />
     </linearGradient>
     <linearGradient
        gradientTransform="matrix(1.5709466,0,0,1.5709466,-72.112385,-74.103341)"
-       id="XMLID_12_"
+       id="folder-cyan-XMLID_12_"
        gradientUnits="userSpaceOnUse"
        x1="170.4492"
        y1="100.71"
@@ -276,15 +276,15 @@
       <stop
          offset="0"
          style="stop-color:#FF6D00"
-         id="stop3246" />
+         id="folder-cyan-stop3246" />
       <stop
          offset="1"
          style="stop-color:#FF3300"
-         id="stop3247" />
+         id="folder-cyan-stop3247" />
     </linearGradient>
     <linearGradient
        gradientTransform="matrix(1.5709466,0,0,1.5709466,-72.112385,-74.103341)"
-       id="XMLID_11_"
+       id="folder-cyan-XMLID_11_"
        gradientUnits="userSpaceOnUse"
        x1="171.3809"
        y1="80.1768"
@@ -293,15 +293,15 @@
       <stop
          offset="0"
          style="stop-color:#FFAE00"
-         id="stop3239" />
+         id="folder-cyan-stop3239" />
       <stop
          offset="1"
          style="stop-color:#FFF030"
-         id="stop3240" />
+         id="folder-cyan-stop3240" />
     </linearGradient>
     <linearGradient
        gradientTransform="matrix(1.5709466,0,0,1.5709466,-72.112385,-74.103341)"
-       id="XMLID_10_"
+       id="folder-cyan-XMLID_10_"
        gradientUnits="userSpaceOnUse"
        x1="169.2207"
        y1="81.1758"
@@ -310,15 +310,15 @@
       <stop
          offset="0"
          style="stop-color:#FF6D00"
-         id="stop3232" />
+         id="folder-cyan-stop3232" />
       <stop
          offset="1"
          style="stop-color:#FF3300"
-         id="stop3233" />
+         id="folder-cyan-stop3233" />
     </linearGradient>
     <linearGradient
        gradientTransform="matrix(1.5709466,0,0,1.5709466,-72.112385,-74.103341)"
-       id="XMLID_9_"
+       id="folder-cyan-XMLID_9_"
        gradientUnits="userSpaceOnUse"
        x1="160.666"
        y1="69.8423"
@@ -327,15 +327,15 @@
       <stop
          offset="0"
          style="stop-color:#FFAE00"
-         id="stop3225" />
+         id="folder-cyan-stop3225" />
       <stop
          offset="1"
          style="stop-color:#FFF030"
-         id="stop3226" />
+         id="folder-cyan-stop3226" />
     </linearGradient>
     <linearGradient
        gradientTransform="matrix(1.5709466,0,0,1.5709466,-72.112385,-74.103341)"
-       id="XMLID_8_"
+       id="folder-cyan-XMLID_8_"
        gradientUnits="userSpaceOnUse"
        x1="158.666"
        y1="69.667"
@@ -344,15 +344,15 @@
       <stop
          offset="0"
          style="stop-color:#FF6D00"
-         id="stop3218" />
+         id="folder-cyan-stop3218" />
       <stop
          offset="1"
          style="stop-color:#FF3300"
-         id="stop3219" />
+         id="folder-cyan-stop3219" />
     </linearGradient>
     <linearGradient
        gradientTransform="matrix(1.5709466,0,0,1.5709466,-72.112385,-74.103341)"
-       id="XMLID_7_"
+       id="folder-cyan-XMLID_7_"
        gradientUnits="userSpaceOnUse"
        x1="145.959"
        y1="93.0645"
@@ -361,39 +361,39 @@
       <stop
          offset="0"
          style="stop-color:#FF9200"
-         id="stop3203" />
+         id="folder-cyan-stop3203" />
       <stop
          offset="0.264"
          style="stop-color:#FF0000"
-         id="stop3204" />
+         id="folder-cyan-stop3204" />
       <stop
          offset="0.3747"
          style="stop-color:#FA0000"
-         id="stop3205" />
+         id="folder-cyan-stop3205" />
       <stop
          offset="0.5089"
          style="stop-color:#EB0000"
-         id="stop3206" />
+         id="folder-cyan-stop3206" />
       <stop
          offset="0.6554"
          style="stop-color:#D20000"
-         id="stop3207" />
+         id="folder-cyan-stop3207" />
       <stop
          offset="0.8106"
          style="stop-color:#B00000"
-         id="stop3208" />
+         id="folder-cyan-stop3208" />
       <stop
          offset="0.9711"
          style="stop-color:#850000"
-         id="stop3209" />
+         id="folder-cyan-stop3209" />
       <stop
          offset="1"
          style="stop-color:#7C0000"
-         id="stop3210" />
+         id="folder-cyan-stop3210" />
     </linearGradient>
     <linearGradient
        gradientTransform="matrix(1.5709466,0,0,1.5709466,-72.112385,-74.103341)"
-       id="XMLID_6_"
+       id="folder-cyan-XMLID_6_"
        gradientUnits="userSpaceOnUse"
        x1="139.9121"
        y1="98.6406"
@@ -402,15 +402,15 @@
       <stop
          offset="0"
          style="stop-color:#BBBBBB"
-         id="stop3196" />
+         id="folder-cyan-stop3196" />
       <stop
          offset="1"
          style="stop-color:#888888"
-         id="stop3197" />
+         id="folder-cyan-stop3197" />
     </linearGradient>
     <linearGradient
        gradientTransform="matrix(1.5709466,0,0,1.5709466,-72.112385,-74.103341)"
-       id="XMLID_5_"
+       id="folder-cyan-XMLID_5_"
        gradientUnits="userSpaceOnUse"
        x1="131.501"
        y1="96.0942"
@@ -419,14 +419,14 @@
       <stop
          offset="0"
          style="stop-color:#FFFFFF"
-         id="stop3188" />
+         id="folder-cyan-stop3188" />
       <stop
          offset="1"
          style="stop-color:#000000"
-         id="stop3189" />
+         id="folder-cyan-stop3189" />
     </linearGradient>
     <radialGradient
-       id="XMLID_4_"
+       id="folder-cyan-XMLID_4_"
        cx="223.2383"
        cy="994.0244"
        r="45.424"
@@ -437,15 +437,15 @@
       <stop
          offset="0"
          style="stop-color:#FFFFFF"
-         id="stop3180" />
+         id="folder-cyan-stop3180" />
       <stop
          offset="1"
          style="stop-color:#000000"
-         id="stop3181" />
+         id="folder-cyan-stop3181" />
     </radialGradient>
     <linearGradient
        gradientTransform="matrix(1.5709466,0,0,1.5709466,-72.112385,-74.103341)"
-       id="XMLID_3_"
+       id="folder-cyan-XMLID_3_"
        gradientUnits="userSpaceOnUse"
        x1="111.7876"
        y1="230.2852"
@@ -454,42 +454,42 @@
       <stop
          offset="0"
          style="stop-color:#FFFFFF"
-         id="stop3166" />
+         id="folder-cyan-stop3166" />
       <stop
          offset="0.1019"
          style="stop-color:#FAFAFA"
-         id="stop3167" />
+         id="folder-cyan-stop3167" />
       <stop
          offset="0.2256"
          style="stop-color:#EBEBEB"
-         id="stop3168" />
+         id="folder-cyan-stop3168" />
       <stop
          offset="0.3606"
          style="stop-color:#D2D2D2"
-         id="stop3169" />
+         id="folder-cyan-stop3169" />
       <stop
          offset="0.5037"
          style="stop-color:#B0B0B0"
-         id="stop3170" />
+         id="folder-cyan-stop3170" />
       <stop
          offset="0.6532"
          style="stop-color:#848484"
-         id="stop3171" />
+         id="folder-cyan-stop3171" />
       <stop
          offset="0.8081"
          style="stop-color:#4E4E4E"
-         id="stop3172" />
+         id="folder-cyan-stop3172" />
       <stop
          offset="0.9646"
          style="stop-color:#0F0F0F"
-         id="stop3173" />
+         id="folder-cyan-stop3173" />
       <stop
          offset="1"
          style="stop-color:#000000"
-         id="stop3174" />
+         id="folder-cyan-stop3174" />
     </linearGradient>
     <inkscape:perspective
-       id="perspective2950"
+       id="folder-cyan-perspective2950"
        inkscape:persp3d-origin="30 : 20 : 1"
        inkscape:vp_z="60 : 30 : 1"
        inkscape:vp_y="0 : 1000 : 0"
@@ -507,7 +507,7 @@
      inkscape:pageshadow="2"
      inkscape:window-width="1920"
      inkscape:window-height="1016"
-     id="namedview40"
+     id="folder-cyan-namedview40"
      showgrid="false"
      inkscape:zoom="11.796875"
      inkscape:cx="32"
@@ -517,31 +517,31 @@
      inkscape:window-maximized="1"
      inkscape:current-layer="svg2" />
   <path
-     id="path6"
+     id="folder-cyan-path6"
      d="m 42,61 h 6 l 4,-4 h 4 l 6,-6 -14,-4 -6,14 z"
      style="fill:#999999;fill-opacity:1" />
   <path
-     id="path8"
+     id="folder-cyan-path8"
      d="M 3,15 13,41 42,59 60,12 48,10 44,12 26,8 24,13 16,11 15.91,19.2 3,15 z"
      style="fill:none;stroke:#000000;stroke-width:4" />
   <path
-     id="path15"
+     id="folder-cyan-path15"
      d="M 26,8 14,41 42,58 60,12 48,10 44,12 26,8 z"
      style="fill:#00ffff;fill-opacity:1" />
   <path
-     id="path22"
+     id="folder-cyan-path22"
      d="M 16,11 V 41 L 42,57 49,22 16,11 z"
      style="fill:#ffffff;fill-opacity:1" />
   <path
-     id="path29"
+     id="folder-cyan-path29"
      d="M 16,11 49,22 42,57 52,20.37 16,11 z"
      style="fill:#666666;fill-opacity:1" />
   <path
-     id="path36"
+     id="folder-cyan-path36"
      d="M 3,15 13,41 42,59 38,30 3,15 z"
      style="fill:#00c2ff;fill-opacity:0.94117647" />
   <path
-     id="path38"
+     id="folder-cyan-path38"
      d="M 3,15 38,30 42,59 40.5,28 3,15 z"
      style="fill:#008c90;fill-opacity:1" />
 </svg>

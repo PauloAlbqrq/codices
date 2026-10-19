@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<svg
+<svg viewBox="0 0 64 64"
    xmlns:dc="http://purl.org/dc/elements/1.1/"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
@@ -11,13 +11,13 @@
    width="64"
    height="64"
    color-interpolation="linearRGB"
-   id="svg2"
+   id="gtk-find-and-replace-svg2"
    sodipodi:version="0.32"
    inkscape:version="0.46"
    sodipodi:docname="over-querry"
    inkscape:output_extension="org.inkscape.output.svg.inkscape">
   <metadata
-     id="metadata29">
+     id="gtk-find-and-replace-metadata29">
     <rdf:RDF>
       <cc:Work
          rdf:about="">
@@ -28,16 +28,16 @@
     </rdf:RDF>
   </metadata>
   <defs
-     id="defs27">
+     id="gtk-find-and-replace-defs27">
     <inkscape:perspective
        sodipodi:type="inkscape:persp3d"
        inkscape:vp_x="0 : 32 : 1"
        inkscape:vp_y="0 : 1000 : 0"
        inkscape:vp_z="64 : 32 : 1"
        inkscape:persp3d-origin="32 : 21.333333 : 1"
-       id="perspective31" />
+       id="gtk-find-and-replace-perspective31" />
     <inkscape:perspective
-       id="perspective68"
+       id="gtk-find-and-replace-perspective68"
        inkscape:persp3d-origin="32 : 21.333333 : 1"
        inkscape:vp_z="64 : 32 : 1"
        inkscape:vp_y="0 : 1000 : 0"
@@ -55,7 +55,7 @@
      borderopacity="1.0"
      bordercolor="#666666"
      pagecolor="#ffffff"
-     id="base"
+     id="gtk-find-and-replace-base"
      showgrid="false"
      inkscape:zoom="7.28125"
      inkscape:cx="28.885898"
@@ -64,14 +64,14 @@
      inkscape:window-y="24"
      inkscape:current-layer="svg2" />
   <g
-     id="g4"
+     id="gtk-find-and-replace-g4"
      transform="matrix(1.5121317,0,0,1.5121317,-1.0164715,-31.758629)">
     <path
        style="fill:none;stroke:#000000;stroke-width:4"
        d="M 8,54 L 4,58 C 4,58 3.87,59.12 4.37,59.62 C 4.87,60.12 6,60 6,60 L 10,56 L 13,51 L 8,54 z"
-       id="path6" />
+       id="gtk-find-and-replace-path6" />
     <linearGradient
-       id="gradient0"
+       id="gtk-find-and-replace-gradient0"
        gradientUnits="userSpaceOnUse"
        x1="23.15"
        y1="39.189999"
@@ -80,22 +80,22 @@
       <stop
          offset="0"
          stop-color="#d4d4d4"
-         id="stop9" />
+         id="gtk-find-and-replace-stop9" />
       <stop
          offset="1"
          stop-color="#474747"
-         id="stop11" />
+         id="gtk-find-and-replace-stop11" />
     </linearGradient>
     <path
-       style="fill:url(#gradient0)"
+       style="fill:url(#gtk-find-and-replace-gradient0)"
        d="M 8,54 L 4,58 C 4,58 3.87,59.12 4.37,59.62 C 4.87,60.12 6,60 6,60 L 10,56 L 13,51 L 8,54 z"
-       id="path13" />
+       id="gtk-find-and-replace-path13" />
     <path
        style="fill:none;stroke:#000000;stroke-width:4"
        d="M 18,38 C 13.58,38 10,41.58 10,46 C 10,50.41 13.58,54 18,54 C 22.41,54 26,50.41 26,46 C 26,41.58 22.41,38 18,38 z"
-       id="path15" />
+       id="gtk-find-and-replace-path15" />
     <radialGradient
-       id="gradient1"
+       id="gtk-find-and-replace-gradient1"
        gradientUnits="userSpaceOnUse"
        cx="0"
        cy="0"
@@ -104,43 +104,43 @@
       <stop
          offset="0"
          stop-color="#dcf4ff"
-         id="stop18" />
+         id="gtk-find-and-replace-stop18" />
       <stop
          offset="1"
          stop-color="#6094aa"
-         id="stop20" />
+         id="gtk-find-and-replace-stop20" />
     </radialGradient>
     <path
-       style="fill:url(#gradient1)"
+       style="fill:url(#gtk-find-and-replace-gradient1)"
        d="M 18,38 C 13.58,38 10,41.58 10,46 C 10,50.41 13.58,54 18,54 C 22.41,54 26,50.41 26,46 C 26,41.58 22.41,38 18,38 z"
-       id="path22" />
+       id="gtk-find-and-replace-path22" />
     <path
        style="fill:#ffffff"
        d="M 18,38 C 13.58,38 10,41.58 10,46 C 10,50.41 13.58,54 18,54 C 22.41,54 26,50.41 26,46 C 26,41.58 22.41,38 18,38 z"
        transform="matrix(0.25,0,0,0.25,11.5,31.5)"
-       id="path24" />
+       id="gtk-find-and-replace-path24" />
   </g>
   <g
      transform="matrix(0.9952496,-9.7356005e-2,9.7356005e-2,0.9952496,5.9278237,6.0336255)"
-     id="g2441">
+     id="gtk-find-and-replace-g2441">
     <linearGradient
        y2="-64"
        x2="46.220001"
        y1="-64"
        x1="17.77"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient2443">
+       id="gtk-find-and-replace-linearGradient2443">
       <stop
-         id="stop2445"
+         id="gtk-find-and-replace-stop2445"
          stop-color="#c5b03a"
          offset="0" />
       <stop
-         id="stop2447"
+         id="gtk-find-and-replace-stop2447"
          stop-color="#e9da71"
          offset="1" />
     </linearGradient>
     <path
-       id="path2449"
+       id="gtk-find-and-replace-path2449"
        d="M 17,4 L 51,4 C 51,4 54,5 54,9 C 54,13 51,14 51,14 L 17,14 L 6,9 L 17,4 z M 17.96,4.58 L 16,7 L 16,11 L 17.96,13.41 M 44.96,4.58 C 44.1,5.25 43,6.57 43,9 C 43,11.42 44.1,12.74 44.96,13.41"
        style="fill:none;stroke:#010101;stroke-width:4" />
     <linearGradient
@@ -149,22 +149,22 @@
        y1="9.8199997"
        x1="43.049999"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient2451">
+       id="gtk-find-and-replace-linearGradient2451">
       <stop
-         id="stop2453"
+         id="gtk-find-and-replace-stop2453"
          stop-color="#ffeed5"
          offset="0" />
       <stop
-         id="stop2455"
+         id="gtk-find-and-replace-stop2455"
          stop-color="#dbab5f"
          offset="0.553" />
       <stop
-         id="stop22"
+         id="gtk-find-and-replace-stop22"
          stop-color="#ffeed5"
          offset="0.8143" />
     </linearGradient>
     <path
-       id="path2458"
+       id="gtk-find-and-replace-path2458"
        d="M 17,4 L 14.37,6.76 L 14.37,11.23 L 17,14 L 8.69,9.84 L 8.74,8.12 L 17,4 z"
        style="fill:#fcfcb4" />
     <linearGradient
@@ -173,103 +173,103 @@
        y1="-64"
        x1="10.58"
        gradientUnits="userSpaceOnUse"
-       id="gradient2">
+       id="gtk-find-and-replace-gradient2">
       <stop
-         id="stop27"
+         id="gtk-find-and-replace-stop27"
          stop-color="#ffeaba"
          offset="0" />
       <stop
-         id="stop29"
+         id="gtk-find-and-replace-stop29"
          stop-color="#fff6e3"
          offset="1" />
     </linearGradient>
     <path
-       id="path31"
+       id="gtk-find-and-replace-path31"
        d="M 19,4 L 16.09,6.84 L 42,7 L 45,4 L 19,4 z"
-       style="fill:url(#gradient2)" />
+       style="fill:url(#gtk-find-and-replace-gradient2)" />
     <linearGradient
        y2="-64"
        x2="52.25"
        y1="-64"
        x1="19.74"
        gradientUnits="userSpaceOnUse"
-       id="gradient3">
+       id="gtk-find-and-replace-gradient3">
       <stop
-         id="stop34"
+         id="gtk-find-and-replace-stop34"
          stop-color="#fbb50d"
          offset="1" />
       <stop
-         id="stop36"
+         id="gtk-find-and-replace-stop36"
          stop-color="#f0ab06"
          offset="0" />
     </linearGradient>
     <path
-       id="path38"
+       id="gtk-find-and-replace-path38"
        d="M 16.09,6.84 L 16.09,11.15 L 42,11 L 42,7 L 16.09,6.84 z"
-       style="fill:url(#gradient3)" />
+       style="fill:url(#gtk-find-and-replace-gradient3)" />
     <linearGradient
        y2="47.369999"
        x2="124.48"
        y1="27.639999"
        x1="129.35001"
        gradientUnits="userSpaceOnUse"
-       id="gradient4">
+       id="gtk-find-and-replace-gradient4">
       <stop
-         id="stop41"
+         id="gtk-find-and-replace-stop41"
          stop-color="#a52a04"
          offset="0" />
       <stop
-         id="stop43"
+         id="gtk-find-and-replace-stop43"
          stop-color="#fdb44b"
          offset="1" />
     </linearGradient>
     <path
-       id="path45"
+       id="gtk-find-and-replace-path45"
        d="M 16.09,11.15 L 19,14 L 45,14 L 42,11 L 16.09,11.15 z"
-       style="fill:url(#gradient4)" />
+       style="fill:url(#gtk-find-and-replace-gradient4)" />
     <linearGradient
        y2="14.09"
        x2="69.230003"
        y1="1.9"
        x1="69.230003"
        gradientUnits="userSpaceOnUse"
-       id="gradient5">
+       id="gtk-find-and-replace-gradient5">
       <stop
-         id="stop48"
+         id="gtk-find-and-replace-stop48"
          stop-color="#ffeaee"
          offset="0" />
       <stop
-         id="stop50"
+         id="gtk-find-and-replace-stop50"
          stop-color="#d17c8a"
          offset="0.7765" />
       <stop
-         id="stop52"
+         id="gtk-find-and-replace-stop52"
          stop-color="#da9faa"
          offset="1" />
     </linearGradient>
     <path
-       id="path54"
+       id="gtk-find-and-replace-path54"
        d="M 51,4 C 51,4 48,5 48,9 C 48,13 51,14 51,14 L 47,14 C 47,14 44,13 44,9 C 44,5 47,4 47,4 L 51,4 z"
-       style="fill:url(#gradient5)" />
+       style="fill:url(#gtk-find-and-replace-gradient5)" />
     <linearGradient
        y2="19.440001"
        x2="114.6"
        y1="3.1800001"
        x1="114.68"
        gradientUnits="userSpaceOnUse"
-       id="gradient6">
+       id="gtk-find-and-replace-gradient6">
       <stop
-         id="stop57"
+         id="gtk-find-and-replace-stop57"
          stop-color="#ffe3e8"
          offset="0" />
       <stop
-         id="stop59"
+         id="gtk-find-and-replace-stop59"
          stop-color="#f8a1b1"
          offset="1" />
     </linearGradient>
     <path
-       id="path61"
+       id="gtk-find-and-replace-path61"
        d="M 51,4 C 51,4 54,5 54,9 C 54,13 51,14 51,14 C 51,14 48,13 48,9 C 48,5 51,4 51,4 z"
-       style="fill:url(#gradient6)" />
+       style="fill:url(#gtk-find-and-replace-gradient6)" />
   </g>
 </svg>

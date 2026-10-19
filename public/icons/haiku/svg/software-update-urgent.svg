@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<svg
+<svg viewBox="0 0 64 64"
    xmlns:dc="http://purl.org/dc/elements/1.1/"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
@@ -12,13 +12,13 @@
    width="64"
    height="64"
    color-interpolation="linearRGB"
-   id="svg2"
+   id="software-update-urgent-svg2"
    sodipodi:version="0.32"
    inkscape:version="0.46"
    sodipodi:docname="software-update-urgent.svg"
    inkscape:output_extension="org.inkscape.output.svg.inkscape">
   <metadata
-     id="metadata58">
+     id="software-update-urgent-metadata58">
     <rdf:RDF>
       <cc:Work
          rdf:about="">
@@ -29,9 +29,9 @@
     </rdf:RDF>
   </metadata>
   <defs
-     id="defs56">
+     id="software-update-urgent-defs56">
     <linearGradient
-       id="gradient4"
+       id="software-update-urgent-gradient4"
        gradientUnits="userSpaceOnUse"
        x1="12"
        y1="-20"
@@ -40,14 +40,14 @@
       <stop
          offset="0"
          stop-color="#ffc6c0"
-         id="stop49" />
+         id="software-update-urgent-stop49" />
       <stop
          offset="1"
          stop-color="#ff7575"
-         id="stop51" />
+         id="software-update-urgent-stop51" />
     </linearGradient>
     <linearGradient
-       id="gradient3"
+       id="software-update-urgent-gradient3"
        gradientUnits="userSpaceOnUse"
        x1="50.37"
        y1="-23.39"
@@ -56,14 +56,14 @@
       <stop
          offset="0"
          stop-color="#800000"
-         id="stop42" />
+         id="software-update-urgent-stop42" />
       <stop
          offset="1"
          stop-color="#a00404"
-         id="stop44" />
+         id="software-update-urgent-stop44" />
     </linearGradient>
     <linearGradient
-       id="gradient2"
+       id="software-update-urgent-gradient2"
        gradientUnits="userSpaceOnUse"
        x1="60.24"
        y1="-28.46"
@@ -72,14 +72,14 @@
       <stop
          offset="0"
          stop-color="#ff6159"
-         id="stop35" />
+         id="software-update-urgent-stop35" />
       <stop
          offset="1"
          stop-color="#e40000"
-         id="stop37" />
+         id="software-update-urgent-stop37" />
     </linearGradient>
     <radialGradient
-       id="gradient1"
+       id="software-update-urgent-gradient1"
        gradientUnits="userSpaceOnUse"
        cx="0"
        cy="0"
@@ -88,22 +88,22 @@
       <stop
          offset="0"
          stop-color="#ff756e"
-         id="stop22" />
+         id="software-update-urgent-stop22" />
       <stop
          offset="0.3007"
          stop-color="#d50f05"
-         id="stop24" />
+         id="software-update-urgent-stop24" />
       <stop
          offset="1"
          stop-color="#bf0000"
-         id="stop26" />
+         id="software-update-urgent-stop26" />
       <stop
          offset="0.8152"
          stop-color="#800000"
-         id="stop28" />
+         id="software-update-urgent-stop28" />
     </radialGradient>
     <radialGradient
-       id="gradient0"
+       id="software-update-urgent-gradient0"
        gradientUnits="userSpaceOnUse"
        cx="0"
        cy="0"
@@ -112,19 +112,19 @@
       <stop
          offset="0"
          stop-color="#ffffff"
-         id="stop11" />
+         id="software-update-urgent-stop11" />
       <stop
          offset="0.25"
          stop-color="#ff3930"
-         id="stop13" />
+         id="software-update-urgent-stop13" />
       <stop
          offset="1"
          stop-color="#bf0000"
-         id="stop15" />
+         id="software-update-urgent-stop15" />
       <stop
          offset="0.8152"
          stop-color="#800000"
-         id="stop17" />
+         id="software-update-urgent-stop17" />
     </radialGradient>
     <inkscape:perspective
        sodipodi:type="inkscape:persp3d"
@@ -132,7 +132,7 @@
        inkscape:vp_y="0 : 1000 : 0"
        inkscape:vp_z="64 : 32 : 1"
        inkscape:persp3d-origin="32 : 21.333333 : 1"
-       id="perspective60" />
+       id="software-update-urgent-perspective60" />
     <linearGradient
        y2="22.64624"
        x2="18.059462"
@@ -140,7 +140,7 @@
        x1="14.744915"
        gradientTransform="matrix(1.904484,0,0,-1.904484,2.2394872,43.429338)"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient6379"
+       id="software-update-urgent-linearGradient6379"
        xlink:href="#linearGradient6372"
        inkscape:collect="always" />
     <linearGradient
@@ -150,7 +150,7 @@
        x2="23.6875"
        y1="26.0625"
        x1="22.125"
-       id="linearGradient5384"
+       id="software-update-urgent-linearGradient5384"
        xlink:href="#linearGradient5370"
        inkscape:collect="always" />
     <linearGradient
@@ -160,7 +160,7 @@
        x2="25.986174"
        y1="12.998215"
        x1="20.594484"
-       id="linearGradient5376"
+       id="software-update-urgent-linearGradient5376"
        xlink:href="#linearGradient5370"
        inkscape:collect="always" />
     <linearGradient
@@ -170,7 +170,7 @@
        x1="17.46875"
        gradientTransform="matrix(1.904484,0,0,-1.904484,2.2394872,45.429338)"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient5367"
+       id="software-update-urgent-linearGradient5367"
        xlink:href="#linearGradient3161"
        inkscape:collect="always" />
     <linearGradient
@@ -180,7 +180,7 @@
        x1="11.433354"
        gradientTransform="matrix(1.904484,0,0,-1.904484,2.2394872,45.429338)"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient5365"
+       id="software-update-urgent-linearGradient5365"
        xlink:href="#radialGradient2522"
        inkscape:collect="always" />
     <radialGradient
@@ -191,72 +191,72 @@
        cx="11.026446"
        gradientTransform="matrix(1,0,0,0.4889336,0,8.0475196)"
        gradientUnits="userSpaceOnUse"
-       id="radialGradient5350"
+       id="software-update-urgent-radialGradient5350"
        xlink:href="#linearGradient3383"
        inkscape:collect="always" />
     <linearGradient
-       id="linearGradient3153">
+       id="software-update-urgent-linearGradient3153">
       <stop
-         id="stop3155"
+         id="software-update-urgent-stop3155"
          offset="0"
          style="stop-color:#f35c5c;stop-opacity:1" />
       <stop
          style="stop-color:#ef2929;stop-opacity:1;"
          offset="0.5"
-         id="stop3177" />
+         id="software-update-urgent-stop3177" />
       <stop
-         id="stop3157"
+         id="software-update-urgent-stop3157"
          offset="1"
          style="stop-color:#ef2929;stop-opacity:0;" />
     </linearGradient>
     <linearGradient
-       id="linearGradient3161">
+       id="software-update-urgent-linearGradient3161">
       <stop
-         id="stop3163"
+         id="software-update-urgent-stop3163"
          offset="0"
          style="stop-color:#000000;stop-opacity:1;" />
       <stop
-         id="stop3165"
+         id="software-update-urgent-stop3165"
          offset="1"
          style="stop-color:#000000;stop-opacity:0;" />
     </linearGradient>
     <linearGradient
-       id="linearGradient3383"
+       id="software-update-urgent-linearGradient3383"
        inkscape:collect="always">
       <stop
-         id="stop3385"
+         id="software-update-urgent-stop3385"
          offset="0"
          style="stop-color:#000000;stop-opacity:1;" />
       <stop
-         id="stop3387"
+         id="software-update-urgent-stop3387"
          offset="1"
          style="stop-color:#000000;stop-opacity:0;" />
     </linearGradient>
     <linearGradient
-       id="linearGradient5370">
+       id="software-update-urgent-linearGradient5370">
       <stop
-         id="stop5372"
+         id="software-update-urgent-stop5372"
          offset="0"
          style="stop-color:#cc0000;stop-opacity:1;" />
       <stop
-         id="stop5374"
+         id="software-update-urgent-stop5374"
          offset="1"
          style="stop-color:#f57373;stop-opacity:1;" />
     </linearGradient>
     <linearGradient
        inkscape:collect="always"
-       id="linearGradient6372">
+       id="software-update-urgent-linearGradient6372">
       <stop
          style="stop-color:#ffffff;stop-opacity:1"
          offset="0"
-         id="stop6374" />
+         id="software-update-urgent-stop6374" />
       <stop
          style="stop-color:#ffffff;stop-opacity:0"
          offset="1"
-         id="stop6376" />
+         id="software-update-urgent-stop6376" />
     </linearGradient>
     <inkscape:perspective
-       id="perspective34"
+       id="software-update-urgent-perspective34"
        inkscape:persp3d-origin="24 : 16 : 1"
        inkscape:vp_z="48 : 24 : 1"
        inkscape:vp_y="0 : 1000 : 0"
@@ -265,7 +265,7 @@
     <radialGradient
        inkscape:collect="always"
        xlink:href="#gradient0"
-       id="radialGradient2555"
+       id="software-update-urgent-radialGradient2555"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(0.2281,0,0,0.2281,20.7999,47)"
        cx="0"
@@ -274,7 +274,7 @@
     <radialGradient
        inkscape:collect="always"
        xlink:href="#gradient1"
-       id="radialGradient2557"
+       id="software-update-urgent-radialGradient2557"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(0.2281,0,0,0.2281,20.7999,47)"
        cx="0"
@@ -283,7 +283,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#gradient2"
-       id="linearGradient2559"
+       id="software-update-urgent-linearGradient2559"
        gradientUnits="userSpaceOnUse"
        x1="60.24"
        y1="-28.46"
@@ -292,7 +292,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#gradient3"
-       id="linearGradient2561"
+       id="software-update-urgent-linearGradient2561"
        gradientUnits="userSpaceOnUse"
        x1="50.37"
        y1="-23.39"
@@ -301,7 +301,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#gradient4"
-       id="linearGradient2563"
+       id="software-update-urgent-linearGradient2563"
        gradientUnits="userSpaceOnUse"
        x1="12"
        y1="-20"
@@ -319,7 +319,7 @@
      borderopacity="1.0"
      bordercolor="#666666"
      pagecolor="#ffffff"
-     id="base"
+     id="software-update-urgent-base"
      showgrid="false"
      inkscape:zoom="7.25"
      inkscape:cx="29.343132"
@@ -328,7 +328,7 @@
      inkscape:window-y="5"
      inkscape:current-layer="svg2" />
   <g
-     id="layer1"
+     id="software-update-urgent-layer1"
      inkscape:label="Livello 1"
      transform="matrix(1.2735287,0,0,1.2735287,1.4308893,2.2197064)">
     <path
@@ -338,24 +338,24 @@
        sodipodi:rx="10.982252"
        sodipodi:cy="15.746525"
        sodipodi:cx="11.026446"
-       id="path6067"
-       style="opacity:0.15086209;fill:url(#radialGradient5350);fill-opacity:1;stroke:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="software-update-urgent-path6067"
+       style="opacity:0.15086209;fill:url(#software-update-urgent-radialGradient5350);fill-opacity:1;stroke:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
        sodipodi:type="arc" />
     <path
        sodipodi:nodetypes="cccccccc"
-       id="path3133"
+       id="software-update-urgent-path3133"
        d="M 24.141053,44.477096 L 5.0282561,21.5 L 12.5,21.5 L 12.5,-0.5000001 L 35.499999,-0.5000001 L 35.499999,21.5 L 43,21.5 L 24.141053,44.477096 z"
-       style="fill:url(#linearGradient5365);fill-opacity:1;fill-rule:evenodd;stroke:url(#linearGradient5367);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:round;stroke-opacity:1" />
+       style="fill:url(#software-update-urgent-linearGradient5365);fill-opacity:1;fill-rule:evenodd;stroke:url(#software-update-urgent-linearGradient5367);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:round;stroke-opacity:1" />
   </g>
   <g
-     id="g4"
+     id="software-update-urgent-g4"
      transform="matrix(0.6551724,0,0,0.6551724,16.137931,8.5862068)">
     <path
        style="fill:none;stroke:#000000;stroke-width:4"
        d="M 24,40 C 18.47,40 14,44.47 14,50 C 14,55.52 18.47,60 24,60 C 29.52,60 34,55.52 34,50 C 34,44.47 29.52,40 24,40 z"
-       id="path8" />
+       id="software-update-urgent-path8" />
     <radialGradient
-       id="radialGradient2511"
+       id="software-update-urgent-radialGradient2511"
        gradientUnits="userSpaceOnUse"
        cx="0"
        cy="0"
@@ -364,26 +364,26 @@
       <stop
          offset="0"
          stop-color="#ffffff"
-         id="stop2513" />
+         id="software-update-urgent-stop2513" />
       <stop
          offset="0.25"
          stop-color="#ff3930"
-         id="stop2515" />
+         id="software-update-urgent-stop2515" />
       <stop
          offset="1"
          stop-color="#bf0000"
-         id="stop2517" />
+         id="software-update-urgent-stop2517" />
       <stop
          offset="0.8152"
          stop-color="#800000"
-         id="stop2519" />
+         id="software-update-urgent-stop2519" />
     </radialGradient>
     <path
-       style="fill:url(#radialGradient2555)"
+       style="fill:url(#software-update-urgent-radialGradient2555)"
        d="M 24,40 C 18.47,40 14,44.47 14,50 C 14.01,55.52 18.47,60 24,60 C 29.52,60 34,55.52 34,50 C 32,52 26,49 22,47 C 22,47 22,44 24,40 z"
-       id="path19" />
+       id="software-update-urgent-path19" />
     <radialGradient
-       id="radialGradient2522"
+       id="software-update-urgent-radialGradient2522"
        gradientUnits="userSpaceOnUse"
        cx="0"
        cy="0"
@@ -392,30 +392,30 @@
       <stop
          offset="0"
          stop-color="#ff756e"
-         id="stop2524" />
+         id="software-update-urgent-stop2524" />
       <stop
          offset="0.3007"
          stop-color="#d50f05"
-         id="stop2526" />
+         id="software-update-urgent-stop2526" />
       <stop
          offset="1"
          stop-color="#bf0000"
-         id="stop2528" />
+         id="software-update-urgent-stop2528" />
       <stop
          offset="0.8152"
          stop-color="#800000"
-         id="stop2530" />
+         id="software-update-urgent-stop2530" />
     </radialGradient>
     <path
-       style="fill:url(#radialGradient2557)"
+       style="fill:url(#software-update-urgent-radialGradient2557)"
        d="M 24,40 C 22,44 22,47 22,47 C 26,49 32,52 34,50 C 34,44.47 29.52,40 24,40 z"
-       id="path30" />
+       id="software-update-urgent-path30" />
     <path
        style="fill:none;stroke:#000000;stroke-width:4"
        d="M 21,2 L 10,8 L 21,43 L 29,35 L 38,6 L 21,2 z"
-       id="path32" />
+       id="software-update-urgent-path32" />
     <linearGradient
-       id="linearGradient2534"
+       id="software-update-urgent-linearGradient2534"
        gradientUnits="userSpaceOnUse"
        x1="60.240002"
        y1="-28.459999"
@@ -424,18 +424,18 @@
       <stop
          offset="0"
          stop-color="#ff6159"
-         id="stop2536" />
+         id="software-update-urgent-stop2536" />
       <stop
          offset="1"
          stop-color="#e40000"
-         id="stop2538" />
+         id="software-update-urgent-stop2538" />
     </linearGradient>
     <path
-       style="fill:url(#linearGradient2559)"
+       style="fill:url(#software-update-urgent-linearGradient2559)"
        d="M 10,8 L 21,43 L 28,13 L 10,8 z"
-       id="path39" />
+       id="software-update-urgent-path39" />
     <linearGradient
-       id="linearGradient2541"
+       id="software-update-urgent-linearGradient2541"
        gradientUnits="userSpaceOnUse"
        x1="50.369999"
        y1="-23.389999"
@@ -444,18 +444,18 @@
       <stop
          offset="0"
          stop-color="#800000"
-         id="stop2543" />
+         id="software-update-urgent-stop2543" />
       <stop
          offset="1"
          stop-color="#a00404"
-         id="stop2545" />
+         id="software-update-urgent-stop2545" />
     </linearGradient>
     <path
-       style="fill:url(#linearGradient2561)"
+       style="fill:url(#software-update-urgent-linearGradient2561)"
        d="M 28,13 L 21,43 L 29,35 L 38,6 L 28,13 z"
-       id="path46" />
+       id="software-update-urgent-path46" />
     <linearGradient
-       id="linearGradient2548"
+       id="software-update-urgent-linearGradient2548"
        gradientUnits="userSpaceOnUse"
        x1="12"
        y1="-20"
@@ -464,15 +464,15 @@
       <stop
          offset="0"
          stop-color="#ffc6c0"
-         id="stop2550" />
+         id="software-update-urgent-stop2550" />
       <stop
          offset="1"
          stop-color="#ff7575"
-         id="stop2552" />
+         id="software-update-urgent-stop2552" />
     </linearGradient>
     <path
-       style="fill:url(#linearGradient2563)"
+       style="fill:url(#software-update-urgent-linearGradient2563)"
        d="M 21,2 L 10,8 L 28,13 L 38,6 L 21,2 z"
-       id="path53" />
+       id="software-update-urgent-path53" />
   </g>
 </svg>

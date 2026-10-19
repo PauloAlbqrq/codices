@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<svg
+<svg viewBox="0 0 64 64"
    xmlns:dc="http://purl.org/dc/elements/1.1/"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
@@ -12,13 +12,13 @@
    width="64"
    height="64"
    color-interpolation="linearRGB"
-   id="svg2"
+   id="gtk-goto-bottom-svg2"
    sodipodi:version="0.32"
    inkscape:version="0.46"
    sodipodi:docname="go-down.svg"
    inkscape:output_extension="org.inkscape.output.svg.inkscape">
   <metadata
-     id="metadata33">
+     id="gtk-goto-bottom-metadata33">
     <rdf:RDF>
       <cc:Work
          rdf:about="">
@@ -29,18 +29,18 @@
     </rdf:RDF>
   </metadata>
   <defs
-     id="defs31">
+     id="gtk-goto-bottom-defs31">
     <inkscape:perspective
        sodipodi:type="inkscape:persp3d"
        inkscape:vp_x="0 : 32 : 1"
        inkscape:vp_y="0 : 1000 : 0"
        inkscape:vp_z="64 : 32 : 1"
        inkscape:persp3d-origin="32 : 21.333333 : 1"
-       id="perspective35" />
+       id="gtk-goto-bottom-perspective35" />
     <linearGradient
        inkscape:collect="always"
        xlink:href="#gradient0"
-       id="linearGradient3170"
+       id="gtk-goto-bottom-linearGradient3170"
        x1="30.695278"
        y1="47.019314"
        x2="30.695278"
@@ -58,7 +58,7 @@
      borderopacity="1.0"
      bordercolor="#666666"
      pagecolor="#ffffff"
-     id="base"
+     id="gtk-goto-bottom-base"
      showgrid="false"
      inkscape:zoom="7.28125"
      inkscape:cx="38.025067"
@@ -67,34 +67,34 @@
      inkscape:window-y="41"
      inkscape:current-layer="svg2" />
   <g
-     id="g4"
+     id="gtk-goto-bottom-g4"
      transform="matrix(1,0,0,-1,0,56.99)">
     <path
        style="fill:#010101;fill-opacity:0.29010004"
        d="M 30.99,13 L 45,27.99 L 38,27.99 L 38,43.99 L 24,43.99 L 24,27.99 L 17,27.99 L 30.99,13 z"
        transform="translate(3,1)"
-       id="path6" />
+       id="gtk-goto-bottom-path6" />
     <path
        style="fill:#010101;fill-opacity:0.29010004"
        d="M 30.99,13 L 45,27.99 L 38,27.99 L 38,43.99 L 24,43.99 L 24,27.99 L 17,27.99 L 30.99,13 z"
        transform="translate(3,1)"
-       id="path8" />
+       id="gtk-goto-bottom-path8" />
     <path
        style="fill:#010101;fill-opacity:0.29010004"
        d="M 30.99,13 L 45,27.99 L 38,27.99 L 38,43.99 L 24,43.99 L 24,27.99 L 17,27.99 L 30.99,13 z"
        transform="translate(3,1)"
-       id="path10" />
+       id="gtk-goto-bottom-path10" />
     <path
        style="fill:#010101;fill-opacity:0.29010004"
        d="M 30.99,13 L 45,27.99 L 38,27.99 L 38,43.99 L 24,43.99 L 24,27.99 L 17,27.99 L 30.99,13 z"
        transform="translate(3,1)"
-       id="path12" />
+       id="gtk-goto-bottom-path12" />
     <path
        style="fill:none;stroke:#000000;stroke-width:4"
        d="M 30.99,13 L 45,27.99 L 38,27.99 L 38,43.99 L 24,43.99 L 24,27.99 L 17,27.99 L 30.99,13 z"
-       id="path14" />
+       id="gtk-goto-bottom-path14" />
     <linearGradient
-       id="gradient0"
+       id="gtk-goto-bottom-gradient0"
        gradientUnits="userSpaceOnUse"
        x1="38.700001"
        y1="-24.700001"
@@ -103,18 +103,18 @@
       <stop
          offset="0"
          stop-color="#ffd789"
-         id="stop17" />
+         id="gtk-goto-bottom-stop17" />
       <stop
          offset="1"
          stop-color="#e08606"
-         id="stop19" />
+         id="gtk-goto-bottom-stop19" />
     </linearGradient>
     <path
-       style="fill:url(#gradient0)"
+       style="fill:url(#gtk-goto-bottom-gradient0)"
        d="M 30.99,13 L 45,27.99 L 38,27.99 L 38,43.99 L 24,43.99 L 24,27.99 L 17,27.99 L 30.99,13 z"
-       id="path21" />
+       id="gtk-goto-bottom-path21" />
     <linearGradient
-       id="gradient1"
+       id="gtk-goto-bottom-gradient1"
        gradientUnits="userSpaceOnUse"
        x1="59.509998"
        y1="-20.74"
@@ -123,20 +123,20 @@
       <stop
          offset="0"
          stop-color="#ffbf44"
-         id="stop24" />
+         id="gtk-goto-bottom-stop24" />
       <stop
          offset="1"
          stop-color="#ff9806"
-         id="stop26" />
+         id="gtk-goto-bottom-stop26" />
     </linearGradient>
     <path
-       style="fill:url(#gradient1)"
+       style="fill:url(#gtk-goto-bottom-gradient1)"
        d="M 30.99,13 L 45,27.99 L 38,27.99 L 38,43.99 L 24,43.99 L 24,27.99 L 17,27.99 L 30.99,13 z"
-       id="path28" />
+       id="gtk-goto-bottom-path28" />
   </g>
   <rect
-     style="opacity:1;fill:url(#linearGradient3170);fill-opacity:1;stroke:#000000;stroke-opacity:1"
-     id="rect2392"
+     style="opacity:1;fill:url(#gtk-goto-bottom-linearGradient3170);fill-opacity:1;stroke:#000000;stroke-opacity:1"
+     id="gtk-goto-bottom-rect2392"
      width="36.669529"
      height="5.0815449"
      x="12.360515"

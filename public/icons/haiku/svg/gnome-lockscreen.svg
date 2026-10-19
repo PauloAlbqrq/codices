@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<svg
+<svg viewBox="0 0 64 64"
    xmlns:dc="http://purl.org/dc/elements/1.1/"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
@@ -12,13 +12,13 @@
    width="64"
    height="64"
    color-interpolation="linearRGB"
-   id="svg2"
+   id="gnome-lockscreen-svg2"
    sodipodi:version="0.32"
    inkscape:version="0.46"
    sodipodi:docname="lock.svg"
    inkscape:output_extension="org.inkscape.output.svg.inkscape">
   <metadata
-     id="metadata72">
+     id="gnome-lockscreen-metadata72">
     <rdf:RDF>
       <cc:Work
          rdf:about="">
@@ -29,16 +29,16 @@
     </rdf:RDF>
   </metadata>
   <defs
-     id="defs70">
+     id="gnome-lockscreen-defs70">
     <inkscape:perspective
        sodipodi:type="inkscape:persp3d"
        inkscape:vp_x="0 : 32 : 1"
        inkscape:vp_y="0 : 1000 : 0"
        inkscape:vp_z="64 : 32 : 1"
        inkscape:persp3d-origin="32 : 21.333333 : 1"
-       id="perspective74" />
+       id="gnome-lockscreen-perspective74" />
     <inkscape:perspective
-       id="perspective2511"
+       id="gnome-lockscreen-perspective2511"
        inkscape:persp3d-origin="32 : 21.333333 : 1"
        inkscape:vp_z="64 : 32 : 1"
        inkscape:vp_y="0 : 1000 : 0"
@@ -47,7 +47,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient2536"
-       id="linearGradient2550"
+       id="gnome-lockscreen-linearGradient2550"
        gradientUnits="userSpaceOnUse"
        x1="14"
        y1="-0.35543776"
@@ -56,7 +56,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient2523"
-       id="linearGradient2552"
+       id="gnome-lockscreen-linearGradient2552"
        gradientUnits="userSpaceOnUse"
        x1="42"
        y1="13.162473"
@@ -65,7 +65,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient2529"
-       id="linearGradient2554"
+       id="gnome-lockscreen-linearGradient2554"
        gradientUnits="userSpaceOnUse"
        x1="24"
        y1="16.82407"
@@ -74,7 +74,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient2536"
-       id="linearGradient2556"
+       id="gnome-lockscreen-linearGradient2556"
        gradientUnits="userSpaceOnUse"
        x1="17.583677"
        y1="1.0832796"
@@ -83,7 +83,7 @@
     <radialGradient
        inkscape:collect="always"
        xlink:href="#radialGradient2544"
-       id="radialGradient3221"
+       id="gnome-lockscreen-radialGradient3221"
        cx="30.016529"
        cy="18.410326"
        fx="30.016529"
@@ -103,7 +103,7 @@
      borderopacity="1.0"
      bordercolor="#666666"
      pagecolor="#ffffff"
-     id="base"
+     id="gnome-lockscreen-base"
      showgrid="false"
      inkscape:zoom="7.28125"
      inkscape:cx="21.119695"
@@ -112,17 +112,17 @@
      inkscape:window-y="101"
      inkscape:current-layer="svg2" />
   <g
-     id="g4">
+     id="gnome-lockscreen-g4">
     <path
        style="fill:#010101; fill-opacity:0.4941"
        d="M40 64H52L64 50L57.99 46.99L60 45L50 40L40 64z"
-       id="path6" />
+       id="gnome-lockscreen-path6" />
     <path
        style="fill:none; stroke:#010000; stroke-width:4"
        d="M24 6L29 3L46 8V14"
-       id="path8" />
+       id="gnome-lockscreen-path8" />
     <linearGradient
-       id="gradient0"
+       id="gnome-lockscreen-gradient0"
        gradientUnits="userSpaceOnUse"
        x1="122.91"
        y1="-32.33"
@@ -131,26 +131,26 @@
       <stop
          offset="0.0075"
          stop-color="#ececec"
-         id="stop11" />
+         id="gnome-lockscreen-stop11" />
       <stop
          offset="1"
          stop-color="#c3c3c3"
-         id="stop13" />
+         id="gnome-lockscreen-stop13" />
     </linearGradient>
     <path
-       style="fill:url(#gradient0)"
+       style="fill:url(#gnome-lockscreen-gradient0)"
        d="M24 6L29 3L46 8L41 12L24 6z"
-       id="path15" />
+       id="gnome-lockscreen-path15" />
     <path
        style="fill:#4b4b4b"
        d="M41 12L46 8V14L41 12z"
-       id="path17" />
+       id="gnome-lockscreen-path17" />
     <path
        style="fill:none; stroke:#010000; stroke-width:4"
        d="M2 8V42L40 62L50 50V16L12 2L2 8z"
-       id="path19" />
+       id="gnome-lockscreen-path19" />
     <linearGradient
-       id="gradient1"
+       id="gnome-lockscreen-gradient1"
        gradientUnits="userSpaceOnUse"
        x1="13.84"
        y1="-38.14"
@@ -159,18 +159,18 @@
       <stop
          offset="0"
          stop-color="#ffffff"
-         id="stop22" />
+         id="gnome-lockscreen-stop22" />
       <stop
          offset="1"
          stop-color="#d3d3d3"
-         id="stop24" />
+         id="gnome-lockscreen-stop24" />
     </linearGradient>
     <path
-       style="fill:url(#gradient1)"
+       style="fill:url(#gnome-lockscreen-gradient1)"
        d="M2 8L40 24L50 16L12 2L2 8z"
-       id="path26" />
+       id="gnome-lockscreen-path26" />
     <linearGradient
-       id="gradient2"
+       id="gnome-lockscreen-gradient2"
        gradientUnits="userSpaceOnUse"
        x1="40.61"
        y1="-4.89"
@@ -179,18 +179,18 @@
       <stop
          offset="0"
          stop-color="#474747"
-         id="stop29" />
+         id="gnome-lockscreen-stop29" />
       <stop
          offset="1"
          stop-color="#a5a0a0"
-         id="stop31" />
+         id="gnome-lockscreen-stop31" />
     </linearGradient>
     <path
-       style="fill:url(#gradient2)"
+       style="fill:url(#gnome-lockscreen-gradient2)"
        d="M40 24V62L50 50V16L40 24z"
-       id="path33" />
+       id="gnome-lockscreen-path33" />
     <linearGradient
-       id="gradient3"
+       id="gnome-lockscreen-gradient3"
        gradientUnits="userSpaceOnUse"
        x1="11.3"
        y1="82.69"
@@ -199,18 +199,18 @@
       <stop
          offset="0"
          stop-color="#909090"
-         id="stop36" />
+         id="gnome-lockscreen-stop36" />
       <stop
          offset="1"
          stop-color="#d4d4d4"
-         id="stop38" />
+         id="gnome-lockscreen-stop38" />
     </linearGradient>
     <path
-       style="fill:url(#gradient3)"
+       style="fill:url(#gnome-lockscreen-gradient3)"
        d="M2 8V42L40 62V24L2 8z            M37 26V55L4 38V12L37 26z"
-       id="path40" />
+       id="gnome-lockscreen-path40" />
     <linearGradient
-       id="gradient4"
+       id="gnome-lockscreen-gradient4"
        gradientUnits="userSpaceOnUse"
        x1="6.95"
        y1="-50.95"
@@ -219,22 +219,22 @@
       <stop
          offset="0"
          stop-color="#1d1e2c"
-         id="stop43" />
+         id="gnome-lockscreen-stop43" />
       <stop
          offset="0.2424"
          stop-color="#454658"
-         id="stop45" />
+         id="gnome-lockscreen-stop45" />
       <stop
          offset="1"
          stop-color="#010101"
-         id="stop47" />
+         id="gnome-lockscreen-stop47" />
     </linearGradient>
     <path
-       style="fill:url(#gradient4)"
+       style="fill:url(#gnome-lockscreen-gradient4)"
        d="M37 26V52L6 36L6.05 12.87L37 26z"
-       id="path49" />
+       id="gnome-lockscreen-path49" />
     <linearGradient
-       id="gradient5"
+       id="gnome-lockscreen-gradient5"
        gradientUnits="userSpaceOnUse"
        x1="63.81"
        y1="3.47"
@@ -243,18 +243,18 @@
       <stop
          offset="1"
          stop-color="#9a9a9a"
-         id="stop52" />
+         id="gnome-lockscreen-stop52" />
       <stop
          offset="0"
          stop-color="#242222"
-         id="stop54" />
+         id="gnome-lockscreen-stop54" />
     </linearGradient>
     <path
-       style="fill:url(#gradient5)"
+       style="fill:url(#gnome-lockscreen-gradient5)"
        d="M5.97 36.01L4 38V12L6.05 12.87L5.97 36.01z"
-       id="path56" />
+       id="gnome-lockscreen-path56" />
     <linearGradient
-       id="gradient6"
+       id="gnome-lockscreen-gradient6"
        gradientUnits="userSpaceOnUse"
        x1="0.69"
        y1="-5.52"
@@ -263,30 +263,30 @@
       <stop
          offset="0.3484"
          stop-color="#f3f3f3"
-         id="stop59" />
+         id="gnome-lockscreen-stop59" />
       <stop
          offset="0"
          stop-color="#d4cece"
-         id="stop61" />
+         id="gnome-lockscreen-stop61" />
       <stop
          offset="1"
          stop-color="#d9d9d9"
-         id="stop63" />
+         id="gnome-lockscreen-stop63" />
     </linearGradient>
     <path
-       style="fill:url(#gradient6)"
+       style="fill:url(#gnome-lockscreen-gradient6)"
        d="M37 52V55L4 38L6 36.01L37 52z"
-       id="path65" />
+       id="gnome-lockscreen-path65" />
     <path
        style="fill:none; stroke:#8dff06; stroke-width:2; stroke-linecap:round"
        d="M34 56L35 56.5"
-       id="path67" />
+       id="gnome-lockscreen-path67" />
   </g>
   <g
-     id="g2449"
+     id="gnome-lockscreen-g2449"
      transform="matrix(0.7212637,0,0,0.5755648,-2.9718211,24.707505)">
     <path
-       id="path2453"
+       id="gnome-lockscreen-path2453"
        d="M 14,50 C 14,50 19,53 25,56 C 31,59 38,62 38,62 L 46,54 L 46,30 C 46,30 38.81,27.27 32,25 C 27.15,23.38 22,22 22,22 L 14,26 L 14,50 z"
        style="fill:none;stroke:#000000;stroke-width:4;stroke-linejoin:round" />
     <linearGradient
@@ -295,106 +295,106 @@
        y1="5.4000001"
        x1="11.12"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient2517">
+       id="gnome-lockscreen-linearGradient2517">
       <stop
-         id="stop2456"
+         id="gnome-lockscreen-stop2456"
          stop-color="#fffbcc"
          offset="0" />
       <stop
-         id="stop2458"
+         id="gnome-lockscreen-stop2458"
          stop-color="#f3d048"
          offset="1" />
       <stop
-         id="stop2460"
+         id="gnome-lockscreen-stop2460"
          stop-color="#d1af27"
          offset="0.7572" />
     </linearGradient>
     <path
-       id="path2462"
+       id="gnome-lockscreen-path2462"
        d="M 14,50 C 14,50 19,53 25,56 C 31,59 38,62 38,62 L 38,36 C 38,36 31,33.5 25,31 C 19,28.5 14,26 14,26 L 14,50 z"
-       style="fill:url(#linearGradient2550);fill-opacity:1" />
+       style="fill:url(#gnome-lockscreen-linearGradient2550);fill-opacity:1" />
     <linearGradient
        y2="12.92"
        x2="58.709999"
        y1="10.16"
        x1="42.830002"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient2523">
+       id="gnome-lockscreen-linearGradient2523">
       <stop
-         id="stop2465"
+         id="gnome-lockscreen-stop2465"
          stop-color="#9e8707"
          offset="0.1847" />
       <stop
-         id="stop2467"
+         id="gnome-lockscreen-stop2467"
          stop-color="#b59e04"
          offset="1" />
       <stop
-         id="stop2469"
+         id="gnome-lockscreen-stop2469"
          stop-color="#eec740"
          offset="1" />
     </linearGradient>
     <path
-       id="path2471"
+       id="gnome-lockscreen-path2471"
        d="M 38,62 L 46,54 L 46,30 L 38,36 L 38,62 z"
-       style="fill:url(#linearGradient2552);fill-opacity:1" />
+       style="fill:url(#gnome-lockscreen-linearGradient2552);fill-opacity:1" />
     <linearGradient
        y2="15.75"
        x2="45.75"
        y1="15.75"
        x1="26.25"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient2529">
+       id="gnome-lockscreen-linearGradient2529">
       <stop
-         id="stop2474"
+         id="gnome-lockscreen-stop2474"
          stop-color="#f6e156"
          offset="0.3695" />
       <stop
-         id="stop2476"
+         id="gnome-lockscreen-stop2476"
          stop-color="#c9a514"
          offset="0.5833" />
       <stop
-         id="stop2478"
+         id="gnome-lockscreen-stop2478"
          stop-color="#f7e35d"
          offset="1" />
       <stop
-         id="stop2480"
+         id="gnome-lockscreen-stop2480"
          stop-color="#c9a515"
          offset="0" />
     </linearGradient>
     <path
-       id="path2482"
+       id="gnome-lockscreen-path2482"
        d="M 24,28 L 36,28 L 36,33 L 42,33 L 46,30 C 46,30 34.88,25.96 32,25 C 30.97,24.65 29.92,24.32 28.91,24.01 L 26,24 L 24,28 z"
-       style="fill:url(#linearGradient2554);fill-opacity:1" />
+       style="fill:url(#gnome-lockscreen-linearGradient2554);fill-opacity:1" />
     <linearGradient
        y2="-6"
        x2="46"
        y1="-6"
        x1="18"
        gradientUnits="userSpaceOnUse"
-       id="linearGradient2536">
+       id="gnome-lockscreen-linearGradient2536">
       <stop
-         id="stop2485"
+         id="gnome-lockscreen-stop2485"
          stop-color="#fff8ea"
          offset="0" />
       <stop
-         id="stop2487"
+         id="gnome-lockscreen-stop2487"
          stop-color="#f5de63"
          offset="1" />
     </linearGradient>
     <path
-       id="path2489"
+       id="gnome-lockscreen-path2489"
        d="M 14,26 C 14,26 19,28.5 25,31 C 31,33.5 38,36 38,36 L 42,33 L 36,33 L 36,28 L 24,28 L 26,24 L 28.91,24.01 C 25.19,22.85 22,22 22,22 L 14,26 z"
-       style="fill:url(#linearGradient2556);fill-opacity:1" />
+       style="fill:url(#gnome-lockscreen-linearGradient2556);fill-opacity:1" />
     <path
-       id="path2491"
+       id="gnome-lockscreen-path2491"
        d="M 25,38 C 22,37 23,41.43 25,42.43 L 23,49 L 27,51 L 29,54 L 21,50.25 L 23,44 C 21,43 20,36 25,38 z"
        style="fill:#625a02" />
     <path
-       id="path2493"
+       id="gnome-lockscreen-path2493"
        d="M 25,38 C 30,40 29,47 27,46 L 29,54 L 27,51 L 23,49 L 25,42.43 C 23,41.43 22,37 25,38 z M 22,17 L 22,25 C 22,25.66 22.67,26 24,26 C 25.32,26 26,25.66 26,25 L 26,19 C 26,15 26,9 30,10 C 34,11 34,18 34,23 L 34,30 C 34,31 34.98,31.03 36,31 C 36.97,30.97 38,31 38,30 L 38,25 C 38,20 39,8 30,6 C 23.45,4.54 22,12 22,17 z"
        style="fill:#272401" />
     <path
-       id="path2495"
+       id="gnome-lockscreen-path2495"
        d="M 22,17 L 22,25 C 22,25.66 22.67,26 24,26 C 25.32,26 26,25.66 26,25 L 26,19 C 26,15 26,9 30,10 C 34,11 34,18 34,23 L 34,30 C 34,31 34.98,31.03 36,31 C 36.97,30.97 38,31 38,30 L 38,25 C 38,20 39,8 30,6 C 23.45,4.54 22,12 22,17 z"
        style="fill:none;stroke:#000000;stroke-width:4;stroke-linecap:round" />
     <radialGradient
@@ -403,23 +403,23 @@
        cy="0"
        cx="0"
        gradientUnits="userSpaceOnUse"
-       id="radialGradient2544">
+       id="gnome-lockscreen-radialGradient2544">
       <stop
-         id="stop2498"
+         id="gnome-lockscreen-stop2498"
          stop-color="#bebebe"
          offset="0.2971" />
       <stop
-         id="stop2500"
+         id="gnome-lockscreen-stop2500"
          stop-color="#ffffff"
          offset="0.6014" />
       <stop
-         id="stop2502"
+         id="gnome-lockscreen-stop2502"
          stop-color="#767676"
          offset="0.3949" />
     </radialGradient>
     <path
-       id="path2504"
+       id="gnome-lockscreen-path2504"
        d="M 22,17 L 22,25 C 22,25.66 22.67,26 24,26 C 25.32,26 26,25.66 26,25 L 26,19 C 26,15 26,9 30,10 C 34,11 34,18 34,23 L 34,30 C 34,31 34.98,31.03 36,31 C 36.97,30.97 38,31 38,30 L 38,25 C 38,20 39,8 30,6 C 23.45,4.54 22,12 22,17 z"
-       style="fill:url(#radialGradient3221);fill-opacity:1" />
+       style="fill:url(#gnome-lockscreen-radialGradient3221);fill-opacity:1" />
   </g>
 </svg>

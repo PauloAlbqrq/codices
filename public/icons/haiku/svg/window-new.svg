@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<svg version="1.1" width="64" height="64" color-interpolation="linearRGB"
+<svg viewBox="0 0 64 64" version="1.1" width="64" height="64" color-interpolation="linearRGB"
      xmlns:svg="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg">
  <g>
   <path style="fill:none; stroke:#000000; stroke-opacity:0.4; stroke-width:5.3703; stroke-linecap:round; stroke-linejoin:round"
@@ -19,11 +19,11 @@
         d="M3.81 16.72V6.54H20.72V16.72H3.81z"
         transform="matrix(0.8868,0,0,0.8477,4.1282,4.5875)"
   />
-  <linearGradient id="gradient0" gradientUnits="userSpaceOnUse" x1="3.81" y1="17.99" x2="57.36" y2="17.99">
+  <linearGradient id="window-new-gradient0" gradientUnits="userSpaceOnUse" x1="3.81" y1="17.99" x2="57.36" y2="17.99">
    <stop offset="0.7947" stop-color="#ffffff"/>
    <stop offset="1" stop-color="#e6e1dc"/>
   </linearGradient>
-  <path style="fill:url(#gradient0)"
+  <path style="fill:url(#window-new-gradient0)"
         d="M57.36 54.9H3.81V16.72H57.36V54.9z"
         transform="matrix(0.8868,0,0,0.8477,4.1282,4.5875)"
   />
@@ -35,11 +35,11 @@
         d="M49.08 30.54H41.35V41.35H30.54V49.08H41.35V59.9H49.08V49.08H59.9V41.35H49.08V30.54z"
         transform="matrix(0.8868,0,0,0.8477,4.1282,4.5875)"
   />
-  <linearGradient id="gradient1" gradientUnits="userSpaceOnUse" x1="127.88" y1="30.53" x2="127.88" y2="59.9">
+  <linearGradient id="window-new-gradient1" gradientUnits="userSpaceOnUse" x1="127.88" y1="30.53" x2="127.88" y2="59.9">
    <stop offset="0" stop-color="#80ff80"/>
    <stop offset="1" stop-color="#00b300"/>
   </linearGradient>
-  <path style="fill:url(#gradient1)"
+  <path style="fill:url(#window-new-gradient1)"
         d="M49.08 30.54H41.35V41.35H30.54V49.08H41.35V59.9H49.08V49.08H59.9V41.35H49.08V30.54z"
         transform="matrix(0.8868,0,0,0.8477,4.1282,4.5875)"
   />

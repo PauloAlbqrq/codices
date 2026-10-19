@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<svg version="1.1" width="64" height="64" color-interpolation="linearRGB"
+<svg viewBox="0 0 64 64" version="1.1" width="64" height="64" color-interpolation="linearRGB"
      xmlns:svg="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg">
  <g>
   <path style="fill:none; stroke:#010101; stroke-opacity:0.4313; stroke-width:5.0905; stroke-linecap:round; stroke-linejoin:round"
@@ -12,11 +12,11 @@
            M20.53 12.9C22.23 15.02 23.92 17.14 25.62 19.26C25.62 19.26 31.98 10.35 37.08 16.72C42.16 23.08 25.62 25.63 25.62 31.99C25.62 33.68 25.62 35.38 25.62 37.08C28.59 37.08 31.56 37.08 34.53 37.08C34.53 35.81 34.53 34.53 34.53 33.26C34.53 28.17 45.98 28.17 45.98 19.26C45.98 11.63 39.62 6.53 31.98 6.53C24.35 6.53 20.53 12.9 20.53 12.9V12.9V12.9z"
         transform="matrix(1.0613,0,0,1.0561,-11.1045,-0.224)"
   />
-  <linearGradient id="gradient0" gradientUnits="userSpaceOnUse" x1="180.89" y1="6.53" x2="180.89" y2="54.88">
+  <linearGradient id="know-gradient0" gradientUnits="userSpaceOnUse" x1="180.89" y1="6.53" x2="180.89" y2="54.88">
    <stop offset="0" stop-color="#abd5ff"/>
    <stop offset="1" stop-color="#006cd9"/>
   </linearGradient>
-  <path style="fill:url(#gradient0)"
+  <path style="fill:url(#know-gradient0)"
         d="M30.71 44.71C27.9 44.71 25.62 47 25.62 49.81C25.62 52.61 27.9 54.9 30.71 54.9C33.51 54.9 35.8 52.61 35.8 49.81C35.8 47 33.51 44.71 30.71 44.71V44.71V44.71z
            M20.53 12.9C22.23 15.02 23.92 17.14 25.62 19.26C25.62 19.26 31.98 10.35 37.08 16.72C42.16 23.08 25.62 25.63 25.62 31.99C25.62 33.68 25.62 35.38 25.62 37.08C28.59 37.08 31.56 37.08 34.53 37.08C34.53 35.81 34.53 34.53 34.53 33.26C34.53 28.17 45.98 28.17 45.98 19.26C45.98 11.63 39.62 6.53 31.98 6.53C24.35 6.53 20.53 12.9 20.53 12.9V12.9V12.9z"
         transform="matrix(1.0613,0,0,1.0561,-11.1045,-0.224)"
@@ -29,11 +29,11 @@
         d="M44.27 11.49C38.54 17.32 32.81 23.15 27.07 28.99C23.8 25.66 20.52 22.33 17.25 18.99C13.97 22.33 10.7 25.66 7.42 28.99C13.97 35.66 20.52 42.32 27.07 48.99C36.08 39.82 45.09 30.66 54.1 21.49C50.82 18.16 47.55 14.82 44.27 11.49V11.49V11.49z"
         transform="matrix(0.5178,0,0,0.5312,32.4237,33.2637)"
   />
-  <linearGradient id="gradient1" gradientUnits="userSpaceOnUse" x1="162.2" y1="11.48" x2="162.2" y2="48.99">
+  <linearGradient id="know-gradient1" gradientUnits="userSpaceOnUse" x1="162.2" y1="11.48" x2="162.2" y2="48.99">
    <stop offset="0" stop-color="#80ff80"/>
    <stop offset="1" stop-color="#00b300"/>
   </linearGradient>
-  <path style="fill:url(#gradient1)"
+  <path style="fill:url(#know-gradient1)"
         d="M44.27 11.49C38.54 17.32 32.81 23.15 27.07 28.99C23.8 25.66 20.52 22.33 17.25 18.99C13.97 22.33 10.7 25.66 7.42 28.99C13.97 35.66 20.52 42.32 27.07 48.99C36.08 39.82 45.09 30.66 54.1 21.49C50.82 18.16 47.55 14.82 44.27 11.49V11.49V11.49z"
         transform="matrix(0.5178,0,0,0.5312,32.4237,33.2637)"
   />

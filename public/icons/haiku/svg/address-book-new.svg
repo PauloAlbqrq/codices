@@ -1,55 +1,55 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<svg version="1.1" width="64" height="64" color-interpolation="linearRGB"
+<svg viewBox="0 0 64 64" version="1.1" width="64" height="64" color-interpolation="linearRGB"
      xmlns:svg="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg">
  <g>
   <path style="fill:#000000; fill-opacity:0.5176"
         d="M16 62H50C50 62 53.5 61.5 55 60C56.5 58.5 56 56 56 56V53H62V37H60V13H55C55 13 54.84 11.4 54 10C53.38 8.96 52 8 52 8V5L10 6L11 53C11 53 10.08 56.96 12 60C13.91 63.03 16 62 16 62z"
   />
-  <radialGradient id="gradient0" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="64" gradientTransform="matrix(0.083,0,0,0.1336,27.9063,117.9847)">
+  <radialGradient id="address-book-new-gradient0" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="64" gradientTransform="matrix(0.083,0,0,0.1336,27.9063,117.9847)">
    <stop offset="0" stop-color="#d3d7cf"/>
    <stop offset="1" stop-color="#888a85"/>
   </radialGradient>
-  <path style="fill:none; stroke:url(#gradient0); stroke-width:3.6488; stroke-linecap:round"
+  <path style="fill:none; stroke:url(#address-book-new-gradient0); stroke-width:3.6488; stroke-linecap:round"
         d="M18.55 48.76C17.74 51.36 14.65 53.48 11.64 53.48C8.64 53.48 6.85 51.36 7.65 48.76C8.46 46.16 11.56 44.04 14.56 44.04C17.57 44.04 19.35 46.16 18.55 48.76z"
   />
   <path style="fill:none; stroke:#eeeeec; stroke-width:1.09; stroke-linecap:round"
         d="M18.55 48.76C17.74 51.37 14.65 53.48 11.64 53.48C8.63 53.48 6.85 51.37 7.65 48.76C8.46 46.15 11.56 44.04 14.56 44.04C17.57 44.04 19.35 46.15 18.55 48.76z"
   />
-  <radialGradient id="gradient1" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="64" gradientTransform="matrix(0.083,0,0,0.1336,27.9063,99.306)">
+  <radialGradient id="address-book-new-gradient1" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="64" gradientTransform="matrix(0.083,0,0,0.1336,27.9063,99.306)">
    <stop offset="0" stop-color="#d3d7cf"/>
    <stop offset="1" stop-color="#888a85"/>
   </radialGradient>
-  <path style="fill:none; stroke:url(#gradient1); stroke-width:3.6488; stroke-linecap:round"
+  <path style="fill:none; stroke:url(#address-book-new-gradient1); stroke-width:3.6488; stroke-linecap:round"
         d="M18.55 41.69C17.74 44.3 14.65 46.41 11.64 46.41C8.64 46.41 6.85 44.3 7.65 41.69C8.46 39.08 11.56 36.96 14.56 36.96C17.57 36.96 19.35 39.08 18.55 41.69z"
   />
   <path style="fill:none; stroke:#eeeeec; stroke-width:1.09; stroke-linecap:round"
         d="M18.55 41.69C17.74 44.3 14.65 46.41 11.64 46.41C8.63 46.41 6.85 44.3 7.65 41.69C8.46 39.08 11.56 36.96 14.56 36.96C17.57 36.96 19.35 39.08 18.55 41.69z"
   />
-  <radialGradient id="gradient2" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="64" gradientTransform="matrix(0.083,0,0,0.1336,27.9063,80.6274)">
+  <radialGradient id="address-book-new-gradient2" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="64" gradientTransform="matrix(0.083,0,0,0.1336,27.9063,80.6274)">
    <stop offset="0" stop-color="#d3d7cf"/>
    <stop offset="1" stop-color="#888a85"/>
   </radialGradient>
-  <path style="fill:none; stroke:url(#gradient2); stroke-width:3.6488; stroke-linecap:round"
+  <path style="fill:none; stroke:url(#address-book-new-gradient2); stroke-width:3.6488; stroke-linecap:round"
         d="M18.55 34.61C17.74 37.22 14.65 39.34 11.64 39.34C8.64 39.34 6.85 37.22 7.65 34.61C8.46 32.01 11.56 29.89 14.56 29.89C17.57 29.89 19.35 32.01 18.55 34.61z"
   />
   <path style="fill:none; stroke:#eeeeec; stroke-width:1.09; stroke-linecap:round"
         d="M18.55 34.61C17.74 37.22 14.65 39.34 11.64 39.34C8.63 39.34 6.85 37.22 7.65 34.61C8.46 32.01 11.56 29.89 14.56 29.89C17.57 29.89 19.35 32.01 18.55 34.61z"
   />
-  <radialGradient id="gradient3" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="64" gradientTransform="matrix(0.083,0,0,0.1336,27.9063,61.9487)">
+  <radialGradient id="address-book-new-gradient3" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="64" gradientTransform="matrix(0.083,0,0,0.1336,27.9063,61.9487)">
    <stop offset="0" stop-color="#d3d7cf"/>
    <stop offset="1" stop-color="#888a85"/>
   </radialGradient>
-  <path style="fill:none; stroke:url(#gradient3); stroke-width:3.6488; stroke-linecap:round"
+  <path style="fill:none; stroke:url(#address-book-new-gradient3); stroke-width:3.6488; stroke-linecap:round"
         d="M18.55 27.55C17.74 30.15 14.65 32.26 11.64 32.26C8.64 32.26 6.85 30.15 7.65 27.55C8.46 24.94 11.56 22.82 14.56 22.82C17.57 22.82 19.35 24.94 18.55 27.55z"
   />
   <path style="fill:none; stroke:#eeeeec; stroke-width:1.09; stroke-linecap:round"
         d="M18.55 27.55C17.74 30.15 14.65 32.26 11.64 32.26C8.63 32.26 6.85 30.15 7.65 27.55C8.46 24.94 11.56 22.82 14.56 22.82C17.57 22.82 19.35 24.94 18.55 27.55z"
   />
-  <radialGradient id="gradient4" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="64" gradientTransform="matrix(0.083,0,0,0.1336,27.9063,43.2701)">
+  <radialGradient id="address-book-new-gradient4" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="64" gradientTransform="matrix(0.083,0,0,0.1336,27.9063,43.2701)">
    <stop offset="0" stop-color="#d3d7cf"/>
    <stop offset="1" stop-color="#888a85"/>
   </radialGradient>
-  <path style="fill:none; stroke:url(#gradient4); stroke-width:3.6488; stroke-linecap:round"
+  <path style="fill:none; stroke:url(#address-book-new-gradient4); stroke-width:3.6488; stroke-linecap:round"
         d="M18.55 20.47C17.74 23.08 14.65 25.19 11.64 25.19C8.64 25.19 6.85 23.08 7.65 20.47C8.46 17.86 11.56 15.75 14.56 15.75C17.57 15.75 19.35 17.86 18.55 20.47z"
   />
   <path style="fill:none; stroke:#eeeeec; stroke-width:1.09; stroke-linecap:round"
@@ -112,11 +112,11 @@
   <path style="fill:none; stroke:#02265c; stroke-width:5.9295; stroke-linecap:round"
         d="M14.33 11.03H48.21C49.93 11.03 51.31 12.33 51.31 13.95V54.09C51.31 55.7 49.93 57 48.21 57H14.33C12.61 57 11.22 55.7 11.22 54.09V13.95C11.22 12.33 12.61 11.03 14.33 11.03z"
   />
-  <linearGradient id="gradient5" gradientUnits="userSpaceOnUse" x1="51.19" y1="49.42" x2="71.54" y2="49.42">
+  <linearGradient id="address-book-new-gradient5" gradientUnits="userSpaceOnUse" x1="51.19" y1="49.42" x2="71.54" y2="49.42">
    <stop offset="0" stop-color="#ffffff"/>
    <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
   </linearGradient>
-  <path style="fill:none; stroke:url(#gradient5); stroke-width:1.2162; stroke-linecap:round"
+  <path style="fill:none; stroke:url(#address-book-new-gradient5); stroke-width:1.2162; stroke-linecap:round"
         d="M14.31 12.25C13.28 12.25 12.52 12.96 12.52 13.94V54.09C12.52 55.07 13.28 55.79 14.31 55.79H48.22C49.25 55.79 50.02 55.07 50.02 54.09V13.94C50.02 12.96 49.25 12.25 48.22 12.25H14.31z"
   />
   <path style="fill:none; stroke:#204a87; stroke-width:1.2165; stroke-linecap:round"

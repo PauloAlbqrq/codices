@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<svg version="1.1" width="64" height="64" color-interpolation="linearRGB"
+<svg viewBox="0 0 64 64" version="1.1" width="64" height="64" color-interpolation="linearRGB"
      xmlns:svg="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg">
  <g>
   <path style="fill:none; stroke:#000000; stroke-opacity:0.4; stroke-width:2.5945; stroke-linecap:round; stroke-linejoin:round"
@@ -9,11 +9,11 @@
   <path style="fill:none; stroke:#004080; stroke-width:4.6274; stroke-linejoin:round"
         d="M15.85 33.34C15.85 33.34 6.26 42.88 6.26 48.38C6.26 53.88 10.55 58.34 15.85 58.34C21.14 58.34 25.44 53.88 25.44 48.38C25.44 42.88 15.85 33.34 15.85 33.34z"
   />
-  <linearGradient id="gradient0" gradientUnits="userSpaceOnUse" x1="84.25" y1="33.33" x2="84.25" y2="58.34">
+  <linearGradient id="raindrop-gradient0" gradientUnits="userSpaceOnUse" x1="84.25" y1="33.33" x2="84.25" y2="58.34">
    <stop offset="0" stop-color="#abd5ff"/>
    <stop offset="1" stop-color="#006cd9"/>
   </linearGradient>
-  <path style="fill:url(#gradient0)"
+  <path style="fill:url(#raindrop-gradient0)"
         d="M15.85 33.34C15.85 33.34 6.26 42.88 6.26 48.38C6.26 53.88 10.55 58.34 15.85 58.34C21.14 58.34 25.44 53.88 25.44 48.38C25.44 42.88 15.85 33.34 15.85 33.34z"
   />
   <path style="fill:#ffffff; fill-opacity:0.6862"
@@ -26,11 +26,11 @@
   <path style="fill:none; stroke:#004080; stroke-width:4.6274; stroke-linejoin:round"
         d="M47.85 28.34C47.85 28.34 38.26 37.88 38.26 43.38C38.26 48.88 42.55 53.34 47.85 53.34C53.14 53.34 57.44 48.88 57.44 43.38C57.44 37.88 47.85 28.34 47.85 28.34z"
   />
-  <linearGradient id="gradient1" gradientUnits="userSpaceOnUse" x1="116.25" y1="28.33" x2="116.25" y2="53.34">
+  <linearGradient id="raindrop-gradient1" gradientUnits="userSpaceOnUse" x1="116.25" y1="28.33" x2="116.25" y2="53.34">
    <stop offset="0" stop-color="#abd5ff"/>
    <stop offset="1" stop-color="#006cd9"/>
   </linearGradient>
-  <path style="fill:url(#gradient1)"
+  <path style="fill:url(#raindrop-gradient1)"
         d="M47.85 28.34C47.85 28.34 38.26 37.88 38.26 43.38C38.26 48.88 42.55 53.34 47.85 53.34C53.14 53.34 57.44 48.88 57.44 43.38C57.44 37.88 47.85 28.34 47.85 28.34z"
   />
   <path style="fill:#ffffff; fill-opacity:0.6862"
@@ -43,11 +43,11 @@
   <path style="fill:none; stroke:#004080; stroke-width:4.6274; stroke-linejoin:round"
         d="M29.85 6.34C29.85 6.34 20.26 15.88 20.26 21.38C20.26 26.88 24.55 31.34 29.85 31.34C35.14 31.34 39.44 26.88 39.44 21.38C39.44 15.88 29.85 6.34 29.85 6.34z"
   />
-  <linearGradient id="gradient2" gradientUnits="userSpaceOnUse" x1="98.25" y1="6.33" x2="98.25" y2="31.34">
+  <linearGradient id="raindrop-gradient2" gradientUnits="userSpaceOnUse" x1="98.25" y1="6.33" x2="98.25" y2="31.34">
    <stop offset="0" stop-color="#abd5ff"/>
    <stop offset="1" stop-color="#006cd9"/>
   </linearGradient>
-  <path style="fill:url(#gradient2)"
+  <path style="fill:url(#raindrop-gradient2)"
         d="M29.85 6.34C29.85 6.34 20.26 15.88 20.26 21.38C20.26 26.88 24.55 31.34 29.85 31.34C35.14 31.34 39.44 26.88 39.44 21.38C39.44 15.88 29.85 6.34 29.85 6.34z"
   />
   <path style="fill:#ffffff; fill-opacity:0.6862"

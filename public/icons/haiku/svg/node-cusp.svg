@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<svg
+<svg viewBox="0 0 64 64"
    xmlns:dc="http://purl.org/dc/elements/1.1/"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
@@ -9,28 +9,28 @@
    version="1.0"
    width="16"
    height="16"
-   id="svg8472">
+   id="node-cusp-svg8472">
   <defs
-     id="defs8474">
+     id="node-cusp-defs8474">
     <linearGradient
-       id="linearGradient7653">
+       id="node-cusp-linearGradient7653">
       <stop
-         id="stop7655"
+         id="node-cusp-stop7655"
          style="stop-color:#babdb6;stop-opacity:1"
          offset="0" />
       <stop
-         id="stop7657"
+         id="node-cusp-stop7657"
          style="stop-color:#eeeeec;stop-opacity:0"
          offset="1" />
     </linearGradient>
     <linearGradient
-       id="linearGradient7669">
+       id="node-cusp-linearGradient7669">
       <stop
-         id="stop7671"
+         id="node-cusp-stop7671"
          style="stop-color:#555753;stop-opacity:1"
          offset="0" />
       <stop
-         id="stop7673"
+         id="node-cusp-stop7673"
          style="stop-color:#555753;stop-opacity:0"
          offset="1" />
     </linearGradient>
@@ -39,7 +39,7 @@
        y1="430.89902"
        x2="337.2131"
        y2="426.41998"
-       id="linearGradient10142"
+       id="node-cusp-linearGradient10142"
        xlink:href="#linearGradient7653"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(1.0152681,0,0,0.7238442,-342.63008,-306.27468)" />
@@ -48,7 +48,7 @@
        y1="431.7355"
        x2="337.04034"
        y2="428.74005"
-       id="linearGradient10145"
+       id="node-cusp-linearGradient10145"
        xlink:href="#linearGradient7669"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(1.0131795,0,0,0.7238442,-341.92828,-306.2747)" />
@@ -57,13 +57,13 @@
        y1="430.89902"
        x2="337.2131"
        y2="426.41998"
-       id="linearGradient6912"
+       id="node-cusp-linearGradient6912"
        xlink:href="#linearGradient7653"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(1.0152681,0,0,-0.7238442,-342.63008,322.27468)" />
   </defs>
   <metadata
-     id="metadata8477">
+     id="node-cusp-metadata8477">
     <rdf:RDF>
       <cc:Work
          rdf:about="">
@@ -106,22 +106,22 @@
     </rdf:RDF>
   </metadata>
   <g
-     id="layer1">
+     id="node-cusp-layer1">
     <path
        d="M 16.48393,0.5 7.49196,9.99999 -1.50001,0.5"
-       id="path7765"
-       style="fill:none;stroke:url(#linearGradient10145);stroke-width:2.99999976;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0" />
+       id="node-cusp-path7765"
+       style="fill:none;stroke:url(#node-cusp-linearGradient10145);stroke-width:2.99999976;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0" />
     <path
        d="M 16.521,0.50004 7.51049,10.00002 -1.50001,0.50004"
-       id="path7767"
-       style="fill:none;stroke:url(#linearGradient10142);stroke-width:1.20000005;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0" />
+       id="node-cusp-path7767"
+       style="fill:none;stroke:url(#node-cusp-linearGradient10142);stroke-width:1.20000005;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0" />
     <path
        d="M 7.49997,6.5037 10.49629,9.50002 7.50002,12.49629 4.5037,9.49997 7.49997,6.5037 z"
-       id="path7769"
+       id="node-cusp-path7769"
        style="fill:#d3d7cf;fill-opacity:1;stroke:#888a85;stroke-width:1.39999998;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none" />
     <path
        d="M 7.49997,7.90629 9.09375,9.50007 7.4999,11.09392 5.90611,9.50014 7.49997,7.90629 z"
-       id="path7771"
+       id="node-cusp-path7771"
        style="fill:none;stroke:#ffffff;stroke-width:1.29999995;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none" />
   </g>
 </svg>

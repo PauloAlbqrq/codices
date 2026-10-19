@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<svg version="1.1" width="64" height="64" color-interpolation="linearRGB"
+<svg viewBox="0 0 64 64" version="1.1" width="64" height="64" color-interpolation="linearRGB"
      xmlns:svg="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg">
  <g>
   <path style="fill:none; stroke:#000000; stroke-opacity:0.4; stroke-width:9.8187; stroke-linecap:round; stroke-linejoin:round"
@@ -10,22 +10,22 @@
         d="M27.08 9.9C17.58 9.9 9.9 17.58 9.9 27.08C9.9 36.57 17.58 44.26 27.08 44.26C36.57 44.26 44.26 36.57 44.26 27.08C44.26 17.58 36.57 9.9 27.08 9.9V9.9V9.9z
            M51.63 51.63C49.58 49.58 47.54 47.54 45.49 45.49"
   />
-  <linearGradient id="gradient0" gradientUnits="userSpaceOnUse" x1="162.1" y1="7.43" x2="162.1" y2="54.09">
+  <linearGradient id="labplot-2x-zoom-gradient0" gradientUnits="userSpaceOnUse" x1="162.1" y1="7.43" x2="162.1" y2="54.09">
    <stop offset="0" stop-color="#ffffff"/>
    <stop offset="1" stop-color="#e5e5e5"/>
   </linearGradient>
-  <path style="fill:none; stroke:url(#gradient0); stroke-width:4.9093; stroke-linecap:round"
+  <path style="fill:none; stroke:url(#labplot-2x-zoom-gradient0); stroke-width:4.9093; stroke-linecap:round"
         d="M27.08 9.9C17.58 9.9 9.9 17.58 9.9 27.08C9.9 36.57 17.58 44.26 27.08 44.26C36.57 44.26 44.26 36.57 44.26 27.08C44.26 17.58 36.57 9.9 27.08 9.9V9.9V9.9z
            M51.63 51.63C49.58 49.58 47.54 47.54 45.49 45.49"
   />
   <path style="fill:none; stroke:#215ace; stroke-width:4.9093"
         d="M27.08 14.81C20.3 14.81 14.81 20.3 14.81 27.08C14.81 33.86 20.3 39.36 27.08 39.36C33.86 39.36 39.36 33.86 39.36 27.08C39.36 20.3 33.86 14.81 27.08 14.81V14.81V14.81z"
   />
-  <radialGradient id="gradient1" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="64" gradientTransform="matrix(0,0.1916,-0.1916,0,23.4103,23.4103)">
+  <radialGradient id="labplot-2x-zoom-gradient1" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="64" gradientTransform="matrix(0,0.1916,-0.1916,0,23.4103,23.4103)">
    <stop offset="0" stop-color="#ffffff"/>
    <stop offset="1" stop-color="#bdeafa"/>
   </radialGradient>
-  <path style="fill:url(#gradient1)"
+  <path style="fill:url(#labplot-2x-zoom-gradient1)"
         d="M27.08 14.81C20.3 14.81 14.81 20.3 14.81 27.08C14.81 33.86 20.3 39.36 27.08 39.36C33.86 39.36 39.36 33.86 39.36 27.08C39.36 20.3 33.86 14.81 27.08 14.81V14.81V14.81z"
   />
   <path style="fill:#215ace"

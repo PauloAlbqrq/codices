@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<svg
+<svg viewBox="0 0 64 64"
    xmlns:dc="http://purl.org/dc/elements/1.1/"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
@@ -8,11 +8,11 @@
    version="1.1"
    width="16"
    height="16"
-   id="svg8472">
+   id="object-to-path-svg8472">
   <defs
-     id="defs8474" />
+     id="object-to-path-defs8474" />
   <metadata
-     id="metadata8477">
+     id="object-to-path-metadata8477">
     <rdf:RDF>
       <cc:Work
          rdf:about="">
@@ -55,63 +55,63 @@
     </rdf:RDF>
   </metadata>
   <g
-     id="layer1">
+     id="object-to-path-layer1">
     <path
        d="m 392.6875,430.53125 a 8.125,8.03125 0 1 1 -16.25,0 8.125,8.03125 0 1 1 16.25,0 z"
        transform="matrix(0.6816567,0,0,0.6924777,-254.17807,-290.07183)"
-       id="path6811"
+       id="object-to-path-path6811"
        style="fill:none;stroke:#204a87;stroke-width:4.3665204;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0" />
     <path
        d="m 392.6875,430.53125 a 8.125,8.03125 0 1 1 -16.25,0 8.125,8.03125 0 1 1 16.25,0 z"
        transform="matrix(0.6816565,0,0,0.6923884,-254.17796,-290.03394)"
-       id="path6813"
+       id="object-to-path-path6813"
        style="fill:none;stroke:#91b6dd;stroke-width:1.74672115;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0" />
     <g
        transform="translate(-384,-423.99995)"
-       id="g6773">
+       id="object-to-path-g6773">
       <path
          d="m 389.5,435.50001 4,0 0,3.99994 -4,0 0,-3.99994 z"
-         id="path6769"
+         id="object-to-path-path6769"
          style="fill:#babdb6;fill-opacity:1;stroke:#888a85;stroke-width:1.00000024;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1" />
       <path
          d="m 390.5,436.50002 2,0 0,2.00008 -2,0 0,-2.00008 z"
-         id="path6771"
+         id="object-to-path-path6771"
          style="fill:none;stroke:#ffffff;stroke-width:1.00000048;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1" />
     </g>
     <g
        transform="translate(-383,-434.99995)"
-       id="g6777">
+       id="object-to-path-g6777">
       <path
          d="m 389.5,435.50001 4,0 0,3.99994 -4,0 0,-3.99994 z"
-         id="path6779"
+         id="object-to-path-path6779"
          style="fill:#babdb6;fill-opacity:1;stroke:#888a85;stroke-width:1.00000024;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1" />
       <path
          d="m 390.5,436.50002 2,0 0,2.00008 -2,0 0,-2.00008 z"
-         id="path6781"
+         id="object-to-path-path6781"
          style="fill:none;stroke:#ffffff;stroke-width:1.00000048;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1" />
     </g>
     <g
        transform="matrix(0,1,-1,0,439.99995,-383.99997)"
-       id="g6789">
+       id="object-to-path-g6789">
       <path
          d="m 389.5,435.50001 4,0 0,3.99994 -4,0 0,-3.99994 z"
-         id="path6792"
+         id="object-to-path-path6792"
          style="fill:#babdb6;fill-opacity:1;stroke:#888a85;stroke-width:1.00000024;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1" />
       <path
          d="m 390.5,436.50002 2,0 0,2.00008 -2,0 0,-2.00008 z"
-         id="path6794"
+         id="object-to-path-path6794"
          style="fill:none;stroke:#ffffff;stroke-width:1.00000048;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1" />
     </g>
     <g
        transform="translate(-5,0)"
-       id="g9548">
+       id="object-to-path-g9548">
       <path
          d="m 20.49994,6.50003 0,4 -3.99994,0 0,-4 3.99994,0 z"
-         id="path6798"
+         id="object-to-path-path6798"
          style="fill:#babdb6;fill-opacity:1;stroke:#888a85;stroke-width:1.00000024;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1" />
       <path
          d="m 19.49993,7.50003 0,2 -2.00008,0 0,-2 2.00008,0 z"
-         id="path6800"
+         id="object-to-path-path6800"
          style="fill:none;stroke:#ffffff;stroke-width:1.00000048;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1" />
     </g>
   </g>

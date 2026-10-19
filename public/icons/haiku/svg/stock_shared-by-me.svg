@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<svg version="1.1" width="64" height="64" color-interpolation="linearRGB"
+<svg viewBox="0 0 64 64" version="1.1" width="64" height="64" color-interpolation="linearRGB"
      xmlns:svg="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg">
  <g>
   <path style="fill:#010101; fill-opacity:0.396"
@@ -12,45 +12,45 @@
         d="M16 35C10.47 35 6 39.47 6 45C6 50.51 10.47 55 16 55C21.51 55 26 50.51 26 45C26 39.47 21.51 35 16 35z"
         transform="matrix(0.8868,0,0,0.8868,0.9175,-22.2351)"
   />
-  <radialGradient id="gradient0" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="64" gradientTransform="matrix(0.1875,0,0,0.1718,13,41)">
+  <radialGradient id="stock-shared-by-me-gradient0" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="64" gradientTransform="matrix(0.1875,0,0,0.1718,13,41)">
    <stop offset="0" stop-color="#06e05d"/>
    <stop offset="0.2784" stop-color="#04ac47"/>
    <stop offset="0.996" stop-color="#05662c"/>
   </radialGradient>
-  <path style="fill:url(#gradient0)"
+  <path style="fill:url(#stock-shared-by-me-gradient0)"
         d="M16 35C10.47 35 6 39.47 6 45C6 50.51 10.47 55 16 55C21.51 55 26 50.51 26 45C26 39.47 21.51 35 16 35z"
         transform="matrix(0.8868,0,0,0.8868,0.9175,-22.2351)"
   />
   <path style="fill:none; stroke:#000000; stroke-width:4"
         d="M21 14C21 14 34 9 42 19C45.36 23.19 40 24 40 24C40 24 32 15 22 20C17 19 21 14 21 14z"
   />
-  <linearGradient id="gradient1" gradientUnits="userSpaceOnUse" x1="70.73" y1="-1.97" x2="71.99" y2="31.66">
+  <linearGradient id="stock-shared-by-me-gradient1" gradientUnits="userSpaceOnUse" x1="70.73" y1="-1.97" x2="71.99" y2="31.66">
    <stop offset="0" stop-color="#8cc7a3"/>
    <stop offset="1" stop-color="#1f2e25"/>
   </linearGradient>
-  <path style="fill:url(#gradient1)"
+  <path style="fill:url(#stock-shared-by-me-gradient1)"
         d="M21 14C21 14 34 9 42 19C45.36 23.19 40 24 40 24C40 24 32 15 22 20C17 19 21 14 21 14z"
   />
   <path style="fill:none; stroke:#000000; stroke-width:4"
         d="M16 25C16 25 13 21 11 25C9 29 7 45 22 52C26 51 31.32 51.5 24 47C11 39 16 25 16 25z"
   />
-  <linearGradient id="gradient2" gradientUnits="userSpaceOnUse" x1="-8.46" y1="-12.76" x2="24.86" y2="-17.42">
+  <linearGradient id="stock-shared-by-me-gradient2" gradientUnits="userSpaceOnUse" x1="-8.46" y1="-12.76" x2="24.86" y2="-17.42">
    <stop offset="0" stop-color="#8bcda5"/>
    <stop offset="1" stop-color="#1f2e25"/>
   </linearGradient>
-  <path style="fill:url(#gradient2)"
+  <path style="fill:url(#stock-shared-by-me-gradient2)"
         d="M16 25C16 25 13 21 11 25C9 29 7 45 22 52C26 51 31.32 51.5 24 47C11 39 16 25 16 25z"
   />
   <path style="fill:none; stroke:#000000; stroke-width:5"
         d="M16 35C10.47 35 6 39.47 6 45C6 50.51 10.47 55 16 55C21.51 55 26 50.51 26 45C26 39.47 21.51 35 16 35z"
         transform="matrix(0.8868,0,0,0.8868,13.8518,11.5515)"
   />
-  <radialGradient id="gradient3" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="64" gradientTransform="matrix(0.1875,0,0,0.1718,13,41)">
+  <radialGradient id="stock-shared-by-me-gradient3" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="64" gradientTransform="matrix(0.1875,0,0,0.1718,13,41)">
    <stop offset="0" stop-color="#06e05d"/>
    <stop offset="0.2784" stop-color="#04ac47"/>
    <stop offset="0.996" stop-color="#05662c"/>
   </radialGradient>
-  <path style="fill:url(#gradient3)"
+  <path style="fill:url(#stock-shared-by-me-gradient3)"
         d="M16 35C10.47 35 6 39.47 6 45C6 50.51 10.47 55 16 55C21.51 55 26 50.51 26 45C26 39.47 21.51 35 16 35z"
         transform="matrix(0.8868,0,0,0.8868,13.8518,11.5515)"
   />
@@ -58,23 +58,23 @@
         d="M16 35C10.47 35 6 39.47 6 45C6 50.51 10.47 55 16 55C21.51 55 26 50.51 26 45C26 39.47 21.51 35 16 35z"
         transform="matrix(0.9268,0,0,0.9268,29.4166,-19.535)"
   />
-  <radialGradient id="gradient4" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="64" gradientTransform="matrix(0.1875,0,0,0.1718,13,41)">
+  <radialGradient id="stock-shared-by-me-gradient4" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="64" gradientTransform="matrix(0.1875,0,0,0.1718,13,41)">
    <stop offset="0" stop-color="#06e05d"/>
    <stop offset="0.2784" stop-color="#04ac47"/>
    <stop offset="0.996" stop-color="#05662c"/>
   </radialGradient>
-  <path style="fill:url(#gradient4)"
+  <path style="fill:url(#stock-shared-by-me-gradient4)"
         d="M16 35C10.47 35 6 39.47 6 45C6 50.51 10.47 55 16 55C21.51 55 26 50.51 26 45C26 39.47 21.51 35 16 35z"
         transform="matrix(0.9268,0,0,0.9268,29.4166,-19.535)"
   />
   <path style="fill:none; stroke:#000000; stroke-width:4"
         d="M33 48C33 48 43 47 44 33C47 29 50 32 50 32C50 32 52 48 34 53C29 51 33 48 33 48z"
   />
-  <linearGradient id="gradient5" gradientUnits="userSpaceOnUse" x1="50.47" y1="-8.09" x2="80.24" y2="7.61">
+  <linearGradient id="stock-shared-by-me-gradient5" gradientUnits="userSpaceOnUse" x1="50.47" y1="-8.09" x2="80.24" y2="7.61">
    <stop offset="0" stop-color="#73ca96"/>
    <stop offset="1" stop-color="#1f2e25"/>
   </linearGradient>
-  <path style="fill:url(#gradient5)"
+  <path style="fill:url(#stock-shared-by-me-gradient5)"
         d="M33 48C33 48 43 47 44 33C47 29 50 32 50 32C50 32 52 48 34 53C29 51 33 48 33 48z"
   />
  </g>

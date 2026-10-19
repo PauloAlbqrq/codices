@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<svg version="1.1" width="64" height="64" color-interpolation="linearRGB"
+<svg viewBox="0 0 64 64" version="1.1" width="64" height="64" color-interpolation="linearRGB"
      xmlns:svg="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg">
  <g>
   <path style="fill:#fbff00"
@@ -18,19 +18,19 @@
            M8.04 51.02L15.09 55.3L20.73 49.6L15.09 43.89L8.04 51.02z"
         transform="matrix(0.8548,0,0,0.8419,4.1451,5.6397)"
   />
-  <linearGradient id="gradient0" gradientUnits="userSpaceOnUse" x1="181.39" y1="9.68" x2="181.39" y2="49.6">
+  <linearGradient id="format-text-highlight-gradient0" gradientUnits="userSpaceOnUse" x1="181.39" y1="9.68" x2="181.39" y2="49.6">
    <stop offset="0" stop-color="#ffff80"/>
    <stop offset="1" stop-color="#ffd400"/>
   </linearGradient>
-  <path style="fill:url(#gradient0)"
+  <path style="fill:url(#format-text-highlight-gradient0)"
         d="M17.91 29.64L34.82 46.74L57.37 16.81L47.5 6.83L17.91 29.64z"
         transform="matrix(0.8548,0,0,0.8419,4.1451,5.6397)"
   />
-  <linearGradient id="gradient1" gradientUnits="userSpaceOnUse" x1="9.45" y1="-87.23" x2="20.73" y2="-87.23">
+  <linearGradient id="format-text-highlight-gradient1" gradientUnits="userSpaceOnUse" x1="9.45" y1="-87.23" x2="20.73" y2="-87.23">
    <stop offset="0" stop-color="#ffff80"/>
    <stop offset="1" stop-color="#ffd400"/>
   </linearGradient>
-  <path style="fill:url(#gradient1)"
+  <path style="fill:url(#format-text-highlight-gradient1)"
         d="M8.04 51.02L15.09 55.3L20.73 49.6L15.09 43.89L8.04 51.02z"
         transform="matrix(0.8548,0,0,0.8419,4.1451,5.6397)"
   />
