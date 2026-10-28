@@ -19,6 +19,11 @@ const index = {
     pixelitos: "/pixelitos/16/apps/applications-chat.png",
     tabler: "/tabler/filled/message.svg",
   },
+  login: {
+    haiku: "/haiku/svg/user-group-new.svg",
+    pixelitos: "/pixelitos/16/apps/system-users.png",
+    tabler: "/tabler/filled/user.svg",
+  },
 };
 
 export default index;

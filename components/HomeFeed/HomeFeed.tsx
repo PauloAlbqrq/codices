@@ -3,8 +3,11 @@ import Header from "../Header/Header";
 import { Button } from "../ui/button";
 import GradientPicker from "../ui/gradient-picker";
 import IconWrapper from "../IconWrapper/IconWrapper";
+import useUserStore from "@/storage/userStore";
+
 
 export default function HomeFeed() {
+  const token = useUserStore((state) => state.token);
   return (
     <div className="flex flex-col justify-center items-center flex-grow">
       <Header />

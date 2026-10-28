@@ -21,6 +21,8 @@ import {
 } from "@/components/ui/card"
 import { cn } from "cn";
 import IconWrapper from "../IconWrapper/IconWrapper";
+import useUserStore from "@/storage/userStore";
+import { useRouter } from "next/navigation";
 
 function AttributionCard({ name, author, link, modified }: { name: string, author: string, link: string, modified?: boolean }) {
     return <Card>
@@ -43,8 +45,19 @@ function AttributionCard({ name, author, link, modified }: { name: string, autho
 }
 
 export default function Header() {
+    const token = useUserStore((state) => state.token);
+    const router = useRouter();
+
+    const handleClick = async () => {
+        // lógica opcional
+        // await salvarAlgo();
+
+        router.push('/login');
+    };
+
     return (<div className="p-2 flex w-full h-12 absolute top-0 bg-cyan-500 items-center justify-end">
         <Button size="icon-lg" >aa</Button>
+        {!token && <Button onClick={handleClick} size="lg" ><IconWrapper icon="login" />Entrar</Button>}
 
         <Drawer
             swipeDirection={"right"}

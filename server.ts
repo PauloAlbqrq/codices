@@ -1,25 +1,14 @@
-// Express + Next JS server combination - server.js
-const express = require("express");
-const next = require("next");
+import "dotenv/config";
+import express from "express";
+import api from "./api";
 
-const dev = process.env.NODE_ENV !== "production";
-const app = next({ dev });
-const handle = app.getRequestHandler();
+const app = express();
 
-const server = express();
+app.disable("x-powered-by");
+app.use("/api", api);
 
-server.get("/api/myapi", (req: any, res: { json: (arg0: { msg: string; }) => void; }) => {
-  res.json({ msg: "This is a response returned by your express application using Express.js server" });
-});
+const port = Number(process.env.PORT ?? 4000);
 
-server.get("/{*splat}", (req: any, res: any) => {
-  return handle(req, res);
-});
-
-app.prepare().then(() => {
-  // Start listening to the Express.js Server
-  server.listen(3000, (err: any) => {
-    if (err) throw err;
-    console.log("Express Server running on http://localhost:3000");
-  });
+app.listen(port, () => {
+  console.log(`API Codices rodando em http://localhost:${port}`);
 });
