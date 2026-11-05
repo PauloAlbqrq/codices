@@ -19,7 +19,10 @@ const REFRESH_TOKEN_TTL_MS =
   (Number.isFinite(rawRefreshTtlDays) && rawRefreshTtlDays > 0
     ? rawRefreshTtlDays
     : 30) *
-  24 * 60 * 60 * 1000;
+  24 *
+  60 *
+  60 *
+  1000;
 
 export function signAccessToken(userId: string): string {
   return jwt.sign({ sub: userId, type: "access" }, JWT_SECRET, {
@@ -137,7 +140,9 @@ export async function rotateRefreshToken(presentedToken: string) {
 }
 
 /** Revoga um refresh token. Idempotente: tokens inexistentes/revogados são ignorados. */
-export async function revokeRefreshToken(presentedToken: string): Promise<void> {
+export async function revokeRefreshToken(
+  presentedToken: string,
+): Promise<void> {
   await db
     .update(refreshTokens)
     .set({ revokedAt: new Date() })
@@ -153,6 +158,111 @@ function bearerToken(req: Request): string | null {
   const header = req.headers.authorization;
   if (!header?.startsWith("Bearer ")) return null;
   return header.slice("Bearer ".length);
+}
+
+// --- Cookie do refresh token ---
+
+export const REFRESH_COOKIE = "refresh_token";
+
+// HttpOnly: JavaScript não lê o valor (mitiga roubo via XSS).
+// SameSite=Lax: navegador não envia o cookie em POST cross-site (mitiga CSRF).
+// Path=/api/auth: o cookie só acompanha as rotas de auth.
+// Secure: só em produção (ou forçado via COOKIE_SECURE) — cookies Secure não
+// são gravados em conexões http.
+const REFRESH_COOKIE_OPTIONS = {
+  httpOnly: true,
+  sameSite: "lax" as const,
+  secure:
+    process.env.COOKIE_SECURE === "true" ||
+    process.env.NODE_ENV === "production",
+  path: "/api",
+  maxAge: REFRESH_TOKEN_TTL_MS,
+};
+
+export function setRefreshCookie(res: Response, refreshToken: string): void {
+  res.cookie(REFRESH_COOKIE, refreshToken, REFRESH_COOKIE_OPTIONS);
+}
+
+export function clearRefreshCookie(res: Response): void {
+  // clearCookie precisa das mesmas opções; sem maxAge, para que o Expires
+  // no passado não seja sobreposto por um Max-Age futuro.
+  const { maxAge: _maxAge, ...options } = REFRESH_COOKIE_OPTIONS;
+  res.clearCookie(REFRESH_COOKIE, options);
+}
+
+/** Lê o refresh token do cookie (sem cookie-parser). */
+export function getRefreshCookie(req: Request): string | null {
+  const header = req.headers.cookie;
+  if (!header) return null;
+  for (const part of header.split(";")) {
+    const [name, ...rest] = part.trim().split("=");
+    if (name === REFRESH_COOKIE) {
+      return rest.join("=");
+    }
+  }
+  return null;
+}
+
+// --- Proteção CSRF ---
+
+// Origens aceitas para requisições de navegador com cookie. O browser só
+// conversa com a origem do frontend (Next), então aceitamos a própria
+// origem da requisição e as listadas em APP_ORIGIN (separadas por vírgula).
+// APP_ORIGIN é necessário quando o proxy reescreve o header Host.
+const APP_ORIGINS = (process.env.APP_ORIGIN ?? "")
+  .split(",")
+  .map((origin) => origin.trim())
+  .filter(Boolean);
+
+function normalizeHost(value: string): string | null {
+  try {
+    const url = new URL(
+      /^https?:\/\//i.test(value) ? value : `http://${value}`,
+    );
+    return url.host.toLowerCase();
+  } catch {
+    return null;
+  }
+}
+
+/**
+ * Bloqueia requisições de navegador vindas de outra origem (CSRF). Sem
+ * `Origin`/`Sec-Fetch-Site` (curl, apps) a requisição passa: clientes não
+ * navegador não são vetor de CSRF.
+ */
+export function sameOriginCheck(
+  req: Request,
+  _res: Response,
+  next: NextFunction,
+) {
+  if (req.headers["sec-fetch-site"] === "cross-site") {
+    next(new HttpError(403, "Origem não permitida"));
+    return;
+  }
+
+  const origin = req.headers.origin;
+  if (!origin) {
+    next();
+    return;
+  }
+
+  const originHost = normalizeHost(origin);
+  if (!originHost) {
+    next(new HttpError(403, "Origem inválida"));
+    return;
+  }
+
+  const requestHost = normalizeHost(req.headers.host ?? "");
+  const allowed = APP_ORIGINS.map(normalizeHost).filter(
+    (host): host is string => host !== null,
+  );
+
+  if (originHost === requestHost || allowed.includes(originHost)) {
+    next();
+    return;
+  }
+
+  next(new HttpError(403, "Origem não permitida"));
 }
 
 export function requireAuth(req: Request, _res: Response, next: NextFunction) {

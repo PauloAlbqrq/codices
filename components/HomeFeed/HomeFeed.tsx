@@ -7,7 +7,7 @@ import useUserStore from "@/storage/userStore";
 
 
 export default function HomeFeed() {
-  const token = useUserStore((state) => state.token);
+  const token = useUserStore((state) => state.accessToken);
   return (
     <div className="flex flex-col justify-center items-center flex-grow">
       <Header />

@@ -20,9 +20,12 @@ import {
 import { Button } from "@/components/ui/button";
 import { Label } from "../ui/label";
 import useUserStore from "@/storage/userStore";
+import { useRouter } from "next/navigation";
 
 export default function LoginForm() {
-  const setToken = useUserStore((state) => state.setToken);
+  const router = useRouter();
+  const setAccessToken = useUserStore((state) => state.setAccessToken);
+  const accessToken = useUserStore((state) => state.accessToken);
   async function handleLogin(e: React.SubmitEvent) {
     e.preventDefault();
     const formData = new FormData(e.target);
@@ -32,7 +35,8 @@ export default function LoginForm() {
       password: formData.get("password"),
     });
     console.log(tokenRequest.data);
-    setToken(tokenRequest.data.token)
+    setAccessToken(tokenRequest.data.accessToken)
+    if (accessToken) router.push('/');
   }
   return (
     <Card className="my-auto mx-auto w-full max-w-sm">

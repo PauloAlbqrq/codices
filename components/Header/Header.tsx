@@ -45,7 +45,7 @@ function AttributionCard({ name, author, link, modified }: { name: string, autho
 }
 
 export default function Header() {
-    const token = useUserStore((state) => state.token);
+    const token = useUserStore((state) => state.accessToken);
     const router = useRouter();
 
     const handleClick = async () => {

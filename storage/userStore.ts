@@ -1,18 +1,18 @@
 import { create } from "zustand";
 
 type UserStoreAttributes = {
-  token: string | null;
+  accessToken: string | null;
 };
 
 type UserStoreActions = {
-  setToken: (token: string) => void;
+  setAccessToken: (token: string) => void;
 };
 
 type UserStoreType = UserStoreAttributes & UserStoreActions;
 
 const useUserStore = create<UserStoreType>((set) => ({
-  token: null,
-  setToken: (token) => set((state) => ({ ...state, token: token })),
+  accessToken: null,
+  setAccessToken: (token) => set((state) => ({ ...state, accessToken: token })),
 }));
 
 export default useUserStore;

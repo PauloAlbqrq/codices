@@ -6,9 +6,6 @@ import { useRouter } from "next/navigation";
 
 export default function LoginPage() {
     const router = useRouter();
-    const token = useUserStore((state) => state.token);
-    if (token) {
-        router.push('/');
-    }
+    const token = useUserStore((state) => state.accessToken);
     return <LoginForm />
 }
