@@ -8,7 +8,7 @@ import {
   profileStyles,
   users,
 } from "@/db/schema";
-import { requireAuth, signToken } from "@/lib/auth";
+import { issueTokens, requireAuth, revokeRefreshToken, rotateRefreshToken } from "@/lib/auth";
 import { HttpError } from "@/lib/http";
 import { hashPassword, verifyPassword } from "@/lib/password";
 
@@ -43,6 +43,10 @@ const loginSchema = z.object({
   password: z.string().min(1, "Senha é obrigatória"),
 });
 
+const refreshSchema = z.object({
+  refreshToken: z.string().min(1, "Refresh token é obrigatório"),
+});
+
 router.post("/register", async (req, res) => {
   const input = registerSchema.parse(req.body);
   const passwordHash = await hashPassword(input.password);
@@ -62,7 +66,7 @@ router.post("/register", async (req, res) => {
     return user.id;
   });
 
-  res.status(201).json({ token: signToken(userId) });
+  res.status(201).json(await issueTokens(userId));
 });
 
 router.post("/login", async (req, res) => {
@@ -78,7 +82,18 @@ router.post("/login", async (req, res) => {
     throw new HttpError(401, "Email ou senha incorretos");
   }
 
-  res.json({ token: signToken(user.id) });
+  res.json(await issueTokens(user.id));
+});
+
+router.post("/refresh", async (req, res) => {
+  const input = refreshSchema.parse(req.body);
+  res.json(await rotateRefreshToken(input.refreshToken));
+});
+
+router.post("/logout", async (req, res) => {
+  const input = refreshSchema.parse(req.body);
+  await revokeRefreshToken(input.refreshToken);
+  res.status(204).end();
 });
 
 router.get("/me", requireAuth, async (req, res) => {
