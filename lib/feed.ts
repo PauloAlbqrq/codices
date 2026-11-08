@@ -1,6 +1,7 @@
 import { and, desc, eq, inArray, isNull, sql } from "drizzle-orm";
 import { db } from "@/db/client";
 import {
+  follows,
   postReactionSummary,
   postReactions,
   posts,
@@ -35,6 +36,25 @@ export function decodeCursor(cursor: string): { createdAt: string; id: string } 
 export async function getFeed({ viewerId, handle, cursor, limit }: FeedOptions) {
   const conditions = [isNull(posts.deletedAt)];
   if (handle) conditions.push(eq(profiles.handle, handle));
+
+  // Feed personalizado (apenas para o feed global, sem `handle`): usuário
+  // logado que segue alguém vê só posts de quem segue + os próprios posts.
+  // Sem usuário logado ou sem follows, o feed mostra todos os posts.
+  if (!handle && viewerId) {
+    const followed = await db
+      .select({ followingId: follows.followingId })
+      .from(follows)
+      .where(eq(follows.followerId, viewerId));
+    if (followed.length > 0) {
+      conditions.push(
+        inArray(
+          posts.authorId,
+          followed.map((row) => row.followingId).concat(viewerId),
+        ),
+      );
+    }
+  }
+
   if (cursor) {
     const { createdAt, id } = decodeCursor(cursor);
     conditions.push(

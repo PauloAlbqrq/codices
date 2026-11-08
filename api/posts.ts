@@ -67,7 +67,6 @@ router.post("/", requireAuth, async (req, res) => {
 router.get("/", optionalAuth, async (req, res) => {
   const query = z
     .object({
-      handle: z.string().optional(),
       limit: z.coerce.number().int().min(1).max(MAX_FEED_LIMIT).default(DEFAULT_FEED_LIMIT),
       cursor: z.string().optional(),
     })
@@ -75,7 +74,6 @@ router.get("/", optionalAuth, async (req, res) => {
 
   const feed = await getFeed({
     viewerId: req.userId,
-    handle: query.handle,
     cursor: query.cursor,
     limit: query.limit,
   });
