@@ -1,13 +1,24 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Header from "../Header/Header";
 import { Button } from "../ui/button";
 import GradientPicker from "../ui/gradient-picker";
 import IconWrapper from "../IconWrapper/IconWrapper";
 import useUserStore from "@/storage/userStore";
+import { api } from "@/lib/apiFetch";
 
 
 export default function HomeFeed() {
   const token = useUserStore((state) => state.accessToken);
+
+
+  useEffect(() => {
+    async function fetchPost() {
+      const postRequest = await api.get("/posts");
+      console.log((postRequest.data))
+    }
+    void fetchPost()
+  }, [])
+
   return (
     <div className="flex flex-col justify-center items-center flex-grow">
       <Header />

@@ -175,7 +175,7 @@ const REFRESH_COOKIE_OPTIONS = {
   secure:
     process.env.COOKIE_SECURE === "true" ||
     process.env.NODE_ENV === "production",
-  path: "/api",
+  path: "/api/auth/refresh",
   maxAge: REFRESH_TOKEN_TTL_MS,
 };
 

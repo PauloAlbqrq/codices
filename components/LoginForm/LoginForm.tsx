@@ -36,7 +36,7 @@ export default function LoginForm() {
     });
     console.log(tokenRequest.data);
     setAccessToken(tokenRequest.data.accessToken)
-    if (accessToken) router.push('/');
+    if (tokenRequest.status === 200) router.push('/');
   }
   return (
     <Card className="my-auto mx-auto w-full max-w-sm">
@@ -64,7 +64,7 @@ export default function LoginForm() {
             </div>
             <div className="grid gap-2">
               <div className="flex items-center">
-                <Label htmlFor="password">Password</Label>
+                <Label htmlFor="password">Senha</Label>
               </div>
               <Input id="password" name="password" type="password" required />
             </div>

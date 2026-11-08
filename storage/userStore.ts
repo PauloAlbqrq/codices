@@ -5,7 +5,7 @@ type UserStoreAttributes = {
 };
 
 type UserStoreActions = {
-  setAccessToken: (token: string) => void;
+  setAccessToken: (token: string | null) => void;
 };
 
 type UserStoreType = UserStoreAttributes & UserStoreActions;
