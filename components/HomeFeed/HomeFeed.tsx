@@ -13,12 +13,14 @@ export default function HomeFeed() {
   const { posts, setPosts } = usePostDisplayStore();
   const { accessToken } = useUserStore();
   useEffect(() => {
-    if (!accessToken) return
+    const controller = new AbortController();
     async function fetchPost() {
-      const postRequest = await api.get("/posts");
+      const postRequest = await api.get("/posts", { signal: controller.signal, });
       setPosts(postRequest.data.posts)
     }
     void fetchPost()
+
+    return () => { controller.abort() }
   }, [accessToken])
 
   return (
@@ -34,8 +36,8 @@ export default function HomeFeed() {
               <p>@{posts[currentPostCount]?.author.handle} - {posts[currentPostCount]?.createdAt}</p>
             </div>
           </div>
-          <div className="bg-red-500 h-120 max-w-200 p-4">
-            <p className="text-white text-justify text-xl">
+          <div className="bg-red-500 h-120 max-w-200 p-4 overflow-y-scroll">
+            <p className="wrap-anywhere text-white text-justify text-xl">
               {posts[currentPostCount]?.content || "aaa"}
             </p>
           </div>
