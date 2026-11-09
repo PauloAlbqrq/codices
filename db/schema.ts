@@ -15,6 +15,7 @@ import {
   uuid,
 } from "drizzle-orm/pg-core";
 import type { Background, Paint } from "@/types/Paint";
+import { iconStyles } from "@/types/IconType";
 
 export const reactionTypes = [
   "love",
@@ -28,7 +29,7 @@ export const reactionTypes = [
 export type ReactionType = (typeof reactionTypes)[number];
 export const reactionTypeEnum = pgEnum("reaction_type", reactionTypes);
 
-export const notificationTypes = ["follow", "reaction", "mention", "system"] as const;
+export const notificationTypes = ["follow", "reaction", "comment", "mention", "system"] as const;
 export type NotificationType = (typeof notificationTypes)[number];
 export const notificationTypeEnum = pgEnum("notification_type", notificationTypes);
 
@@ -39,6 +40,9 @@ export const borderRadiusChoiceEnum = pgEnum("border_radius_choice", borderRadiu
 export const fontChoices = ["default", "serif", "monospace", "rounded", "elegant"] as const;
 export type FontChoice = (typeof fontChoices)[number];
 export const fontChoiceEnum = pgEnum("font_choice", fontChoices);
+
+export type IconStyle = (typeof iconStyles)[number];
+export const iconStyleEnum = pgEnum("icon_style", iconStyles);
 
 const createdAt = timestamp("created_at", { withTimezone: true }).defaultNow().notNull();
 const updatedAt = timestamp("updated_at", { withTimezone: true }).defaultNow().notNull();
@@ -109,6 +113,7 @@ export const profileStyles = pgTable(
       .default({ type: "color", value: "#E5E7EB" }),
     borderRadius: borderRadiusChoiceEnum("border_radius").default("soft").notNull(),
     fontChoice: fontChoiceEnum("font_choice").default("default").notNull(),
+    iconStyle: iconStyleEnum("icon_style").default("haiku").notNull(),
     updatedAt,
   },
 );
@@ -208,6 +213,36 @@ export const postReactions = pgTable(
     primaryKey({ columns: [t.postId, t.userId] }),
     index("idx_reactions_post").on(t.postId),
     index("idx_reactions_user").on(t.userId, sql`${t.createdAt} desc`),
+  ],
+);
+
+// Comentários em posts: texto puro, um nível só, sem reações.
+export const comments = pgTable(
+  "comments",
+  {
+    id: uuid("id").defaultRandom().primaryKey(),
+    postId: uuid("post_id")
+      .notNull()
+      .references(() => posts.id, { onDelete: "cascade" }),
+    authorId: uuid("author_id")
+      .notNull()
+      .references(() => users.id, { onDelete: "cascade" }),
+    content: text("content").notNull(),
+    createdAt,
+    updatedAt,
+    deletedAt: timestamp("deleted_at", { withTimezone: true }),
+  },
+  (t) => [
+    check(
+      "comments_content_length",
+      sql`char_length(${t.content}) >= 1 and char_length(${t.content}) <= 500`,
+    ),
+    index("idx_comments_post_chronological")
+      .on(t.postId, sql`${t.createdAt} asc`, sql`${t.id} asc`)
+      .where(sql`${t.deletedAt} is null`),
+    index("idx_comments_author_chronological")
+      .on(t.authorId, sql`${t.createdAt} desc`)
+      .where(sql`${t.deletedAt} is null`),
   ],
 );
 

@@ -144,6 +144,7 @@ router.get("/me", requireAuth, async (req, res) => {
         borderColor: profileStyles.borderColor,
         borderRadius: profileStyles.borderRadius,
         fontChoice: profileStyles.fontChoice,
+        iconStyle: profileStyles.iconStyle,
       },
     })
     .from(users)

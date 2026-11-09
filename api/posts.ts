@@ -28,7 +28,7 @@ const reactionSchema = z.object({
   reaction: z.enum(reactionTypes),
 });
 
-async function getVisiblePost(postId: string) {
+export async function getVisiblePost(postId: string) {
   const [post] = await db
     .select({ id: posts.id, authorId: posts.authorId, deletedAt: posts.deletedAt })
     .from(posts)

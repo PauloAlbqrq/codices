@@ -1,5 +1,6 @@
 import { json, Router } from "express";
 import authRouter from "./auth";
+import { commentsRouter, postCommentsRouter } from "./comments";
 import handlesRouter from "./handles";
 import notificationsRouter from "./notifications";
 import postsRouter from "./posts";
@@ -19,6 +20,8 @@ api.use("/auth", authRouter);
 api.use("/me", meRouter);
 api.use("/profiles", profilesRouter);
 api.use("/posts", postsRouter);
+api.use("/posts", postCommentsRouter);
+api.use("/comments", commentsRouter);
 api.use("/notifications", notificationsRouter);
 api.use("/handles", handlesRouter);
 

@@ -16,6 +16,7 @@ import {
   httpUrlSchema,
   paintSchema,
 } from "@/lib/paint";
+import { iconStyles } from "@/types/IconType";
 
 const router = Router();
 router.use(requireAuth);
@@ -66,6 +67,7 @@ const stylesUpdateSchema = z
     borderColor: paintSchema.optional(),
     borderRadius: z.enum(borderRadiusChoices).optional(),
     fontChoice: z.enum(fontChoices).optional(),
+    iconStyle: z.enum(iconStyles).optional(),
   })
   .refine((value) => Object.keys(value).length > 0, "Nenhum campo para atualizar");
 
@@ -86,6 +88,7 @@ router.patch("/styles", async (req, res) => {
       borderColor: profileStyles.borderColor,
       borderRadius: profileStyles.borderRadius,
       fontChoice: profileStyles.fontChoice,
+      iconStyle: profileStyles.iconStyle,
     });
 
   if (!updated) throw new HttpError(404, "Estilos não encontrados");
