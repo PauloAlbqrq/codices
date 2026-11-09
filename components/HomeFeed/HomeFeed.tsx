@@ -5,41 +5,42 @@ import GradientPicker from "../ui/gradient-picker";
 import IconWrapper from "../IconWrapper/IconWrapper";
 import useUserStore from "@/storage/userStore";
 import { api } from "@/lib/apiFetch";
+import usePostDisplayStore from "@/storage/postDisplayStore";
 
 
 export default function HomeFeed() {
-  const token = useUserStore((state) => state.accessToken);
-
-
+  const [currentPostCount, setCurrentPostCount] = useState(0)
+  const { posts, setPosts } = usePostDisplayStore();
+  const { accessToken } = useUserStore();
   useEffect(() => {
+    if (!accessToken) return
     async function fetchPost() {
       const postRequest = await api.get("/posts");
-      console.log((postRequest.data))
+      setPosts(postRequest.data.posts)
     }
     void fetchPost()
-  }, [])
+  }, [accessToken])
 
   return (
     <div className="flex flex-col justify-center items-center flex-grow">
       <Header />
-      <div className="flex justify-center items-center">
-        <Button size="icon-lg"  ><IconWrapper icon={"left_arrow"} /></Button>
-        <div className="max-w-200 m-4">
+      <div className="flex w-full justify-center items-center">
+        <Button size="icon-lg" onClick={() => { setCurrentPostCount(currentPostCount - 1) }} ><IconWrapper icon={"left_arrow"} /></Button>
+        <div className="max-w-200 w-full m-4">
           <div className="flex items-center mb-4">
             <div className="h-14 w-14 bg-green-500 rounded-full" />
             <div className="items-center ml-2">
-              <b>tdydtyst</b>
-              <p>@fgdfgdf - 20/11/2026 23:59</p>
+              <b>{posts[currentPostCount]?.author.displayName}</b>
+              <p>@{posts[currentPostCount]?.author.handle} - {posts[currentPostCount]?.createdAt}</p>
             </div>
           </div>
           <div className="bg-red-500 h-120 max-w-200 p-4">
             <p className="text-white text-justify text-xl">
-              vvhbfbvhfuhvufihuvh ifvfduhvufdhv hvfuhdfuvhuf fvfvbefbfvubfevi
-              fvdifvbuifhvuhe dfbvhhb
+              {posts[currentPostCount]?.content || "aaa"}
             </p>
           </div>
         </div>
-        <Button size="icon-lg" ><IconWrapper icon={"right_arrow"} /></Button>
+        <Button size="icon-lg" onClick={() => { setCurrentPostCount(currentPostCount + 1) }}><IconWrapper icon={"right_arrow"} /></Button>
       </div>
       <div className="flex justify-around items-center w-120 mx-auto mt-4">
         <Button size="icon" title="Amor" >❤️</Button>

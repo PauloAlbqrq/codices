@@ -10,9 +10,12 @@ type UserStoreActions = {
 
 type UserStoreType = UserStoreAttributes & UserStoreActions;
 
-const useUserStore = create<UserStoreType>((set) => ({
-  accessToken: null,
-  setAccessToken: (token) => set((state) => ({ ...state, accessToken: token })),
-}));
+const useUserStore = create<UserStoreType>(
+  (set: (arg0: (state: any) => any) => any) => ({
+    accessToken: null,
+    setAccessToken: (token: any) =>
+      set((state: any) => ({ ...state, accessToken: token })),
+  }),
+);
 
 export default useUserStore;

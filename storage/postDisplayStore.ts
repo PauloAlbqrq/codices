@@ -1,28 +1,32 @@
 import { create } from "zustand";
-import IconType from "@/types/IconType";
 
-type PostDisplayStoreAttributes = {
+export type Post = {
   id: string;
-  author: string;
   content: string;
   createdAt: string;
   updatedAt: string;
+  author: {
+    handle: string;
+    displayName: string;
+    avatarUrl: string | null;
+  };
+  summary: {
+    positive: number;
+    neutral: number;
+    negative: number;
+    total: number;
+  };
+  myReaction: string | null;
 };
 
-type PostDisplayStoreActions = {
-  setPost: (post: {}) => void;
+type PostDisplayStore = {
+  posts: Post[];
+  setPosts: (posts: Post[]) => void;
 };
 
-type PostDisplayStoreType = PostDisplayStoreAttributes &
-  PostDisplayStoreActions;
-
-const useUiStore = create<PostDisplayStoreType>((set) => ({
-  id: "",
-  author: "",
-  content: "",
-  createdAt: "",
-  updatedAt: "",
-  setPost: (post) => set((state) => ({ ...state })),
+const usePostDisplayStore = create<PostDisplayStore>((set) => ({
+  posts: [],
+  setPosts: (posts) => set({ posts }),
 }));
 
-export default useUiStore;
+export default usePostDisplayStore;
