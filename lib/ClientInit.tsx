@@ -4,10 +4,11 @@ import { api } from "./apiFetch";
 import { useEffect } from "react";
 
 export default function ClientInit() {
-  const { setAccessToken } = useUserStore();
+  const { setAccessToken, accessToken } = useUserStore();
   useEffect(() => {
     const controller = new AbortController();
     async function fetchAccessToken() {
+      if (accessToken) return;
       const fetchedAcessToken = (await api.post("/auth/refresh", { signal: controller.signal, })).data.accessToken;
       setAccessToken(fetchedAcessToken);
     }

@@ -1,15 +1,15 @@
 import { useEffect, useState } from "react";
 import Header from "../Header/Header";
 import { Button } from "../ui/button";
-import GradientPicker from "../ui/gradient-picker";
 import IconWrapper from "../IconWrapper/IconWrapper";
 import useUserStore from "@/storage/userStore";
 import { api } from "@/lib/apiFetch";
 import usePostDisplayStore from "@/storage/postDisplayStore";
-
+import Image from 'next/image';
+import CommentSection from "../CommentSection/CommentSection";
 
 export default function HomeFeed() {
-  const [currentPostCount, setCurrentPostCount] = useState(0)
+  const { currentPostCount, setCurrentPostCount } = usePostDisplayStore();
   const { posts, setPosts } = usePostDisplayStore();
   const { accessToken } = useUserStore();
   useEffect(() => {
@@ -30,7 +30,9 @@ export default function HomeFeed() {
         <Button size="icon-lg" onClick={() => { setCurrentPostCount(currentPostCount - 1) }} ><IconWrapper icon={"left_arrow"} /></Button>
         <div className="max-w-200 w-full m-4">
           <div className="flex items-center mb-4">
-            <div className="h-14 w-14 bg-green-500 rounded-full" />
+            {/* <div className="h-14 w-14 bg-green-500 rounded-full"> */}
+            <Image className="h-14 w-14 bg-green-500 rounded-full" alt="aaa" width={100} height={100} src={posts[currentPostCount]?.author.avatarUrl as string} />
+            {/* </div> */}
             <div className="items-center ml-2">
               <b>{posts[currentPostCount]?.author.displayName}</b>
               <p>@{posts[currentPostCount]?.author.handle} - {posts[currentPostCount]?.createdAt}</p>
@@ -52,7 +54,7 @@ export default function HomeFeed() {
         <Button size="icon" title="Analítico" >🧐</Button>
         <Button size="icon" title="Desaprovação" >👎</Button>
         <Button size="icon" title="Triste" >😢</Button>
-        <Button size="lg" ><IconWrapper icon="comment" />Comentários</Button>
+        <CommentSection />
       </div>
     </div>
   );

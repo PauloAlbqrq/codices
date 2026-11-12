@@ -9,6 +9,9 @@ const nextConfig: NextConfig = {
   },
   cacheComponents: true,
   partialPrefetching: true,
+  images: {
+    remotePatterns: [new URL("https://picsum.photos/**")],
+  },
   turbopack: {
     rules: {
       "*.css": {
