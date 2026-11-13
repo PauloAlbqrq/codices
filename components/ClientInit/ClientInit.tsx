@@ -1,6 +1,6 @@
 "use client"
 import useUserStore from "@/storage/userStore";
-import { api } from "./apiFetch";
+import { api } from "../../lib/apiFetch";
 import { useEffect } from "react";
 
 export default function ClientInit() {
