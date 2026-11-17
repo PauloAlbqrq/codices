@@ -24,6 +24,11 @@ const index = {
     pixelitos: "/pixelitos/16/apps/system-users.png",
     tabler: "/tabler/filled/user.svg",
   },
+  send_comment: {
+    haiku: "/haiku/svg/telegram.svg",
+    pixelitos: "/pixelitos/16/apps/telegram.png",
+    tabler: "/tabler/filled/send.svg",
+  },
 };
 
 export default index;

@@ -1,20 +1,41 @@
 "use client"
-import useUserStore from "@/storage/userStore";
+import useUserStore, { type UserProfile } from "@/storage/userStore";
 import { api } from "../../lib/apiFetch";
 import { useEffect } from "react";
 
+type AuthMeResponse = {
+  user: { id: string };
+  profile: UserProfile;
+};
+
 export default function ClientInit() {
-  const { setAccessToken, accessToken } = useUserStore();
   useEffect(() => {
     const controller = new AbortController();
-    async function fetchAccessToken() {
-      if (accessToken) return;
-      const fetchedAcessToken = (await api.post("/auth/refresh", { signal: controller.signal, })).data.accessToken;
-      setAccessToken(fetchedAcessToken);
-    }
-    void fetchAccessToken()
+    async function initializeUser() {
+      const { accessToken, setAccessToken, setUserId, setProfile } =
+        useUserStore.getState();
 
-    return () => { controller.abort() }
+      if (!accessToken) {
+        const { data } = await api.post<{ accessToken: string }>(
+          "/auth/refresh",
+          undefined,
+          { signal: controller.signal },
+        );
+        setAccessToken(data.accessToken);
+      }
+
+      const { data } = await api.get<AuthMeResponse>("/auth/me", {
+        signal: controller.signal,
+      });
+      setUserId(data.user.id);
+      setProfile(data.profile);
+    }
+
+    void initializeUser();
+
+    return () => {
+      controller.abort();
+    };
   }, [])
 
   return <></>
