@@ -2,11 +2,13 @@
 
 import HomeHeader from "@/components/HomeHeader/HomeHeader";
 import PostsFeed from "@/components/PostsFeed/PostsFeed";
+import UserPage from "@/components/UserPage/UserPage";
 import { api } from "@/lib/apiFetch";
 import usePostDisplayStore from "@/storage/postDisplayStore";
 import useUserStore from "@/storage/userStore";
+import { UserProfileData } from "@/types/Profile";
 import { useParams } from "next/navigation";
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 
 export default function Page({
     params,
@@ -16,19 +18,20 @@ export default function Page({
     const { handle } = useParams()
     const { setPosts, setCurrentPostCount } = usePostDisplayStore();
     const { accessToken } = useUserStore();
+    const [profileData, setProfileData] = useState<UserProfileData | null>(null);
     useEffect(() => {
         const controller = new AbortController();
-        async function fetchPost() {
+        async function fetchProfile() {
             const profileRequest = await api.get(`/profiles/${handle}`, { signal: controller.signal, });
-            setPosts(postRequest.data.posts)
+            setProfileData(profileRequest.data);
         }
-        void fetchPost()
-        setCurrentPostCount(0)
+        void fetchProfile();
 
         return () => { controller.abort() }
     }, [accessToken])
 
-    return <div className="flex flex-col justify-center items-center flex-grow">
+    return <div className="flex flex-col grow">
         <HomeHeader />
+        <UserPage profileData={profileData} />
     </div>;
 }
