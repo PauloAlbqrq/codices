@@ -118,6 +118,26 @@ export const profileStyles = pgTable(
   },
 );
 
+// Imagens enviadas pelos usuários (avatar, banner, background). O arquivo fica
+// em disco (UPLOAD_DIR); a tabela guarda metadados e o dono.
+export const images = pgTable(
+  "images",
+  {
+    id: uuid("id").defaultRandom().primaryKey(),
+    userId: uuid("user_id")
+      .notNull()
+      .references(() => users.id, { onDelete: "cascade" }),
+    filename: text("filename").notNull().unique(),
+    originalName: text("original_name"),
+    mimeType: text("mime_type").notNull(),
+    sizeBytes: integer("size_bytes").notNull(),
+    createdAt,
+  },
+  (t) => [
+    index("idx_images_user_chronological").on(t.userId, sql`${t.createdAt} desc`),
+  ],
+);
+
 export const retiredHandles = pgTable(
   "retired_handles",
   {

@@ -40,6 +40,23 @@ export function errorHandler(
     return res.status(400).json({ error: "JSON inválido" });
   }
 
+  // Body maior que o limite do parser (ex.: JSON > 1 MB)
+  if ((err as { status?: number }).status === 413) {
+    return res.status(413).json({ error: "Conteúdo excede o tamanho máximo permitido" });
+  }
+
+  // Erros do multer (upload de imagens)
+  const multerErr = err as { name?: string; code?: string };
+  if (multerErr.name === "MulterError") {
+    if (multerErr.code === "LIMIT_FILE_SIZE") {
+      return res.status(413).json({ error: "Imagem excede o tamanho máximo permitido" });
+    }
+    if (multerErr.code === "LIMIT_FILE_COUNT") {
+      return res.status(400).json({ error: "Envie apenas uma imagem por upload" });
+    }
+    return res.status(400).json({ error: "Upload inválido" });
+  }
+
   const pgError = err as { code?: string; constraint?: string; message?: string };
   if (pgError.code === "23505") {
     const message =
