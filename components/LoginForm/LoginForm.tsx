@@ -1,5 +1,11 @@
-import { Input } from "../ui/input";
-import { api } from "../../lib/apiFetch";
+"use client"
+
+import { useState } from "react";
+import Link from "next/link";
+import { useRouter } from "next/navigation";
+
+import { api } from "@/lib/apiFetch";
+import { getApiErrorMessage } from "@/lib/apiErrors";
 import {
   Card,
   CardAction,
@@ -9,35 +15,62 @@ import {
   CardHeader,
   CardTitle,
 } from "@/components/ui/card";
-import {
-  Field,
-  FieldDescription,
-  FieldError,
-  FieldGroup,
-  FieldLabel,
-  FieldContent,
-} from "@/components/ui/field";
-import { Button } from "@/components/ui/button";
-import { Label } from "../ui/label";
-import useUserStore from "@/storage/userStore";
-import { useRouter } from "next/navigation";
+import { FieldError } from "@/components/ui/field";
+import { Button, buttonVariants } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
+import { Label } from "@/components/ui/label";
+import useUserStore, { type UserProfile } from "@/storage/userStore";
+
+type AuthMeResponse = {
+  user: { id: string };
+  profile: UserProfile;
+};
 
 export default function LoginForm() {
   const router = useRouter();
   const setAccessToken = useUserStore((state) => state.setAccessToken);
-  const accessToken = useUserStore((state) => state.accessToken);
-  async function handleLogin(e: React.SubmitEvent) {
-    e.preventDefault();
-    const formData = new FormData(e.target);
-    console.log(formData);
-    const tokenRequest = await api.post("/auth/login", {
-      email: formData.get("email"),
-      password: formData.get("password"),
-    });
-    console.log(tokenRequest.data);
-    setAccessToken(tokenRequest.data.accessToken)
-    if (tokenRequest.status === 200) router.push('/');
+  const setUserId = useUserStore((state) => state.setUserId);
+  const setProfile = useUserStore((state) => state.setProfile);
+  const [error, setError] = useState<string | null>(null);
+  const [isSubmitting, setIsSubmitting] = useState(false);
+
+  async function handleLogin(event: React.FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    if (isSubmitting) {
+      return;
+    }
+
+    setError(null);
+    setIsSubmitting(true);
+
+    const formData = new FormData(event.currentTarget);
+
+    try {
+      const tokenRequest = await api.post<{ accessToken: string }>("/auth/login", {
+        email: formData.get("email"),
+        password: formData.get("password"),
+      });
+
+      setAccessToken(tokenRequest.data.accessToken);
+
+      // Melhor esforço: preenche o perfil no store (ClientInit só roda no
+      // primeiro mount do layout, então não rodaria após o login).
+      try {
+        const { data } = await api.get<AuthMeResponse>("/auth/me");
+        setUserId(data.user.id);
+        setProfile(data.profile);
+      } catch {
+        // O token já foi salvo; a sessão segue válida.
+      }
+
+      router.push("/");
+    } catch (requestError) {
+      setError(getApiErrorMessage(requestError));
+    } finally {
+      setIsSubmitting(false);
+    }
   }
+
   return (
     <Card className="my-auto mx-auto w-full max-w-sm">
       <CardHeader>
@@ -46,7 +79,9 @@ export default function LoginForm() {
           Insira seus dados abaixo para entrar na sua conta
         </CardDescription>
         <CardAction>
-          <Button variant="link">Registrar</Button>
+          <Link href="/register" className={buttonVariants({ variant: "link" })}>
+            Registrar
+          </Link>
         </CardAction>
       </CardHeader>
       <CardContent>
@@ -59,21 +94,36 @@ export default function LoginForm() {
                 name="email"
                 type="email"
                 placeholder="email@example.com"
+                autoComplete="email"
+                aria-invalid={Boolean(error)}
                 required
               />
             </div>
             <div className="grid gap-2">
-              <div className="flex items-center">
-                <Label htmlFor="password">Senha</Label>
-              </div>
-              <Input id="password" name="password" type="password" required />
+              <Label htmlFor="password">Senha</Label>
+              <Input
+                id="password"
+                name="password"
+                type="password"
+                autoComplete="current-password"
+                aria-invalid={Boolean(error)}
+                required
+              />
             </div>
+            {error && (
+              <FieldError className="text-center">{error}</FieldError>
+            )}
           </div>
         </form>
       </CardContent>
       <CardFooter className="flex-col gap-2">
-        <Button form="loginForm" type="submit" className="w-full">
-          Login
+        <Button
+          form="loginForm"
+          type="submit"
+          className="w-full"
+          disabled={isSubmitting}
+        >
+          {isSubmitting ? "Entrando..." : "Login"}
         </Button>
       </CardFooter>
     </Card>

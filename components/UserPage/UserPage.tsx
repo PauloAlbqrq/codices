@@ -1,4 +1,3 @@
-import Image from "next/image"
 import { UserProfileData } from "@/types/Profile"
 import { profile } from "node:console";
 import { Button } from "../ui/button";
@@ -31,9 +30,9 @@ export default function UserPage({ profileData }: UserPageType) {
     }, [profileData])
     return (
         <div style={{ background: backgroundToCss(profileData?.styles.background || { type: "color", value: "#FFFFFF" }) }} className={"flex flex-col min-h-dvh"}>
-            <Image className="bg-green-500 object-cover w-full h-100" width={200} height={200} src={profileData?.bannerUrl || "https://picsum.photos/id/237/200/300"} alt="" />
+            <img className="bg-green-500 object-cover w-full h-100" src={profileData?.bannerUrl || "https://picsum.photos/id/237/200/300"} alt="" />
             <div className="items-end flex flex-row ml-4 -mt-25">
-                <Image className="bg-green-500 rounded-full object-cover w-50 h-50" width={200} height={200} src={profileData?.avatarUrl || "https://picsum.photos/id/237/200/300"} alt="" />
+                <img className="bg-green-500 rounded-full object-cover w-50 h-50" src={profileData?.avatarUrl || "https://picsum.photos/id/237/200/300"} alt="" />
                 <div className="ml-2 text-3xl">
                     <div><b>{profileData?.displayName}</b></div>
                     <div>@{profileData?.handle} <Button onClick={follow} className="text-xl">{profileData?.isFollowing ? "Seguindo" : "Seguir"}</Button></div>

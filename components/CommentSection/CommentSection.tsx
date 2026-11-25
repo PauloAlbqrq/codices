@@ -5,7 +5,6 @@ import { Drawer, DrawerClose, DrawerContent, DrawerDescription, DrawerFooter, Dr
 import { api } from "@/lib/apiFetch";
 import usePostDisplayStore from "@/storage/postDisplayStore";
 import { Card, CardAction, CardDescription, CardHeader, CardTitle } from "../ui/card";
-import Image from 'next/image';
 import { Input } from "../ui/input";
 import useUserStore from "@/storage/userStore";
 
@@ -18,7 +17,7 @@ type CommentCardType = {
 function CommentCard({ authorDisplayName, authorAvatar, content }: CommentCardType) {
     return (<Card className="min-h-25">
         <CardHeader>
-            <CardTitle className="flex items-center"><Image className="h-8 w-8 bg-green-500 rounded-full mr-1.5" alt="aaa" width={100} height={100} src={authorAvatar} />{authorDisplayName}</CardTitle>
+            <CardTitle className="flex items-center"><img className="h-8 w-8 bg-green-500 rounded-full object-cover mr-1.5" alt="Avatar" src={authorAvatar || "https://picsum.photos/id/237/200/300"} />{authorDisplayName}</CardTitle>
             {content}
         </CardHeader>
     </Card>)
@@ -41,7 +40,7 @@ export default function CommentSection() {
             <div className="overflow-y-scroll"><Card>
                 {/* ########### v caixa de digitar comentário v ###########*/}
                 <CardHeader>
-                    <CardTitle className="flex items-center"><Image className="h-8 w-8 bg-green-500 rounded-full mr-1.5" alt="aaa" width={100} height={100} src={profile?.avatarUrl || "https://picsum.photos/id/237/200/300"} />{profile?.displayName}</CardTitle>
+                    <CardTitle className="flex items-center"><img className="h-8 w-8 bg-green-500 rounded-full object-cover mr-1.5" alt="Seu avatar" src={profile?.avatarUrl || "https://picsum.photos/id/237/200/300"} />{profile?.displayName}</CardTitle>
                     <div className="flex gap-1"><Input
                         id="comment"
                         name="comment"

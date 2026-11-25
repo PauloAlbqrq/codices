@@ -5,7 +5,6 @@ import IconWrapper from "../IconWrapper/IconWrapper";
 import useUserStore from "@/storage/userStore";
 import { api } from "@/lib/apiFetch";
 import usePostDisplayStore from "@/storage/postDisplayStore";
-import Image from 'next/image';
 import CommentSection from "../CommentSection/CommentSection";
 import Link from "next/link";
 
@@ -24,7 +23,7 @@ export default function PostsFeed() {
           <div className="flex items-center mb-4">
             {/* <div className="h-14 w-14 bg-green-500 rounded-full"> */}
             <Link href={`/${authorHandle}/`}>
-              <Image className="h-14 w-14 bg-green-500 rounded-full" alt="aaa" width={100} height={100} src={posts[currentPostCount]?.author.avatarUrl as string} />
+              <img className="h-14 w-14 bg-green-500 rounded-full object-cover" alt="Avatar do autor" src={posts[currentPostCount]?.author.avatarUrl || "https://picsum.photos/id/237/200/300"} />
             </Link>
             {/* </div> */}
             <div className="items-center ml-2">
