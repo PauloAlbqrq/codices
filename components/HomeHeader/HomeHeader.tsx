@@ -2,6 +2,7 @@ import { Button } from "../ui/button";
 import IconWrapper from "../IconWrapper/IconWrapper";
 import useUserStore from "@/storage/userStore";
 import { useRouter } from "next/navigation";
+import Link from "next/link";
 import AttributionDrawer from "../AttributionDrawer/AttributionDrawer";
 
 export default function HomeHeader() {
@@ -21,6 +22,9 @@ export default function HomeHeader() {
     };
 
     return (<div className="p-2 flex gap-2 w-full h-12 absolute top-0 bg-cyan-500 items-center justify-end">
+        <Link href="/" className="mr-auto text-xl font-bold text-white hover:opacity-80">
+            Codices
+        </Link>
         <Button size="icon-lg" >aa</Button>
         <AttributionDrawer />
         {token && <Button onClick={handleNewPostClick} size="lg" ><IconWrapper icon="new_post" />Novo post</Button>}

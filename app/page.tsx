@@ -12,8 +12,12 @@ export default function Home() {
   useEffect(() => {
     const controller = new AbortController();
     async function fetchPost() {
-      const postRequest = await api.get("/posts", { signal: controller.signal, });
-      setPosts(postRequest.data.posts)
+      try {
+        const postRequest = await api.get("/posts", { signal: controller.signal, });
+        setPosts(postRequest.data.posts)
+      } catch {
+        // abort (desmontagem) ou falha de rede: sem ação
+      }
     }
     void fetchPost()
     setCurrentPostCount(0)

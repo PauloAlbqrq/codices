@@ -22,8 +22,12 @@ export default function Page({
     useEffect(() => {
         const controller = new AbortController();
         async function fetchProfile() {
-            const profileRequest = await api.get(`/profiles/${handle}`, { signal: controller.signal, });
-            setProfileData(profileRequest.data);
+            try {
+                const profileRequest = await api.get(`/profiles/${handle}`, { signal: controller.signal, });
+                setProfileData(profileRequest.data);
+            } catch {
+                // abort (desmontagem) ou falha de rede: sem ação
+            }
         }
         void fetchProfile();
 
