@@ -15,20 +15,24 @@ export default function ClientInit() {
       const { accessToken, setAccessToken, setUserId, setProfile } =
         useUserStore.getState();
 
-      if (!accessToken) {
-        const { data } = await api.post<{ accessToken: string }>(
-          "/auth/refresh",
-          undefined,
-          { signal: controller.signal },
-        );
-        setAccessToken(data.accessToken);
-      }
+      try {
+        if (!accessToken) {
+          const { data } = await api.post<{ accessToken: string }>(
+            "/auth/refresh",
+            undefined,
+            { signal: controller.signal },
+          );
+          setAccessToken(data.accessToken);
+        }
 
-      const { data } = await api.get<AuthMeResponse>("/auth/me", {
-        signal: controller.signal,
-      });
-      setUserId(data.user.id);
-      setProfile(data.profile);
+        const { data } = await api.get<AuthMeResponse>("/auth/me", {
+          signal: controller.signal,
+        });
+        setUserId(data.user.id);
+        setProfile(data.profile);
+      } catch {
+        // usuário deslogado (sem cookie) ou abort na desmontagem: sem ação
+      }
     }
 
     void initializeUser();

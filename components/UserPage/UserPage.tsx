@@ -5,8 +5,9 @@ import { useEffect, useState } from "react";
 import { api } from "@/lib/apiFetch";
 import { getApiErrorMessage } from "@/lib/apiErrors";
 import { formatJoinedDate } from "@/lib/date";
-import { backgroundToCss, paintToCss } from "@/lib/paint";
+import { useProfileTheme } from "@/lib/useProfileTheme";
 import { Button } from "../ui/button";
+import { Card } from "../ui/card";
 import { Drawer, DrawerContent, DrawerHeader, DrawerTitle, DrawerTrigger } from "../ui/drawer";
 import { FieldError } from "../ui/field";
 import useUserStore from "@/storage/userStore";
@@ -31,6 +32,7 @@ type LatestPost = {
 export default function UserPage({ profileData }: UserPageType) {
     const router = useRouter();
     const userId = useUserStore((state) => state.userId);
+    const theme = useProfileTheme();
     const [latestPost, setLatestPost] = useState<LatestPost | null>(null);
     const [isFollowing, setIsFollowing] = useState(false);
     const [isTogglingFollow, setIsTogglingFollow] = useState(false);
@@ -117,7 +119,14 @@ export default function UserPage({ profileData }: UserPageType) {
     }
 
     return (
-        <div style={{ background: backgroundToCss(profileData?.styles.background || { type: "color", value: "#FFFFFF" }) }} className={"flex flex-col min-h-dvh"}>
+        <div
+            className="flex flex-col min-h-dvh"
+            style={{
+                ...theme.backgroundStyle,
+                color: theme.textColor,
+                fontFamily: theme.fontFamily,
+            }}
+        >
             <img className="bg-green-500 object-cover w-full h-100" src={profileData?.bannerUrl || PLACEHOLDER_AVATAR} alt="" />
             <div className="items-end flex flex-row ml-4 -mt-25">
                 <img className="bg-green-500 rounded-full object-cover w-50 h-50" src={profileData?.avatarUrl || PLACEHOLDER_AVATAR} alt="" />
@@ -126,7 +135,11 @@ export default function UserPage({ profileData }: UserPageType) {
                     <div className="flex items-center gap-3">
                         <span>@{profileData?.handle}</span>
                         {!isOwnProfile && (
-                            <Button onClick={() => void toggleFollow()} className="text-xl" disabled={isTogglingFollow}>
+                            <Button
+                                onClick={() => void toggleFollow()}
+                                className="text-xl"
+                                disabled={isTogglingFollow}
+                            >
                                 {isTogglingFollow ? "..." : isFollowing ? "Seguindo" : "Seguir"}
                             </Button>
                         )}
@@ -138,7 +151,7 @@ export default function UserPage({ profileData }: UserPageType) {
                 <div>
                     {profileData?.bio}
                 </div>
-                <p className="text-sm text-muted-foreground">Entrou em {formatJoinedDate(profileData?.createdAt)}</p>
+                <p className="text-sm opacity-70">Entrou em {formatJoinedDate(profileData?.createdAt)}</p>
                 <div className="flex gap-2 mt-2">
                     <Drawer swipeDirection="down">
                         <DrawerTrigger onClick={() => void loadList("followers")} render={<Button size="lg" />}>
@@ -188,11 +201,11 @@ export default function UserPage({ profileData }: UserPageType) {
                     </Drawer>
                 </div>
                 <p>Ultimo post de {profileData?.handle}:</p>
-                <div style={{ background: backgroundToCss(profileData?.styles.cardBackground || { type: "color", value: "#FFFFFF" }) }} className="h-70 max-w-150 p-4 overflow-y-scroll">
-                    <p style={{ background: backgroundToCss(profileData?.styles.cardBackground || { type: "color", value: "#FFFFFF" }), color: paintToCss(profileData?.styles.textColor || { type: "color", value: "#000000" }) }} className="wrap-anywhere text-justify">
+                <Card post className="h-70 max-w-150 overflow-y-scroll px-4">
+                    <p className="wrap-anywhere text-justify">
                         {latestPost?.content || "Este perfil ainda não tem posts"}
                     </p>
-                </div>
+                </Card>
                 <Button onClick={() => router.push(`/${profileData?.handle}/posts`)} className="text-xl">Posts</Button>
             </div>
         </div>)

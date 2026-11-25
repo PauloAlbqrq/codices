@@ -48,6 +48,13 @@ export const backgroundSchema = z.discriminatedUnion("type", [
 
 export function paintToCss(paint: Paint): string {
   if (paint.type === "color") return paint.value;
+
+  // Formato legado: degradê guardado como string CSS em `value`, sem `stops`.
+  if (!Array.isArray((paint as { stops?: unknown }).stops)) {
+    const legacyValue = (paint as { value?: unknown }).value;
+    return typeof legacyValue === "string" ? legacyValue : "";
+  }
+
   const stops = paint.stops
     .map((stop) => `${stop.color} ${stop.position}%`)
     .join(", ");

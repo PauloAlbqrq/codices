@@ -1,9 +1,12 @@
-import { Paint } from "./Paint";
+import { Background, Paint } from "./Paint";
 
-export type UserPageStyles = {
-  background: Paint;
-  cardBackground: Paint;
+// Estilo de perfil aplicável a uma interface. `background`/`cardBackground`
+// aceitam imagem além de cor/degradê.
+export type ProfileStyles = {
+  background: Background;
+  cardBackground: Background;
   textColor: Paint;
+  postTextColor: Paint;
   accentColor: Paint;
   buttonColor: Paint;
   buttonTextColor: Paint;
@@ -12,6 +15,8 @@ export type UserPageStyles = {
   fontChoice: string;
   iconStyle: string;
 };
+
+export type UserPageStyles = ProfileStyles;
 
 export type UserProfileData = {
   userId: string;

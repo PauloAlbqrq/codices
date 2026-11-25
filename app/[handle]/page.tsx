@@ -1,22 +1,20 @@
 "use client"
 
 import HomeHeader from "@/components/HomeHeader/HomeHeader";
-import PostsFeed from "@/components/PostsFeed/PostsFeed";
 import UserPage from "@/components/UserPage/UserPage";
 import { api } from "@/lib/apiFetch";
-import usePostDisplayStore from "@/storage/postDisplayStore";
+import useUiStore from "@/storage/uiStore";
 import useUserStore from "@/storage/userStore";
 import { UserProfileData } from "@/types/Profile";
-import { useParams } from "next/navigation";
-import { useEffect, useState } from "react";
+import { useEffect, useState, use } from "react";
+import type IconType from "@/types/IconType";
 
 export default function Page({
     params,
 }: Readonly<{
     params: Promise<{ handle: string }>
 }>) {
-    const { handle } = useParams()
-    const { setPosts, setCurrentPostCount } = usePostDisplayStore();
+    const { handle } = use(params)
     const { accessToken } = useUserStore();
     const [profileData, setProfileData] = useState<UserProfileData | null>(null);
     useEffect(() => {
@@ -25,6 +23,9 @@ export default function Page({
             try {
                 const profileRequest = await api.get(`/profiles/${handle}`, { signal: controller.signal, });
                 setProfileData(profileRequest.data);
+                // A interface segue o estilo do perfil exibido.
+                useUiStore.getState().setProfileStyles(profileRequest.data.styles);
+                useUiStore.getState().setIconTheme(profileRequest.data.styles.iconStyle as IconType);
             } catch {
                 // abort (desmontagem) ou falha de rede: sem ação
             }
@@ -32,7 +33,7 @@ export default function Page({
         void fetchProfile();
 
         return () => { controller.abort() }
-    }, [accessToken])
+    }, [accessToken, handle])
 
     return <div className="flex flex-col grow">
         <HomeHeader />

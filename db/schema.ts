@@ -95,6 +95,10 @@ export const profileStyles = pgTable(
       .$type<Paint>()
       .notNull()
       .default({ type: "color", value: "#111111" }),
+    postTextColor: jsonb("post_text_color")
+      .$type<Paint>()
+      .notNull()
+      .default({ type: "color", value: "#111111" }),
     accentColor: jsonb("accent_color")
       .$type<Paint>()
       .notNull()

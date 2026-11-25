@@ -116,7 +116,7 @@ export default function CreatePostForm() {
         </Button>
         <Button
           type="button"
-          variant="ghost"
+          variant="outline"
           className="w-full"
           disabled={isSubmitting}
           onClick={() => router.back()}

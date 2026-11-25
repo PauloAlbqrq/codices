@@ -134,6 +134,12 @@ export function paintToPickerValue(paint: Paint): string {
     return paint.value;
   }
 
+  // Formato legado: degradê sem `stops` já é uma string CSS pronta.
+  if (!Array.isArray((paint as { stops?: unknown }).stops)) {
+    const legacyValue = (paint as { value?: unknown }).value;
+    return typeof legacyValue === "string" ? legacyValue : "#000000";
+  }
+
   const stops = [...paint.stops]
     .sort((first, second) => first.position - second.position)
     .map((stop) => `${stop.color} ${stop.position}%`)
