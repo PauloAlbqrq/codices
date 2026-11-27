@@ -32,6 +32,7 @@ type MeStyles = {
   cardBackground: Background;
   textColor: Paint;
   postTextColor: Paint;
+  headerColor: Paint;
   accentColor: Paint;
   buttonColor: Paint;
   buttonTextColor: Paint;
@@ -65,6 +66,7 @@ type ProfilePatchResponse = {
 const PAINT_FIELDS = [
   { key: "background", label: "Fundo da página" },
   { key: "cardBackground", label: "Fundo do card" },
+  { key: "headerColor", label: "Cor do header" },
   { key: "textColor", label: "Cor do texto" },
   { key: "postTextColor", label: "Cor do texto do post" },
   { key: "accentColor", label: "Cor de destaque" },
@@ -132,6 +134,7 @@ export default function ProfileEditor() {
   const [paints, setPaints] = useState<PaintValues>({
     background: "#FFFFFF",
     cardBackground: "#FFFFFF",
+    headerColor: "#06B6D4",
     textColor: "#111111",
     postTextColor: "#111111",
     accentColor: "#4F46E5",
@@ -186,6 +189,7 @@ export default function ProfileEditor() {
               : paintToPickerValue(data.styles.cardBackground),
           textColor: paintToPickerValue(data.styles.textColor),
           postTextColor: paintToPickerValue(data.styles.postTextColor),
+          headerColor: paintToPickerValue(data.styles.headerColor),
           accentColor: paintToPickerValue(data.styles.accentColor),
           buttonColor: paintToPickerValue(data.styles.buttonColor),
           buttonTextColor: paintToPickerValue(data.styles.buttonTextColor),
@@ -276,6 +280,7 @@ export default function ProfileEditor() {
             : pickerValueToPaint(paints.cardBackground),
         textColor: pickerValueToPaint(paints.textColor),
         postTextColor: pickerValueToPaint(paints.postTextColor),
+        headerColor: pickerValueToPaint(paints.headerColor),
         accentColor: pickerValueToPaint(paints.accentColor),
         buttonColor: pickerValueToPaint(paints.buttonColor),
         buttonTextColor: pickerValueToPaint(paints.buttonTextColor),
@@ -301,6 +306,7 @@ export default function ProfileEditor() {
           data.cardBackground.type === "image" ? "#FFFFFF" : paintToPickerValue(data.cardBackground),
         textColor: paintToPickerValue(data.textColor),
         postTextColor: paintToPickerValue(data.postTextColor),
+        headerColor: paintToPickerValue(data.headerColor),
         accentColor: paintToPickerValue(data.accentColor),
         buttonColor: paintToPickerValue(data.buttonColor),
         buttonTextColor: paintToPickerValue(data.buttonTextColor),

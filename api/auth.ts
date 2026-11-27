@@ -139,6 +139,7 @@ router.get("/me", requireAuth, async (req, res) => {
         cardBackground: profileStyles.cardBackground,
         textColor: profileStyles.textColor,
         postTextColor: profileStyles.postTextColor,
+        headerColor: profileStyles.headerColor,
         accentColor: profileStyles.accentColor,
         buttonColor: profileStyles.buttonColor,
         buttonTextColor: profileStyles.buttonTextColor,

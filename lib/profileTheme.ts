@@ -32,8 +32,16 @@ const BORDER_RADIUS_CLASS: Record<string, string> = {
   pill: "rounded-full",
 };
 
+// Arredondamento de BOTÕES: "pill" vira pílula.
 export function borderRadiusClass(choice: string): string {
   return BORDER_RADIUS_CLASS[choice] ?? "rounded-none";
+}
+
+// Arredondamento dos DEMAIS elementos (cards etc.): no modo "pill", só os
+// botões ficam em pílula — os demais elementos usam "rounded".
+export function cardRadiusClass(choice: string): string {
+  const effective = choice === "pill" ? "rounded" : choice;
+  return BORDER_RADIUS_CLASS[effective] ?? "rounded-none";
 }
 
 const FONT_FAMILIES: Record<string, string> = {

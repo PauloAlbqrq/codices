@@ -7,6 +7,7 @@ import { backgroundToCss } from "@/lib/paint";
 import type { Background } from "@/types/Paint";
 import {
   borderRadiusClass,
+  cardRadiusClass,
   fontFamilyFor,
   paintToSolidColor,
 } from "@/lib/profileTheme";
@@ -35,11 +36,13 @@ export type ProfileTheme = {
   cardBackgroundStyle?: React.CSSProperties;
   textColor?: string;
   postTextColor?: string;
+  headerBackgroundCss?: string;
   accentColor?: string;
   buttonBackgroundCss?: string;
   buttonTextColor?: string;
   borderColor?: string;
   radiusClass?: string;
+  cardRadiusClass?: string;
   fontFamily?: string;
 };
 
@@ -55,11 +58,13 @@ export function useProfileTheme(): ProfileTheme {
     cardBackgroundStyle: backgroundToStyle(styles.cardBackground),
     textColor: paintToSolidColor(styles.textColor),
     postTextColor: paintToSolidColor(styles.postTextColor),
+    headerBackgroundCss: backgroundToCss(styles.headerColor),
     accentColor: paintToSolidColor(styles.accentColor),
     buttonBackgroundCss: backgroundToCss(styles.buttonColor),
     buttonTextColor: paintToSolidColor(styles.buttonTextColor),
     borderColor: paintToSolidColor(styles.borderColor),
     radiusClass: borderRadiusClass(styles.borderRadius),
+    cardRadiusClass: cardRadiusClass(styles.borderRadius),
     fontFamily: fontFamilyFor(styles.fontChoice),
   };
 }

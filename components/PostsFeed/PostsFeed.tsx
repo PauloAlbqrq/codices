@@ -12,6 +12,7 @@ import IconWrapper from "../IconWrapper/IconWrapper";
 import { FieldError } from "../ui/field";
 import usePostDisplayStore from "@/storage/postDisplayStore";
 import useUiStore from "@/storage/uiStore";
+import useUserStore from "@/storage/userStore";
 import CommentSection from "../CommentSection/CommentSection";
 import type { ReactionType } from "@/db/schema";
 import type { ProfileStyles } from "@/types/Profile";
@@ -102,8 +103,11 @@ function ReactionBar({ summary }: { summary?: Summary }) {
 
 export default function PostsFeed() {
     const { currentPostCount, setCurrentPostCount, posts, setPosts } = usePostDisplayStore();
+    const profile = useUserStore((state) => state.profile);
     const [isReacting, setIsReacting] = useState(false);
     const [reactionError, setReactionError] = useState<string | null>(null);
+    const [isDeletingPost, setIsDeletingPost] = useState(false);
+    const [deleteError, setDeleteError] = useState<string | null>(null);
     const theme = useProfileTheme();
     const stylesCacheRef = useRef<Map<string, ProfileStyles>>(new Map());
 
@@ -111,6 +115,7 @@ export default function PostsFeed() {
     const authorDisplayName = post?.author.displayName;
     const authorHandle = post?.author.handle;
     const postCreationTime = post?.createdAt;
+    const isOwnPost = Boolean(profile?.handle && post && profile.handle === post.author.handle);
 
     // A interface segue o estilo do perfil do autor do post atual.
     useEffect(() => {
@@ -154,7 +159,6 @@ export default function PostsFeed() {
         if (!post || isReacting) {
             return;
         }
-
         setIsReacting(true);
         setReactionError(null);
 
@@ -188,6 +192,32 @@ export default function PostsFeed() {
         }
     }
 
+    async function deletePost() {
+        if (!post || isDeletingPost) {
+            return;
+        }
+
+        if (!window.confirm("Excluir este post?")) {
+            return;
+        }
+
+        setIsDeletingPost(true);
+        setDeleteError(null);
+
+        try {
+            await api.delete(`/posts/${post.id}`);
+
+            const current = usePostDisplayStore.getState();
+            const nextPosts = current.posts.filter((item) => item.id !== post.id);
+            setPosts(nextPosts);
+            setCurrentPostCount(Math.max(0, Math.min(currentPostCount, nextPosts.length - 1)));
+        } catch (error) {
+            setDeleteError(getApiErrorMessage(error));
+        } finally {
+            setIsDeletingPost(false);
+        }
+    }
+
     return (
         <>
             <div className="flex w-full justify-center items-center">
@@ -201,6 +231,17 @@ export default function PostsFeed() {
                             <b><Link href={`/${authorHandle}/`}>{authorDisplayName}</Link></b>
                             <div><Link href={`/${authorHandle}/`}>@{authorHandle}</Link> - {formatRelativeTime(postCreationTime)}</div>
                         </div>
+                        {isOwnPost && (
+                            <Button
+                                size="sm"
+                                variant="destructive"
+                                className="ml-auto"
+                                disabled={isDeletingPost}
+                                onClick={() => void deletePost()}
+                            >
+                                {isDeletingPost ? "Excluindo..." : "Excluir"}
+                            </Button>
+                        )}
                     </div>
                     <Card post className="h-120 max-w-200 overflow-y-scroll px-4">
                         <p className="wrap-anywhere text-justify text-xl">
@@ -233,6 +274,7 @@ export default function PostsFeed() {
                     <CommentSection />
                 </div>
                 {reactionError && <FieldError>{reactionError}</FieldError>}
+                {deleteError && <FieldError>{deleteError}</FieldError>}
             </div>
         </>
     );

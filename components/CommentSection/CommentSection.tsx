@@ -18,12 +18,22 @@ type CommentCardType = {
     authorAvatar: string,
     content: string,
     createdAt: string,
+    isOwn: boolean,
+    isDeleting: boolean,
+    onDelete: () => void,
 }
 
-function CommentCard({ authorDisplayName, authorAvatar, content, createdAt }: CommentCardType) {
+function CommentCard({ authorDisplayName, authorAvatar, content, createdAt, isOwn, isDeleting, onDelete }: CommentCardType) {
     return (<Card className="min-h-25">
         <CardHeader>
-            <CardTitle className="flex items-center"><img className="h-8 w-8 bg-green-500 rounded-full object-cover mr-1.5" alt="Avatar" src={authorAvatar || PLACEHOLDER_AVATAR} />{authorDisplayName}</CardTitle>
+            <CardTitle className="flex items-center justify-between gap-2">
+                <span className="flex items-center"><img className="h-8 w-8 bg-green-500 rounded-full object-cover mr-1.5" alt="Avatar" src={authorAvatar || PLACEHOLDER_AVATAR} />{authorDisplayName}</span>
+                {isOwn && (
+                    <Button size="sm" variant="destructive" disabled={isDeleting} onClick={onDelete}>
+                        {isDeleting ? "Excluindo..." : "Excluir"}
+                    </Button>
+                )}
+            </CardTitle>
             <div>{content}</div>
             <span className="text-muted-foreground">{formatRelativeTime(createdAt)}</span>
         </CardHeader>
@@ -37,6 +47,8 @@ export default function CommentSection() {
     const [isSending, setIsSending] = useState(false);
     const [sendError, setSendError] = useState<string | null>(null);
     const [loadError, setLoadError] = useState<string | null>(null);
+    const [deletingCommentId, setDeletingCommentId] = useState<string | null>(null);
+    const [deleteCommentError, setDeleteCommentError] = useState<string | null>(null);
 
     const post = posts[currentPostCount];
 
@@ -76,6 +88,28 @@ export default function CommentSection() {
         }
     }
 
+    async function handleDeleteComment(commentId: string) {
+        if (deletingCommentId) {
+            return;
+        }
+
+        if (!window.confirm("Excluir este comentário?")) {
+            return;
+        }
+
+        setDeletingCommentId(commentId);
+        setDeleteCommentError(null);
+
+        try {
+            await api.delete(`/comments/${commentId}`);
+            await fetchComments();
+        } catch (error) {
+            setDeleteCommentError(getApiErrorMessage(error));
+        } finally {
+            setDeletingCommentId(null);
+        }
+    }
+
     return (<Drawer swipeDirection="down">
         <DrawerTrigger onClick={() => void fetchComments()} render={<Button size="lg" />}><IconWrapper icon="comment" />Comentários</DrawerTrigger>
         <DrawerContent className="w-230 m-auto max-h-6/10">
@@ -103,7 +137,22 @@ export default function CommentSection() {
                 {/* ########### ^ caixa de digitar comentário ^ ###########*/}
             </Card>
                 {loadError && <FieldError className="p-2">{loadError}</FieldError>}
-                {commentPage.comments?.map((comment) => { return (<CommentCard key={comment.id} authorAvatar={comment.author.avatarUrl || ""} authorDisplayName={comment.author.displayName} content={comment.content} createdAt={comment.createdAt} />) })}</div>
+                {deleteCommentError && <FieldError className="p-2">{deleteCommentError}</FieldError>}
+                {commentPage.comments?.map((comment) => {
+                    const isOwn = Boolean(profile?.handle && comment.author.handle === profile.handle);
+                    return (
+                        <CommentCard
+                            key={comment.id}
+                            authorAvatar={comment.author.avatarUrl || ""}
+                            authorDisplayName={comment.author.displayName}
+                            content={comment.content}
+                            createdAt={comment.createdAt}
+                            isOwn={isOwn}
+                            isDeleting={deletingCommentId === comment.id}
+                            onDelete={() => void handleDeleteComment(comment.id)}
+                        />
+                    );
+                })}</div>
         </DrawerContent>
     </Drawer>)
 }

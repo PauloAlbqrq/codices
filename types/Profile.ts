@@ -7,6 +7,7 @@ export type ProfileStyles = {
   cardBackground: Background;
   textColor: Paint;
   postTextColor: Paint;
+  headerColor: Paint;
   accentColor: Paint;
   buttonColor: Paint;
   buttonTextColor: Paint;

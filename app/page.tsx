@@ -15,7 +15,7 @@ export default function Home() {
     const controller = new AbortController();
     async function fetchPost() {
       try {
-        const postRequest = await api.get("/posts", { signal: controller.signal, });
+        const postRequest = await api.get("/posts?limit=25", { signal: controller.signal, });
         setPosts(postRequest.data.posts)
       } catch {
         // abort (desmontagem) ou falha de rede: sem ação
