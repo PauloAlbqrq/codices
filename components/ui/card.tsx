@@ -1,19 +1,41 @@
+"use client"
+
 import * as React from "react"
 import { cn } from "cn"
+import { useProfileTheme } from "@/lib/useProfileTheme"
 
 function Card({
   className,
   size = "default",
+  post = false,
+  style,
   ...props
-}: React.ComponentProps<"div"> & { size?: "default" | "sm" }) {
+}: React.ComponentProps<"div"> & { size?: "default" | "sm"; post?: boolean }) {
+  const theme = useProfileTheme()
+
+  // Estilo do perfil atual: o fundo do card (cardBackground) vale APENAS para
+  // cards de post. Demais cards usam o fundo padrão do app e a cor de texto
+  // geral; cards de post usam a cor de texto do post.
+  const themedStyle: React.CSSProperties = { ...(style as React.CSSProperties | undefined) }
+  if (post && theme.cardBackgroundStyle) {
+    Object.assign(themedStyle, theme.cardBackgroundStyle)
+  }
+  const textColor = post ? theme.postTextColor : theme.textColor
+  if (textColor) {
+    themedStyle.color = textColor
+  }
+
   return (
     <div
       data-slot="card"
       data-size={size}
+      data-post={post || undefined}
       className={cn(
         "group/card flex flex-col gap-(--card-spacing) overflow-hidden rounded-none bg-card py-(--card-spacing) text-xs/relaxed text-card-foreground ring-1 ring-foreground/10 [--card-spacing:--spacing(4)] has-data-[slot=card-footer]:pb-0 has-[>img:first-child]:pt-0 data-[size=sm]:[--card-spacing:--spacing(3)] data-[size=sm]:has-data-[slot=card-footer]:pb-0 *:[img:first-child]:rounded-none *:[img:last-child]:rounded-none",
-        className
+        className,
+        theme.cardRadiusClass,
       )}
+      style={themedStyle}
       {...props}
     />
   )
@@ -78,7 +100,13 @@ function CardContent({ className, ...props }: React.ComponentProps<"div">) {
   )
 }
 
-function CardFooter({ className, ...props }: React.ComponentProps<"div">) {
+function CardFooter({ className, style, ...props }: React.ComponentProps<"div">) {
+  const theme = useProfileTheme()
+  const themedStyle: React.CSSProperties = { ...(style as React.CSSProperties | undefined) }
+  if (theme.borderColor) {
+    themedStyle.borderColor = theme.borderColor
+  }
+
   return (
     <div
       data-slot="card-footer"
@@ -86,6 +114,7 @@ function CardFooter({ className, ...props }: React.ComponentProps<"div">) {
         "flex items-center rounded-none border-t p-(--card-spacing)",
         className
       )}
+      style={themedStyle}
       {...props}
     />
   )

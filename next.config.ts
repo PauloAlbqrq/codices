@@ -5,7 +5,7 @@ const apiOrigin = process.env.API_ORIGIN ?? "http://localhost:4000";
 const nextConfig: NextConfig = {
   /* config options here */
   experimental: {
-    agentFeedback: true,
+    agentFeedback: false,
   },
   cacheComponents: true,
   partialPrefetching: true,

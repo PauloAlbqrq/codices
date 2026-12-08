@@ -2,6 +2,7 @@
 import HomeHeader from "@/components/HomeHeader/HomeHeader";
 import PostsFeed from "@/components/PostsFeed/PostsFeed";
 import { api } from "@/lib/apiFetch";
+import { useProfileTheme } from "@/lib/useProfileTheme";
 import usePostDisplayStore from "@/storage/postDisplayStore";
 import useUserStore from "@/storage/userStore";
 import { useEffect } from "react";
@@ -9,17 +10,25 @@ import { useEffect } from "react";
 export default function Home() {
   const { setPosts, setCurrentPostCount } = usePostDisplayStore();
   const { accessToken } = useUserStore();
+  const theme = useProfileTheme();
   useEffect(() => {
     const controller = new AbortController();
     async function fetchPost() {
-      const postRequest = await api.get("/posts", { signal: controller.signal, });
-      setPosts(postRequest.data.posts)
+      try {
+        const postRequest = await api.get("/posts?limit=25", { signal: controller.signal, });
+        setPosts(postRequest.data.posts)
+      } catch {
+        // abort (desmontagem) ou falha de rede: sem ação
+      }
     }
     void fetchPost()
     setCurrentPostCount(0)
 
     return () => { controller.abort() }
   }, [accessToken])
-  return <div className="flex flex-col justify-center items-center flex-grow">
+  return <div
+    className="flex flex-col justify-center items-center flex-grow"
+    style={{ ...theme.backgroundStyle, color: theme.textColor, fontFamily: theme.fontFamily }}
+  >
     <HomeHeader /><PostsFeed /></div>;
 }

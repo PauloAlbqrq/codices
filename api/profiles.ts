@@ -47,6 +47,8 @@ router.get("/:handle", optionalAuth, async (req, res) => {
         background: profileStyles.background,
         cardBackground: profileStyles.cardBackground,
         textColor: profileStyles.textColor,
+        postTextColor: profileStyles.postTextColor,
+        headerColor: profileStyles.headerColor,
         accentColor: profileStyles.accentColor,
         buttonColor: profileStyles.buttonColor,
         buttonTextColor: profileStyles.buttonTextColor,

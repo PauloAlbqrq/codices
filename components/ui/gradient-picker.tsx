@@ -9,6 +9,12 @@ import { Label } from "@/components/ui/label"
 import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover"
 import { cn } from "@/lib/utils"
 
+// Seletor de cor híbrido:
+// - Com UMA cor só, mostra a visão simplificada (área saturação/brilho + matiz +
+//   hex) e um botão "Adicionar cor".
+// - Com DUAS ou mais cores (degradê), mostra a visão completa: ângulo, trilho de
+//   paradas, posições, opacidade etc.
+
 type GradientStop = {
   id: string
   color: string
@@ -195,17 +201,18 @@ const parseStop = (value: string, index: number, fallbackPosition: number): Grad
   }
 }
 
+// Permite de 1 a N paradas (1 parada = cor sólida, visão simplificada).
 const normalizeStops = (stops: GradientStop[]) => {
-  if (stops.length >= 2) {
-    return stops.map((stop) => ({
-      ...stop,
-      color: parseColor(stop.color).color,
-      opacity: clampPercent(stop.opacity),
-      position: clampPercent(stop.position),
-    }))
+  if (stops.length === 0) {
+    return defaultStops
   }
 
-  return defaultStops
+  return stops.map((stop) => ({
+    ...stop,
+    color: parseColor(stop.color).color,
+    opacity: clampPercent(stop.opacity),
+    position: clampPercent(stop.position),
+  }))
 }
 
 const parseGradient = (value: string): ParsedGradient => {
@@ -219,7 +226,6 @@ const parseGradient = (value: string): ParsedGradient => {
       angle: 180,
       stops: [
         { id: "stop-0", color: parsedColor.color, opacity: parsedColor.opacity, position: 0 },
-        { id: "stop-1", color: parsedColor.color, opacity: 0, position: 100 },
       ],
     }
   }
@@ -261,10 +267,12 @@ export function GradientPicker({
   commitOnDrag?: boolean
 }) {
   const parsedValue = useMemo(() => parseGradient(value), [value])
+
   const [isOpen, setIsOpen] = useState(false)
   const [angle, setAngle] = useState(parsedValue.angle)
   const [stops, setStops] = useState(parsedValue.stops)
   const [activeStopId, setActiveStopId] = useState(parsedValue.stops[0]?.id ?? defaultStops[0].id)
+  const [hexInput, setHexInput] = useState(() => formatStopColor(parsedValue.stops[0] ?? defaultStops[0]))
   const [positionInputs, setPositionInputs] = useState<Record<string, string>>(
     Object.fromEntries(parsedValue.stops.map((stop) => [stop.id, String(clampPercent(stop.position))]))
   )
@@ -277,9 +285,18 @@ export function GradientPicker({
   const opacityTrackRef = useRef<HTMLDivElement | null>(null)
   const dragStateRef = useRef({ angle: parsedValue.angle, stops: parsedValue.stops })
 
+  const isSingleColor = stops.length <= 1
   const activeStop = stops.find((stop) => stop.id === activeStopId) ?? stops[0] ?? defaultStops[0]
   const activeHsv = hexToHsv(activeStop.color)
   const colorSpaceThumb = { left: activeHsv[1], top: 100 - activeHsv[2] }
+
+  // Na visão de cor única, o campo hex acompanha a cor atual, mas aceita
+  // digitação livre (o valor controlado reverteria digitais parciais).
+  useEffect(() => {
+    if (isSingleColor) {
+      setHexInput(formatStopColor(activeStop))
+    }
+  }, [activeStop.color, activeStop.opacity, isSingleColor])
 
   const trackBackground = useMemo(
     () => `linear-gradient(to right, ${sortStops(stops)
@@ -320,9 +337,14 @@ export function GradientPicker({
     )
 
     if (options.shouldCommit ?? true) {
-      commitGradient(nextAngle, normalizedStops)
+      // Uma parada só = cor sólida (emite o hex puro); mais de uma = degradê.
+      if (normalizedStops.length <= 1) {
+        onChange(formatStopColor(normalizedStops[0] ?? defaultStops[0]))
+      } else {
+        commitGradient(nextAngle, normalizedStops)
+      }
     }
-  }, [commitGradient, focusedPositionStopId])
+  }, [commitGradient, focusedPositionStopId, onChange])
 
   const updateActiveStop = useCallback((nextStop: Partial<GradientStop>, options: { shouldCommit?: boolean } = {}) => {
     const nextStops = dragStateRef.current.stops.map((stop) =>
@@ -395,7 +417,10 @@ export function GradientPicker({
   }, [updateActiveStop])
 
   useEffect(() => {
-    if (dragMode) {
+    // Sincroniza com o valor externo apenas com o popover fechado. Durante a
+    // edição (popover aberto), o estado interno é a fonte da verdade — assim
+    // os commits não re-parseiam o valor e não "pulam" a seleção.
+    if (dragMode || isOpen) {
       return
     }
 
@@ -412,7 +437,7 @@ export function GradientPicker({
     return () => {
       window.cancelAnimationFrame(frameId)
     }
-  }, [activeStopId, dragMode, parsedValue])
+  }, [dragMode, isOpen, parsedValue])
 
   useEffect(() => {
     function handlePointerMove(event: PointerEvent) {
@@ -493,8 +518,28 @@ export function GradientPicker({
     return nextStop
   }
 
+  const addColor = () => {
+    if (stops.length > 1) {
+      return
+    }
+
+    const base = stops[0] ?? defaultStops[0]
+    const nextStop: GradientStop = {
+      id: createStopId(),
+      color: base.color,
+      opacity: 100,
+      position: 100,
+    }
+
+    setActiveStopId(nextStop.id)
+    // Sem commit: a troca para a visão de degradê é apenas interna. O valor
+    // (cor sólida) só muda quando o usuário de fato editar a segunda cor —
+    // assim o re-parse do pai não desfaz a transição de visão.
+    setGradientState(angle, [...stops, nextStop], { shouldCommit: false })
+  }
+
   const removeActiveStop = () => {
-    if (stops.length <= 2) {
+    if (stops.length <= 1) {
       return
     }
 
@@ -546,154 +591,21 @@ export function GradientPicker({
       <PopoverTrigger
         render={<Button variant="outline" className="h-auto min-h-9 w-full justify-between py-2 text-left font-normal" disabled={disabled} />}
       >
-        <div className="h-5 w-[130px] border border-border shadow-sm" style={{ background: gradientValue }} />
+        <div
+          className="h-5 w-[130px] border border-border shadow-sm"
+          style={{ background: isSingleColor ? formatStopColor(activeStop) : gradientValue }}
+        />
         <ChevronDownIcon className="opacity-50" />
       </PopoverTrigger>
       <PopoverContent className="w-[320px] bg-white p-4 text-neutral-950">
-        <div className="flex flex-col gap-4">
-          <div className="flex items-center gap-3">
-            <Label htmlFor="gradient-angle-number" className="shrink-0">
-              Angle
-            </Label>
-            <div
-              ref={angleDialRef}
-              role="slider"
-              aria-label="Gradient angle"
-              aria-valuemin={0}
-              aria-valuemax={360}
-              aria-valuenow={angle}
-              tabIndex={disabled ? -1 : 0}
-              className={cn(
-                "relative size-14 shrink-0 rounded-full border border-border bg-muted shadow-[inset_0_1px_4px_rgba(0,0,0,0.22)] outline-none focus-visible:ring-2 focus-visible:ring-ring/50",
-                disabled ? "cursor-not-allowed opacity-60" : "cursor-grab active:cursor-grabbing"
-              )}
-              onPointerDown={(event) => {
-                if (disabled) {
-                  return
-                }
-
-                event.preventDefault()
-                updateAngleFromPoint(event.clientX, event.clientY, commitOnDrag)
-                setDragMode({ type: "angle" })
-              }}
-              onKeyDown={(event) => {
-                if (disabled) {
-                  return
-                }
-
-                if (event.key === "ArrowLeft" || event.key === "ArrowDown") {
-                  event.preventDefault()
-                  handleAngleChange(angle - 1)
-                }
-
-                if (event.key === "ArrowRight" || event.key === "ArrowUp") {
-                  event.preventDefault()
-                  handleAngleChange(angle + 1)
-                }
-              }}
-            >
-              <div className="absolute left-1/2 top-1/2 size-0" style={{ transform: `rotate(${angle}deg)` }}>
-                <div className="absolute bottom-0 left-1/2 h-[23px] w-[3px] -translate-x-1/2 rounded-full bg-foreground" />
-              </div>
-              <div className="absolute left-1/2 top-1/2 size-[5px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-foreground" />
-            </div>
-            <div className="flex flex-1 items-center">
-              <Input
-                id="gradient-angle-number"
-                type="number"
-                min="0"
-                max="360"
-                step="1"
-                value={angle}
-                onChange={(event) => handleAngleChange(Number(event.target.value))}
-                className="h-8 w-20 text-right"
-                disabled={disabled}
-              />
-            </div>
-            <Button type="button" variant="destructive" size="icon-sm" onClick={removeActiveStop} disabled={disabled || stops.length <= 2} aria-label="Remove stop">
-              <Trash2Icon />
-            </Button>
-          </div>
-
-          <div
-            ref={trackRef}
-            className={cn("relative h-12 w-full border border-border shadow-inner", disabled ? "cursor-not-allowed opacity-60" : "cursor-copy")}
-            style={{ background: trackBackground }}
-            onPointerDown={(event) => {
-              if (disabled || (event.target instanceof HTMLElement && event.target.dataset.gradientStop === "true")) {
-                return
-              }
-
-              event.preventDefault()
-
-              const rect = trackRef.current?.getBoundingClientRect()
-              if (!rect) {
-                return
-              }
-
-              const nextStop = addStopAtPosition(((event.clientX - rect.left) / rect.width) * 100)
-              setDragMode({ type: "stop", id: nextStop.id })
-            }}
-          >
-            {stops.map((stop) => (
-              <button
-                key={stop.id}
-                type="button"
-                data-gradient-stop="true"
-                className={cn(
-                  "absolute top-1/2 size-5 -translate-x-1/2 -translate-y-1/2 rounded-full border-2 border-background shadow-md outline-none ring-offset-background transition-transform focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2",
-                  activeStopId === stop.id ? "scale-110 ring-2 ring-ring" : "hover:scale-105"
-                )}
-                style={{ left: `${clampPercent(stop.position)}%`, backgroundColor: formatStopColor(stop) }}
-                disabled={disabled}
-                aria-label={`Gradient stop ${clampPercent(stop.position)} percent`}
-                onPointerDown={(event) => {
-                  event.stopPropagation()
-                  setActiveStopId(stop.id)
-                  setDragMode({ type: "stop", id: stop.id })
-                }}
-                onClick={() => setActiveStopId(stop.id)}
-              />
-            ))}
-          </div>
-
-          <div className="relative h-12 w-full">
-            {stops.map((stop) => (
-              <div
-                key={`${stop.id}-position-input`}
-                className={cn(
-                  "absolute top-0 flex -translate-x-1/2 flex-col items-center gap-1",
-                  activeStopId === stop.id ? "z-20" : "z-10"
-                )}
-                style={{ left: `${clampPercent(stop.position)}%` }}
-              >
-                <div aria-hidden="true" className="h-2 w-px bg-border" />
-                <div className="flex items-center gap-0.5 rounded border border-border bg-background px-1 py-0.5 shadow-sm">
-                  <Input
-                    type="text"
-                    inputMode="numeric"
-                    value={positionInputs[stop.id] ?? String(clampPercent(stop.position))}
-                    onFocus={() => setFocusedPositionStopId(stop.id)}
-                    onBlur={() => {
-                      commitStopPositionInput(stop.id)
-                      setFocusedPositionStopId((currentId) => (currentId === stop.id ? null : currentId))
-                    }}
-                    onChange={(event) => handleStopPositionInputChange(stop.id, event.target.value)}
-                    onClick={() => setActiveStopId(stop.id)}
-                    disabled={disabled}
-                    aria-label={`Stop position for ${clampPercent(stop.position)} percent`}
-                    className="h-4 w-7 border-0 px-0 text-center !text-[10px] leading-none shadow-none focus-visible:ring-0 md:!text-[10px]"
-                  />
-                  <span className="text-[10px] leading-none text-muted-foreground">%</span>
-                </div>
-              </div>
-            ))}
-          </div>
-
+        {isSingleColor ? (
           <div className="flex flex-col gap-3">
             <div
               ref={colorSpaceRef}
-              className="relative h-40 w-full cursor-crosshair overflow-hidden"
+              className={cn(
+                "relative h-40 w-full",
+                disabled ? "cursor-not-allowed opacity-60" : "cursor-crosshair",
+              )}
               style={{
                 background: `
                   linear-gradient(to top, rgba(0, 0, 0, 1), transparent),
@@ -719,7 +631,10 @@ export function GradientPicker({
 
             <div
               ref={hueTrackRef}
-              className="relative h-3 w-full cursor-pointer "
+              className={cn(
+                "relative h-3 w-full",
+                disabled ? "cursor-not-allowed opacity-60" : "cursor-pointer",
+              )}
               style={{
                 background:
                   "linear-gradient(to right, hsl(0, 100%, 50%), hsl(60, 100%, 50%), hsl(120, 100%, 50%), hsl(180, 100%, 50%), hsl(240, 100%, 50%), hsl(300, 100%, 50%), hsl(360, 100%, 50%))",
@@ -741,56 +656,177 @@ export function GradientPicker({
               <div aria-hidden="true" className="h-8 w-5 shrink-0 shadow-sm" style={{ backgroundColor: activeStopColorValue }} />
               <Input
                 type="text"
-                value={activeStopColorValue}
+                value={hexInput}
                 onChange={(event) => {
-                  const nextColor = event.target.value.trim()
+                  const nextColor = event.target.value
+                  setHexInput(nextColor)
 
-                  if (/^#[0-9A-Fa-f]{6}$/.test(nextColor) || /^rgba?\(/i.test(nextColor)) {
-                    const parsedColor = parseColor(nextColor)
-                    updateActiveStop({ color: parsedColor.color, opacity: parsedColor.opacity })
+                  const trimmed = nextColor.trim()
+                  if (/^#[0-9A-Fa-f]{6}$/.test(trimmed)) {
+                    updateActiveStop({ color: trimmed.toUpperCase(), opacity: 100 })
                   }
                 }}
                 disabled={disabled}
-                aria-label="Stop color value"
+                aria-label="Valor da cor em hexadecimal"
                 className="h-8 flex-grow px-2 text-sm"
               />
             </div>
 
-            <div className="flex flex-col gap-2">
-              <div className="flex items-center justify-between gap-3">
-                <Label htmlFor="gradient-stop-opacity">Opacity</Label>
+            <Button type="button" variant="outline" size="sm" className="w-full" disabled={disabled} onClick={addColor}>
+              Adicionar cor
+            </Button>
+          </div>
+        ) : (
+          <div className="flex flex-col gap-4">
+            <div className="flex items-center gap-3">
+              <Label htmlFor="gradient-angle-number" className="shrink-0">
+                Angle
+              </Label>
+              <div
+                ref={angleDialRef}
+                role="slider"
+                aria-label="Gradient angle"
+                aria-valuemin={0}
+                aria-valuemax={360}
+                aria-valuenow={angle}
+                tabIndex={disabled ? -1 : 0}
+                className={cn(
+                  "relative size-14 shrink-0 rounded-full border border-border bg-muted shadow-[inset_0_1px_4px_rgba(0,0,0,0.22)] outline-none focus-visible:ring-2 focus-visible:ring-ring/50",
+                  disabled ? "cursor-not-allowed opacity-60" : "cursor-grab active:cursor-grabbing"
+                )}
+                onPointerDown={(event) => {
+                  if (disabled) {
+                    return
+                  }
+
+                  event.preventDefault()
+                  updateAngleFromPoint(event.clientX, event.clientY, commitOnDrag)
+                  setDragMode({ type: "angle" })
+                }}
+                onKeyDown={(event) => {
+                  if (disabled) {
+                    return
+                  }
+
+                  if (event.key === "ArrowLeft" || event.key === "ArrowDown") {
+                    event.preventDefault()
+                    handleAngleChange(angle - 1)
+                  }
+
+                  if (event.key === "ArrowRight" || event.key === "ArrowUp") {
+                    event.preventDefault()
+                    handleAngleChange(angle + 1)
+                  }
+                }}
+              >
+                <div className="absolute left-1/2 top-1/2 size-0" style={{ transform: `rotate(${angle}deg)` }}>
+                  <div className="absolute bottom-0 left-1/2 h-[23px] w-[3px] -translate-x-1/2 rounded-full bg-foreground" />
+                </div>
+                <div className="absolute left-1/2 top-1/2 size-[5px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-foreground" />
+              </div>
+              <div className="flex flex-1 items-center">
                 <Input
-                  id="gradient-stop-opacity"
+                  id="gradient-angle-number"
                   type="number"
                   min="0"
-                  max="100"
+                  max="360"
                   step="1"
-                  value={activeStop.opacity}
-                  onChange={(event) => updateActiveStop({ opacity: Number(event.target.value) })}
+                  value={angle}
+                  onChange={(event) => handleAngleChange(Number(event.target.value))}
                   className="h-8 w-20 text-right"
                   disabled={disabled}
                 />
               </div>
+              <Button type="button" variant="destructive" size="icon-sm" onClick={removeActiveStop} disabled={disabled || stops.length <= 1} aria-label="Remove stop">
+                <Trash2Icon />
+              </Button>
+            </div>
+
+            <div
+              ref={trackRef}
+              className={cn("relative h-12 w-full border border-border shadow-inner", disabled ? "cursor-not-allowed opacity-60" : "cursor-copy")}
+              style={{ background: trackBackground }}
+              onPointerDown={(event) => {
+                if (disabled || (event.target instanceof HTMLElement && event.target.dataset.gradientStop === "true")) {
+                  return
+                }
+
+                event.preventDefault()
+
+                const rect = trackRef.current?.getBoundingClientRect()
+                if (!rect) {
+                  return
+                }
+
+                const nextStop = addStopAtPosition(((event.clientX - rect.left) / rect.width) * 100)
+                setDragMode({ type: "stop", id: nextStop.id })
+              }}
+            >
+              {stops.map((stop) => (
+                <button
+                  key={stop.id}
+                  type="button"
+                  data-gradient-stop="true"
+                  className={cn(
+                    "absolute top-1/2 size-5 -translate-x-1/2 -translate-y-1/2 rounded-full border-2 border-background shadow-md outline-none ring-offset-background transition-transform focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2",
+                    activeStopId === stop.id ? "scale-110 ring-2 ring-ring" : "hover:scale-105"
+                  )}
+                  style={{ left: `${clampPercent(stop.position)}%`, backgroundColor: formatStopColor(stop) }}
+                  disabled={disabled}
+                  aria-label={`Gradient stop ${clampPercent(stop.position)} percent`}
+                  onPointerDown={(event) => {
+                    event.stopPropagation()
+                    setActiveStopId(stop.id)
+                    setDragMode({ type: "stop", id: stop.id })
+                  }}
+                  onClick={() => setActiveStopId(stop.id)}
+                />
+              ))}
+            </div>
+
+            <div className="relative h-12 w-full">
+              {stops.map((stop) => (
+                <div
+                  key={`${stop.id}-position-input`}
+                  className={cn(
+                    "absolute top-0 flex -translate-x-1/2 flex-col items-center gap-1",
+                    activeStopId === stop.id ? "z-20" : "z-10"
+                  )}
+                  style={{ left: `${clampPercent(stop.position)}%` }}
+                >
+                  <div aria-hidden="true" className="h-2 w-px bg-border" />
+                  <div className="flex items-center gap-0.5 rounded border border-border bg-background px-1 py-0.5 shadow-sm">
+                    <Input
+                      type="text"
+                      inputMode="numeric"
+                      value={positionInputs[stop.id] ?? String(clampPercent(stop.position))}
+                      onFocus={() => setFocusedPositionStopId(stop.id)}
+                      onBlur={() => {
+                        commitStopPositionInput(stop.id)
+                        setFocusedPositionStopId((currentId) => (currentId === stop.id ? null : currentId))
+                      }}
+                      onChange={(event) => handleStopPositionInputChange(stop.id, event.target.value)}
+                      onClick={() => setActiveStopId(stop.id)}
+                      disabled={disabled}
+                      aria-label={`Stop position for ${clampPercent(stop.position)} percent`}
+                      className="h-4 w-7 border-0 px-0 text-center !text-[10px] leading-none shadow-none focus-visible:ring-0 md:!text-[10px]"
+                    />
+                    <span className="text-[10px] leading-none text-muted-foreground">%</span>
+                  </div>
+                </div>
+              ))}
+            </div>
+
+            <div className="flex flex-col gap-3">
               <div
-                ref={opacityTrackRef}
-                role="slider"
-                aria-label="Stop opacity"
-                aria-valuemin={0}
-                aria-valuemax={100}
-                aria-valuenow={activeStop.opacity}
-                tabIndex={disabled ? -1 : 0}
-                className="relative h-3 w-full cursor-pointer border border-border focus:outline-none focus:ring-2 focus:ring-ring/50"
+                ref={colorSpaceRef}
+                className="relative h-40 w-full cursor-crosshair overflow-hidden"
                 style={{
-                  backgroundColor: "#fff",
-                  backgroundImage: `
-                    ${opacityGradient},
-                    linear-gradient(45deg, #d4d4d8 25%, transparent 25%),
-                    linear-gradient(-45deg, #d4d4d8 25%, transparent 25%),
-                    linear-gradient(45deg, transparent 75%, #d4d4d8 75%),
-                    linear-gradient(-45deg, transparent 75%, #d4d4d8 75%)
+                  background: `
+                    linear-gradient(to top, rgba(0, 0, 0, 1), transparent),
+                    linear-gradient(to right, rgba(255, 255, 255, 1), rgba(255, 0, 0, 0)),
+                    hsl(${activeHsv[0]}, 100%, 50%)
                   `,
-                  backgroundSize: "100% 100%, 8px 8px, 8px 8px, 8px 8px, 8px 8px",
-                  backgroundPosition: "0 0, 0 0, 0 4px, 4px -4px, -4px 0",
                 }}
                 onPointerDown={(event) => {
                   if (disabled) {
@@ -798,15 +834,107 @@ export function GradientPicker({
                   }
 
                   event.preventDefault()
-                  updateOpacity(event.clientX, commitOnDrag)
-                  setDragMode({ type: "opacity" })
+                  updateColorSpace(event.clientX, event.clientY, commitOnDrag)
+                  setDragMode({ type: "color-space" })
                 }}
               >
-                <div className="absolute top-1/2 size-4 -translate-x-1/2 -translate-y-1/2 rounded-full border border-primary/50 bg-background shadow" style={{ left: `${activeStop.opacity}%` }} />
+                <div
+                  className="absolute size-4 -translate-x-1/2 -translate-y-1/2 rounded-full border-2 border-background shadow-md"
+                  style={{ left: `${colorSpaceThumb.left}%`, top: `${colorSpaceThumb.top}%`, backgroundColor: activeStop.color }}
+                />
+              </div>
+
+              <div
+                ref={hueTrackRef}
+                className="relative h-3 w-full cursor-pointer "
+                style={{
+                  background:
+                    "linear-gradient(to right, hsl(0, 100%, 50%), hsl(60, 100%, 50%), hsl(120, 100%, 50%), hsl(180, 100%, 50%), hsl(240, 100%, 50%), hsl(300, 100%, 50%), hsl(360, 100%, 50%))",
+                }}
+                onPointerDown={(event) => {
+                  if (disabled) {
+                    return
+                  }
+
+                  event.preventDefault()
+                  updateHue(event.clientX, commitOnDrag)
+                  setDragMode({ type: "hue" })
+                }}
+              >
+                <div className="absolute top-1/2 size-4 -translate-x-1/2 -translate-y-1/2 rounded-full border border-primary/50 bg-background shadow" style={{ left: `${(activeHsv[0] / 360) * 100}%` }} />
+              </div>
+
+              <div className="flex items-center gap-2">
+                <div aria-hidden="true" className="h-8 w-5 shrink-0 shadow-sm" style={{ backgroundColor: activeStopColorValue }} />
+                <Input
+                  type="text"
+                  value={activeStopColorValue}
+                  onChange={(event) => {
+                    const nextColor = event.target.value.trim()
+
+                    if (/^#[0-9A-Fa-f]{6}$/.test(nextColor) || /^rgba?\(/i.test(nextColor)) {
+                      const parsedColor = parseColor(nextColor)
+                      updateActiveStop({ color: parsedColor.color, opacity: parsedColor.opacity })
+                    }
+                  }}
+                  disabled={disabled}
+                  aria-label="Stop color value"
+                  className="h-8 flex-grow px-2 text-sm"
+                />
+              </div>
+
+              <div className="flex flex-col gap-2">
+                <div className="flex items-center justify-between gap-3">
+                  <Label htmlFor="gradient-stop-opacity">Opacity</Label>
+                  <Input
+                    id="gradient-stop-opacity"
+                    type="number"
+                    min="0"
+                    max="100"
+                    step="1"
+                    value={activeStop.opacity}
+                    onChange={(event) => updateActiveStop({ opacity: Number(event.target.value) })}
+                    className="h-8 w-20 text-right"
+                    disabled={disabled}
+                  />
+                </div>
+                <div
+                  ref={opacityTrackRef}
+                  role="slider"
+                  aria-label="Stop opacity"
+                  aria-valuemin={0}
+                  aria-valuemax={100}
+                  aria-valuenow={activeStop.opacity}
+                  tabIndex={disabled ? -1 : 0}
+                  className="relative h-3 w-full cursor-pointer border border-border focus:outline-none focus:ring-2 focus:ring-ring/50"
+                  style={{
+                    backgroundColor: "#fff",
+                    backgroundImage: `
+                      ${opacityGradient},
+                      linear-gradient(45deg, #d4d4d8 25%, transparent 25%),
+                      linear-gradient(-45deg, #d4d4d8 25%, transparent 25%),
+                      linear-gradient(45deg, transparent 75%, #d4d4d8 75%),
+                      linear-gradient(-45deg, transparent 75%, #d4d4d8 75%)
+                    `,
+                    backgroundSize: "100% 100%, 8px 8px, 8px 8px, 8px 8px, 8px 8px",
+                    backgroundPosition: "0 0, 0 0, 0 4px, 4px -4px, -4px 0",
+                  }}
+                  onPointerDown={(event) => {
+                    if (disabled) {
+                      return
+                    }
+
+                    event.preventDefault()
+                    updateOpacity(event.clientX, commitOnDrag)
+                    setDragMode({ type: "opacity" })
+                  }}
+                >
+                  <div className="absolute top-1/2 size-4 -translate-x-1/2 -translate-y-1/2 rounded-full border border-primary/50 bg-background shadow" style={{ left: `${activeStop.opacity}%` }} />
+                </div>
               </div>
             </div>
           </div>
-        </div>
+        )}
       </PopoverContent>
     </Popover>
   )

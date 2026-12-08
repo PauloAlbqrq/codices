@@ -3,6 +3,7 @@
 import * as React from "react"
 import { Drawer as DrawerPrimitive } from "@base-ui/react/drawer"
 import { cn } from "cn"
+import { useProfileTheme } from "@/lib/useProfileTheme"
 
 type DrawerContextProps = {
   hasSnapPoints: boolean
@@ -99,11 +100,18 @@ function DrawerSwipeHandle({
 function DrawerContent({
   className,
   children,
+  style,
   ...props
 }: DrawerPrimitive.Popup.Props) {
   const { hasSnapPoints, modal, showSwipeHandle, swipeDirection } = useDrawer()
   const swipeAxis =
     swipeDirection === "down" || swipeDirection === "up" ? "y" : "x"
+  const theme = useProfileTheme()
+
+  const themedStyle: React.CSSProperties = { ...(style as React.CSSProperties | undefined) }
+  if (theme.textColor) {
+    themedStyle.color = theme.textColor
+  }
 
   return (
     <DrawerPortal data-slot="drawer-portal">
@@ -146,6 +154,7 @@ function DrawerContent({
             "data-[swipe-direction=right]:right-0 data-[swipe-direction=right]:origin-right data-[swipe-direction=right]:[--closed-transform:translate3d(calc(100%+var(--drawer-inset,0px)+2px),0,0)] data-[swipe-direction=right]:[--translate-x:calc(var(--drawer-swipe-movement-x)-var(--stack-peek-offset)-(var(--stack-shrink)*100%))]",
             className
           )}
+          style={themedStyle}
           {...props}
         >
           {showSwipeHandle && <DrawerSwipeHandle />}
