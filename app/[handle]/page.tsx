@@ -6,14 +6,29 @@ import { api } from "@/lib/apiFetch";
 import useUiStore from "@/storage/uiStore";
 import useUserStore from "@/storage/userStore";
 import { UserProfileData } from "@/types/Profile";
-import { useEffect, useState, use } from "react";
+import { Suspense, useEffect, useState, use } from "react";
 import type IconType from "@/types/IconType";
+
+type ProfileParams = Promise<{ handle: string }>;
 
 export default function Page({
     params,
 }: Readonly<{
-    params: Promise<{ handle: string }>
+    params: ProfileParams
 }>) {
+    return (
+        <Suspense fallback={<div className="flex flex-col grow">
+            <HomeHeader />
+            <UserPage profileData={null} />
+        </div>}>
+            <ProfileContent params={params} />
+        </Suspense>
+    );
+}
+
+// Lê `params` dentro de <Suspense> para que o shell estático da rota
+// possa ser pré-renderizado no build (validação de Cache Components).
+function ProfileContent({ params }: { params: ProfileParams }) {
     const { handle } = use(params)
     const { accessToken } = useUserStore();
     const [profileData, setProfileData] = useState<UserProfileData | null>(null);

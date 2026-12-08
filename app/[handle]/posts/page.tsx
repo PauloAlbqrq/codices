@@ -6,13 +6,25 @@ import { api } from "@/lib/apiFetch";
 import { useProfileTheme } from "@/lib/useProfileTheme";
 import usePostDisplayStore from "@/storage/postDisplayStore";
 import useUserStore from "@/storage/userStore";
-import { useEffect, use } from "react";
+import { Suspense, useEffect, use } from "react";
+
+type ProfileParams = Promise<{ handle: string }>;
 
 export default function Page({
     params,
 }: Readonly<{
-    params: Promise<{ handle: string }>
+    params: ProfileParams
 }>) {
+    return (
+        <Suspense fallback={<PostsFallback />}>
+            <PostsContent params={params} />
+        </Suspense>
+    );
+}
+
+// Lê `params` dentro de <Suspense> para que o shell estático da rota
+// possa ser pré-renderizado no build (validação de Cache Components).
+function PostsContent({ params }: { params: ProfileParams }) {
     const { handle } = use(params)
     const { setPosts, setCurrentPostCount } = usePostDisplayStore();
     const { accessToken } = useUserStore();
@@ -33,6 +45,18 @@ export default function Page({
 
         return () => { controller.abort() }
     }, [accessToken, handle])
+
+    return <div
+        className="flex flex-col justify-center items-center flex-grow"
+        style={{ ...theme.backgroundStyle, color: theme.textColor, fontFamily: theme.fontFamily }}
+    >
+        <HomeHeader />
+        <PostsFeed />
+    </div>;
+}
+
+function PostsFallback() {
+    const theme = useProfileTheme();
 
     return <div
         className="flex flex-col justify-center items-center flex-grow"
